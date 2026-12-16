@@ -1,0 +1,60 @@
+{
+  "offset": 4,
+  "flags": 0,
+  "type": "TSplashForm",
+  "name": "SplashForm",
+  "properties": {
+    "Left": 178,
+    "Top": 114,
+    "BorderIcons": [],
+    "BorderStyle": "bsNone",
+    "Caption": "SplashForm",
+    "ClientHeight": 255,
+    "ClientWidth": 256,
+    "Color": "clBtnFace",
+    "Font.Charset": "DEFAULT_CHARSET",
+    "Font.Color": "clWindowText",
+    "Font.Height": -11,
+    "Font.Name": "MS Sans Serif",
+    "Font.Style": [],
+    "OldCreateOrder": false,
+    "Position": "poScreenCenter",
+    "OnCreate": "FormCreate",
+    "PixelsPerInch": 96,
+    "TextHeight": 13
+  },
+  "children": [
+    {
+      "offset": 342,
+      "flags": 0,
+      "type": "TImage",
+      "name": "Image1",
+      "properties": {
+        "Left": 0,
+        "Top": 0,
+        "Width": 256,
+        "Height": 255,
+        "Align": "alClient",
+        "Picture.Data": {
+          "dfm_offset": 422,
+          "length": 196674,
+          "sha256": "22886cf80412055f1867c1084b638bba0dfcdf2ef461c9a1c72798aaf7cb7ea1"
+        }
+      },
+      "children": []
+    },
+    {
+      "offset": 197098,
+      "flags": 0,
+      "type": "TTimer",
+      "name": "Timer1",
+      "properties": {
+        "Interval": 3000,
+        "OnTimer": "Timer1Timer",
+        "Left": 224,
+        "Top": 8
+      },
+      "children": []
+    }
+  ]
+}

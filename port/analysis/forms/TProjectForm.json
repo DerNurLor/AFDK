@@ -1,0 +1,375 @@
+{
+  "offset": 4,
+  "flags": 0,
+  "type": "TProjectForm",
+  "name": "ProjectForm",
+  "properties": {
+    "Left": 218,
+    "Top": 108,
+    "HelpContext": 101,
+    "BiDiMode": "bdRightToLeft",
+    "BorderStyle": "bsNone",
+    "ClientHeight": 263,
+    "ClientWidth": 328,
+    "Color": "clBtnFace",
+    "DefaultMonitor": "dmDesktop",
+    "Font.Charset": "DEFAULT_CHARSET",
+    "Font.Color": "clWindowText",
+    "Font.Height": -11,
+    "Font.Name": "MS Sans Serif",
+    "Font.Style": [],
+    "FormStyle": "fsMDIChild",
+    "OldCreateOrder": false,
+    "ParentBiDiMode": false,
+    "Position": "poDefault",
+    "Visible": true,
+    "WindowState": "wsMaximized",
+    "OnActivate": "FormActivate",
+    "OnClose": "FormClose",
+    "OnCloseQuery": "FormCloseQuery",
+    "OnCreate": "FormCreate",
+    "OnDestroy": "FormDestroy",
+    "OnDeactivate": "FormDeactivate",
+    "PixelsPerInch": 96,
+    "TextHeight": 13
+  },
+  "children": [
+    {
+      "offset": 566,
+      "flags": 0,
+      "type": "TPanel",
+      "name": "Panel1",
+      "properties": {
+        "Left": 0,
+        "Top": 0,
+        "Width": 328,
+        "Height": 263,
+        "Align": "alClient",
+        "TabOrder": 0
+      },
+      "children": [
+        {
+          "offset": 640,
+          "flags": 0,
+          "type": "TSplitter",
+          "name": "Splitter1",
+          "properties": {
+            "Left": 161,
+            "Top": 1,
+            "Width": 4,
+            "Height": 261,
+            "Cursor": "crHSplit",
+            "AutoSnap": false,
+            "MinSize": 1,
+            "ResizeStyle": "rsLine",
+            "Visible": false
+          },
+          "children": []
+        },
+        {
+          "offset": 760,
+          "flags": 0,
+          "type": "TPanel",
+          "name": "PanelCorpus",
+          "properties": {
+            "Left": 1,
+            "Top": 1,
+            "Width": 160,
+            "Height": 261,
+            "Align": "alLeft",
+            "Caption": "PanelCorpus",
+            "TabOrder": 0
+          },
+          "children": [
+            {
+              "offset": 858,
+              "flags": 244,
+              "type": "TFrpaint",
+              "name": "PCorpus",
+              "properties": {
+                "Left": 1,
+                "Top": 1,
+                "Width": 158,
+                "Height": 259,
+                "Align": "alClient"
+              },
+              "children": [
+                {
+                  "offset": 925,
+                  "flags": 241,
+                  "type": "TSpeedButton",
+                  "name": "SpeedButton2",
+                  "properties": {
+                    "Left": 140,
+                    "Top": 210
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 969,
+                  "flags": 241,
+                  "type": "TSpeedButton",
+                  "name": "SpeedButton1",
+                  "properties": {
+                    "Left": 140,
+                    "Top": 227
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 1013,
+                  "flags": 241,
+                  "type": "TSpeedButton",
+                  "name": "K_Center",
+                  "properties": {
+                    "Left": 140,
+                    "Top": 242,
+                    "OnClick": "PCorpusK_CenterClick"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 1083,
+                  "flags": 241,
+                  "type": "TPaintBox",
+                  "name": "Ris",
+                  "properties": {
+                    "Top": -8,
+                    "Width": 142,
+                    "Height": 251,
+                    "PopupMenu": "PopupMenu2",
+                    "OnDblClick": "PCorpusRisDblClick",
+                    "OnMouseDown": "PCorpusRisMouseDown",
+                    "OnMouseMove": "PCorpusRisMouseMove",
+                    "OnMouseUp": "PCorpusRisMouseUp"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 1273,
+                  "flags": 241,
+                  "type": "TScrollBar",
+                  "name": "SB_V",
+                  "properties": {
+                    "Left": 140,
+                    "Height": 208,
+                    "OnChange": "PCorpusSB_VChange"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 1338,
+                  "flags": 241,
+                  "type": "TScrollBar",
+                  "name": "SB_H",
+                  "properties": {
+                    "Top": 242,
+                    "Width": 141,
+                    "OnChange": "PCorpusSB_HChange"
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 1403,
+          "flags": 244,
+          "type": "TFrpaint",
+          "name": "PShema",
+          "properties": {
+            "Left": 165,
+            "Top": 1,
+            "Width": 162,
+            "Height": 261,
+            "Align": "alClient",
+            "TabOrder": 1
+          },
+          "children": [
+            {
+              "offset": 1481,
+              "flags": 241,
+              "type": "TSpeedButton",
+              "name": "SpeedButton2",
+              "properties": {
+                "Left": 146,
+                "Top": 212
+              },
+              "children": []
+            },
+            {
+              "offset": 1525,
+              "flags": 241,
+              "type": "TSpeedButton",
+              "name": "SpeedButton1",
+              "properties": {
+                "Left": 146,
+                "Top": 229
+              },
+              "children": []
+            },
+            {
+              "offset": 1569,
+              "flags": 241,
+              "type": "TSpeedButton",
+              "name": "K_Center",
+              "properties": {
+                "Left": 146,
+                "Top": 246,
+                "OnClick": "PShemaK_CenterClick"
+              },
+              "children": []
+            },
+            {
+              "offset": 1638,
+              "flags": 241,
+              "type": "TPaintBox",
+              "name": "Ris",
+              "properties": {
+                "Width": 147,
+                "Height": 248,
+                "OnDblClick": "PShemaRisDblClick",
+                "OnMouseDown": "PShemaRisMouseDown",
+                "OnMouseMove": "PShemaRisMouseMove",
+                "OnMouseUp": "PShemaRisMouseUp",
+                "OnPaint": "PShemaRisPaint"
+              },
+              "children": []
+            },
+            {
+              "offset": 1820,
+              "flags": 241,
+              "type": "TScrollBar",
+              "name": "SB_V",
+              "properties": {
+                "Left": 146,
+                "Height": 210,
+                "OnChange": "PShemaSB_VChange"
+              },
+              "children": []
+            },
+            {
+              "offset": 1884,
+              "flags": 241,
+              "type": "TScrollBar",
+              "name": "SB_H",
+              "properties": {
+                "Top": 246,
+                "Width": 146,
+                "OnChange": "PShemaSB_HChange"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 1948,
+      "flags": 0,
+      "type": "TPopupMenu",
+      "name": "PopupMenu1",
+      "properties": {
+        "Images": "MainForm.StandartImages",
+        "Left": 240,
+        "Top": 88
+      },
+      "children": [
+        {
+          "offset": 2017,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N1",
+          "properties": {
+            "Action": "MainForm.ADel"
+          },
+          "children": []
+        },
+        {
+          "offset": 2054,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N5",
+          "properties": {
+            "Caption": "-"
+          },
+          "children": []
+        },
+        {
+          "offset": 2080,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N2",
+          "properties": {
+            "Action": "MainForm.ACut"
+          },
+          "children": []
+        },
+        {
+          "offset": 2117,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N3",
+          "properties": {
+            "Action": "MainForm.ACopy"
+          },
+          "children": []
+        },
+        {
+          "offset": 2155,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N4",
+          "properties": {
+            "Action": "MainForm.APastePopUp"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "offset": 2200,
+      "flags": 0,
+      "type": "TPopupMenu",
+      "name": "PopupMenu2",
+      "properties": {
+        "Images": "MainForm.StandartImages",
+        "Left": 216,
+        "Top": 88
+      },
+      "children": [
+        {
+          "offset": 2269,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N6",
+          "properties": {
+            "Action": "MainForm.ACorpusEdit"
+          },
+          "children": []
+        },
+        {
+          "offset": 2313,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N9",
+          "properties": {
+            "Action": "MainForm.AProjConfig"
+          },
+          "children": []
+        },
+        {
+          "offset": 2357,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N7",
+          "properties": {
+            "Action": "MainForm.AAddToLib"
+          },
+          "children": []
+        }
+      ]
+    }
+  ]
+}

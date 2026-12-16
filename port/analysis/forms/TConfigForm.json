@@ -1,0 +1,944 @@
+{
+  "offset": 4,
+  "flags": 0,
+  "type": "TConfigForm",
+  "name": "ConfigForm",
+  "properties": {
+    "Left": 12,
+    "Top": 98,
+    "HelpContext": 222,
+    "BorderStyle": "bsDialog",
+    "Caption": "Конфигурация",
+    "ClientHeight": 271,
+    "ClientWidth": 459,
+    "Color": "clBtnFace",
+    "DragKind": "dkDock",
+    "DragMode": "dmAutomatic",
+    "Font.Charset": "DEFAULT_CHARSET",
+    "Font.Color": "clWindowText",
+    "Font.Height": -11,
+    "Font.Name": "MS Sans Serif",
+    "Font.Style": [],
+    "OldCreateOrder": false,
+    "OnShow": "FormShow",
+    "PixelsPerInch": 96,
+    "TextHeight": 13
+  },
+  "children": [
+    {
+      "offset": 356,
+      "flags": 0,
+      "type": "TButton",
+      "name": "Button1",
+      "properties": {
+        "Left": 196,
+        "Top": 238,
+        "Width": 75,
+        "Height": 25,
+        "Anchors": [
+          "akRight",
+          "akBottom"
+        ],
+        "Caption": "OK",
+        "Default": true,
+        "ModalResult": 1,
+        "TabOrder": 0,
+        "OnClick": "Button1Click"
+      },
+      "children": []
+    },
+    {
+      "offset": 501,
+      "flags": 0,
+      "type": "TButton",
+      "name": "Button2",
+      "properties": {
+        "Left": 284,
+        "Top": 238,
+        "Width": 75,
+        "Height": 25,
+        "Anchors": [
+          "akRight",
+          "akBottom"
+        ],
+        "Caption": "Отмена",
+        "ModalResult": 2,
+        "TabOrder": 1
+      },
+      "children": []
+    },
+    {
+      "offset": 619,
+      "flags": 0,
+      "type": "TPageControl",
+      "name": "PageControl1",
+      "properties": {
+        "Left": 8,
+        "Top": 8,
+        "Width": 443,
+        "Height": 221,
+        "ActivePage": "TabSheet2",
+        "Anchors": [
+          "akLeft",
+          "akTop",
+          "akRight",
+          "akBottom"
+        ],
+        "TabOrder": 2
+      },
+      "children": [
+        {
+          "offset": 751,
+          "flags": 0,
+          "type": "TTabSheet",
+          "name": "TabSheet2",
+          "properties": {
+            "Caption": "Настройки",
+            "ImageIndex": 1
+          },
+          "children": [
+            {
+              "offset": 804,
+              "flags": 0,
+              "type": "TGroupBox",
+              "name": "GroupBox2",
+              "properties": {
+                "Left": 8,
+                "Top": 96,
+                "Width": 417,
+                "Height": 49,
+                "Caption": "Автосохранение",
+                "TabOrder": 0
+              },
+              "children": [
+                {
+                  "offset": 891,
+                  "flags": 0,
+                  "type": "TCheckBox",
+                  "name": "CBLib",
+                  "properties": {
+                    "Left": 16,
+                    "Top": 24,
+                    "Width": 97,
+                    "Height": 17,
+                    "Caption": "Библиотеки",
+                    "TabOrder": 0
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "offset": 971,
+              "flags": 0,
+              "type": "TGroupBox",
+              "name": "GroupBox1",
+              "properties": {
+                "Left": 8,
+                "Top": 8,
+                "Width": 419,
+                "Height": 81,
+                "Anchors": [
+                  "akLeft",
+                  "akTop",
+                  "akRight",
+                  "akBottom"
+                ],
+                "Caption": "Каталоги",
+                "TabOrder": 1
+              },
+              "children": [
+                {
+                  "offset": 1092,
+                  "flags": 0,
+                  "type": "TLabel",
+                  "name": "Label1",
+                  "properties": {
+                    "Left": 73,
+                    "Top": 32,
+                    "Width": 97,
+                    "Height": 13,
+                    "Anchors": [
+                      "akTop",
+                      "akRight"
+                    ],
+                    "Caption": "Каталог библиотек"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 1189,
+                  "flags": 0,
+                  "type": "TLabel",
+                  "name": "Label2",
+                  "properties": {
+                    "Left": 89,
+                    "Top": 56,
+                    "Width": 85,
+                    "Height": 13,
+                    "Anchors": [
+                      "akTop",
+                      "akRight"
+                    ],
+                    "Caption": "Рабочий каталог"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 1284,
+                  "flags": 0,
+                  "type": "TButton",
+                  "name": "Button3",
+                  "properties": {
+                    "Left": 385,
+                    "Top": 24,
+                    "Width": 21,
+                    "Height": 21,
+                    "Anchors": [
+                      "akTop",
+                      "akRight"
+                    ],
+                    "Caption": "...",
+                    "TabOrder": 0,
+                    "OnClick": "Button3Click"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 1403,
+                  "flags": 0,
+                  "type": "TButton",
+                  "name": "Button4",
+                  "properties": {
+                    "Left": 385,
+                    "Top": 48,
+                    "Width": 21,
+                    "Height": 21,
+                    "Anchors": [
+                      "akTop",
+                      "akRight"
+                    ],
+                    "Caption": "...",
+                    "TabOrder": 1,
+                    "OnClick": "Button4Click"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 1522,
+                  "flags": 0,
+                  "type": "TComboBox",
+                  "name": "ELib",
+                  "properties": {
+                    "Left": 201,
+                    "Top": 24,
+                    "Width": 177,
+                    "Height": 21,
+                    "Anchors": [
+                      "akTop",
+                      "akRight"
+                    ],
+                    "ItemHeight": 13,
+                    "TabOrder": 2
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 1619,
+                  "flags": 0,
+                  "type": "TComboBox",
+                  "name": "EWork",
+                  "properties": {
+                    "Left": 201,
+                    "Top": 48,
+                    "Width": 177,
+                    "Height": 21,
+                    "Anchors": [
+                      "akTop",
+                      "akRight"
+                    ],
+                    "ItemHeight": 13,
+                    "TabOrder": 3
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 1719,
+          "flags": 0,
+          "type": "TTabSheet",
+          "name": "TabSheet3",
+          "properties": {
+            "Caption": "Моделирование",
+            "ImageIndex": 2
+          },
+          "children": [
+            {
+              "offset": 1776,
+              "flags": 0,
+              "type": "TGroupBox",
+              "name": "GroupBox4",
+              "properties": {
+                "Left": 8,
+                "Top": 8,
+                "Width": 201,
+                "Height": 54,
+                "Caption": "Пошаговое моделирование",
+                "TabOrder": 0
+              },
+              "children": [
+                {
+                  "offset": 1872,
+                  "flags": 0,
+                  "type": "TLabel",
+                  "name": "Label4",
+                  "properties": {
+                    "Left": 16,
+                    "Top": 32,
+                    "Width": 103,
+                    "Height": 13,
+                    "Caption": "Шаг моделирования"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 1945,
+                  "flags": 0,
+                  "type": "TEdit",
+                  "name": "EStep",
+                  "properties": {
+                    "Left": 136,
+                    "Top": 24,
+                    "Width": 57,
+                    "Height": 21,
+                    "TabOrder": 0
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "offset": 2002,
+              "flags": 0,
+              "type": "TRadioGroup",
+              "name": "RSynchro",
+              "properties": {
+                "Left": 8,
+                "Top": 88,
+                "Width": 201,
+                "Height": 100,
+                "Caption": "Определение неустойчивости ",
+                "ItemIndex": 0,
+                "Items.Strings": [
+                  "Повторение состояния",
+                  "Макс. число событий",
+                  "Макс. интервал"
+                ],
+                "TabOrder": 1,
+                "OnClick": "RSynchroClick"
+              },
+              "children": []
+            },
+            {
+              "offset": 2214,
+              "flags": 0,
+              "type": "TEdit",
+              "name": "EMaxEvent",
+              "properties": {
+                "Left": 160,
+                "Top": 112,
+                "Width": 41,
+                "Height": 21,
+                "Color": "clBtnFace",
+                "Enabled": false,
+                "TabOrder": 2
+              },
+              "children": []
+            },
+            {
+              "offset": 2300,
+              "flags": 0,
+              "type": "TEdit",
+              "name": "EMaxInterval",
+              "properties": {
+                "Left": 160,
+                "Top": 136,
+                "Width": 41,
+                "Height": 21,
+                "Color": "clBtnFace",
+                "Enabled": false,
+                "TabOrder": 3
+              },
+              "children": []
+            },
+            {
+              "offset": 2390,
+              "flags": 0,
+              "type": "TGroupBox",
+              "name": "GroupBox3",
+              "properties": {
+                "Left": 216,
+                "Top": 88,
+                "Width": 217,
+                "Height": 102,
+                "Caption": "Проверка",
+                "TabOrder": 4
+              },
+              "children": [
+                {
+                  "offset": 2472,
+                  "flags": 0,
+                  "type": "TCheckBox",
+                  "name": "CBFiltration",
+                  "properties": {
+                    "Left": 8,
+                    "Top": 24,
+                    "Width": 97,
+                    "Height": 17,
+                    "Caption": "Фильтрация",
+                    "TabOrder": 0
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 2558,
+                  "flags": 0,
+                  "type": "TEdit",
+                  "name": "ELoadCapacity",
+                  "properties": {
+                    "Left": 168,
+                    "Top": 64,
+                    "Width": 41,
+                    "Height": 21,
+                    "Color": "clBtnFace",
+                    "Enabled": false,
+                    "TabOrder": 1
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 2648,
+                  "flags": 0,
+                  "type": "TCheckBox",
+                  "name": "CBLoadCapacity",
+                  "properties": {
+                    "Left": 8,
+                    "Top": 72,
+                    "Width": 153,
+                    "Height": 17,
+                    "Caption": "Нагрузочная способность",
+                    "TabOrder": 2,
+                    "OnClick": "CBLoadCapacityClick"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 2779,
+                  "flags": 0,
+                  "type": "TCheckBox",
+                  "name": "CBOutInterSection",
+                  "properties": {
+                    "Left": 8,
+                    "Top": 48,
+                    "Width": 161,
+                    "Height": 17,
+                    "Caption": "Наложение вых сигналов",
+                    "TabOrder": 3
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "offset": 2884,
+              "flags": 0,
+              "type": "TGroupBox",
+              "name": "GroupBox7",
+              "properties": {
+                "Left": 216,
+                "Top": 8,
+                "Width": 217,
+                "Height": 73,
+                "Caption": "Точность",
+                "TabOrder": 5
+              },
+              "children": [
+                {
+                  "offset": 2966,
+                  "flags": 0,
+                  "type": "TLabel",
+                  "name": "Label10",
+                  "properties": {
+                    "Left": 8,
+                    "Top": 48,
+                    "Width": 148,
+                    "Height": 13,
+                    "Caption": "Точность времени(разрядов)"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 3050,
+                  "flags": 0,
+                  "type": "TEdit",
+                  "name": "EDispersion",
+                  "properties": {
+                    "Left": 168,
+                    "Top": 16,
+                    "Width": 41,
+                    "Height": 21,
+                    "Color": "clBtnFace",
+                    "Enabled": false,
+                    "TabOrder": 0
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 3138,
+                  "flags": 0,
+                  "type": "TCheckBox",
+                  "name": "CBDispersion",
+                  "properties": {
+                    "Left": 8,
+                    "Top": 20,
+                    "Width": 145,
+                    "Height": 17,
+                    "Caption": "Разброс параметров(%)",
+                    "TabOrder": 1,
+                    "OnClick": "CBDispersionClick"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 3263,
+                  "flags": 0,
+                  "type": "TEdit",
+                  "name": "EPrecision",
+                  "properties": {
+                    "Left": 168,
+                    "Top": 40,
+                    "Width": 41,
+                    "Height": 21,
+                    "TabOrder": 2,
+                    "Text": "EPrecision"
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 3343,
+          "flags": 0,
+          "type": "TTabSheet",
+          "name": "TabSheet4",
+          "properties": {
+            "Caption": "Цвета",
+            "ImageIndex": 3
+          },
+          "children": [
+            {
+              "offset": 3392,
+              "flags": 0,
+              "type": "TGroupBox",
+              "name": "GroupBox5",
+              "properties": {
+                "Left": 8,
+                "Top": 8,
+                "Width": 225,
+                "Height": 105,
+                "Caption": "Редактор",
+                "TabOrder": 0
+              },
+              "children": [
+                {
+                  "offset": 3473,
+                  "flags": 0,
+                  "type": "TLabel",
+                  "name": "Label3",
+                  "properties": {
+                    "Left": 9,
+                    "Top": 24,
+                    "Width": 23,
+                    "Height": 13,
+                    "Caption": "Фон"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 3532,
+                  "flags": 0,
+                  "type": "TLabel",
+                  "name": "Label5",
+                  "properties": {
+                    "Left": 9,
+                    "Top": 48,
+                    "Width": 52,
+                    "Height": 13,
+                    "Caption": "Элементы"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 3596,
+                  "flags": 0,
+                  "type": "TSpeedButton",
+                  "name": "SpeedButton1",
+                  "properties": {
+                    "Left": 192,
+                    "Top": 16,
+                    "Width": 23,
+                    "Height": 22,
+                    "Caption": ">>",
+                    "OnClick": "SpeedButton1Click"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 3694,
+                  "flags": 0,
+                  "type": "TSpeedButton",
+                  "name": "SpeedButton2",
+                  "properties": {
+                    "Left": 192,
+                    "Top": 40,
+                    "Width": 23,
+                    "Height": 22,
+                    "Caption": ">>",
+                    "OnClick": "SpeedButton2Click"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 3792,
+                  "flags": 0,
+                  "type": "TSpeedButton",
+                  "name": "SpeedButton3",
+                  "properties": {
+                    "Left": 192,
+                    "Top": 64,
+                    "Width": 23,
+                    "Height": 22,
+                    "Caption": ">>",
+                    "OnClick": "SpeedButton3Click"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 3890,
+                  "flags": 0,
+                  "type": "TLabel",
+                  "name": "Label6",
+                  "properties": {
+                    "Left": 9,
+                    "Top": 72,
+                    "Width": 119,
+                    "Height": 13,
+                    "Caption": "Выделенные элементы"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 3965,
+                  "flags": 0,
+                  "type": "TEdit",
+                  "name": "EBG",
+                  "properties": {
+                    "Left": 136,
+                    "Top": 16,
+                    "Width": 57,
+                    "Height": 21,
+                    "ReadOnly": true,
+                    "TabOrder": 0
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 4029,
+                  "flags": 0,
+                  "type": "TEdit",
+                  "name": "ELine",
+                  "properties": {
+                    "Left": 136,
+                    "Top": 40,
+                    "Width": 57,
+                    "Height": 21,
+                    "ReadOnly": true,
+                    "TabOrder": 1
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 4095,
+                  "flags": 0,
+                  "type": "TEdit",
+                  "name": "ESel",
+                  "properties": {
+                    "Left": 136,
+                    "Top": 64,
+                    "Width": 57,
+                    "Height": 21,
+                    "ReadOnly": true,
+                    "TabOrder": 2
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "offset": 4161,
+              "flags": 0,
+              "type": "TGroupBox",
+              "name": "GroupBox6",
+              "properties": {
+                "Left": 240,
+                "Top": 8,
+                "Width": 185,
+                "Height": 105,
+                "Caption": "Состояния переменных",
+                "TabOrder": 1
+              },
+              "children": [
+                {
+                  "offset": 4255,
+                  "flags": 0,
+                  "type": "TLabel",
+                  "name": "Label7",
+                  "properties": {
+                    "Left": 9,
+                    "Top": 24,
+                    "Width": 42,
+                    "Height": 13,
+                    "Caption": "Входное"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 4318,
+                  "flags": 0,
+                  "type": "TLabel",
+                  "name": "Label8",
+                  "properties": {
+                    "Left": 9,
+                    "Top": 48,
+                    "Width": 32,
+                    "Height": 13,
+                    "Caption": "Выход"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 4379,
+                  "flags": 0,
+                  "type": "TSpeedButton",
+                  "name": "SpeedButton4",
+                  "properties": {
+                    "Left": 152,
+                    "Top": 16,
+                    "Width": 23,
+                    "Height": 22,
+                    "Caption": ">>",
+                    "OnClick": "SpeedButton4Click"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 4477,
+                  "flags": 0,
+                  "type": "TSpeedButton",
+                  "name": "SpeedButton5",
+                  "properties": {
+                    "Left": 152,
+                    "Top": 40,
+                    "Width": 23,
+                    "Height": 22,
+                    "Caption": ">>",
+                    "OnClick": "SpeedButton5Click"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 4575,
+                  "flags": 0,
+                  "type": "TSpeedButton",
+                  "name": "SpeedButton6",
+                  "properties": {
+                    "Left": 152,
+                    "Top": 64,
+                    "Width": 23,
+                    "Height": 22,
+                    "Caption": ">>",
+                    "OnClick": "SpeedButton6Click"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 4673,
+                  "flags": 0,
+                  "type": "TLabel",
+                  "name": "Label9",
+                  "properties": {
+                    "Left": 9,
+                    "Top": 72,
+                    "Width": 71,
+                    "Height": 13,
+                    "Caption": "Высокоомное"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 4740,
+                  "flags": 0,
+                  "type": "TEdit",
+                  "name": "EIn",
+                  "properties": {
+                    "Left": 96,
+                    "Top": 16,
+                    "Width": 57,
+                    "Height": 21,
+                    "ReadOnly": true,
+                    "TabOrder": 0
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 4803,
+                  "flags": 0,
+                  "type": "TEdit",
+                  "name": "EOut",
+                  "properties": {
+                    "Left": 96,
+                    "Top": 40,
+                    "Width": 57,
+                    "Height": 21,
+                    "ReadOnly": true,
+                    "TabOrder": 1
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 4867,
+                  "flags": 0,
+                  "type": "TEdit",
+                  "name": "EZ",
+                  "properties": {
+                    "Left": 96,
+                    "Top": 64,
+                    "Width": 57,
+                    "Height": 21,
+                    "ReadOnly": true,
+                    "TabOrder": 2
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 4931,
+          "flags": 0,
+          "type": "TTabSheet",
+          "name": "TabSheet1",
+          "properties": {
+            "Caption": "Диаграмма",
+            "ImageIndex": 3
+          },
+          "children": [
+            {
+              "offset": 4984,
+              "flags": 0,
+              "type": "TGroupBox",
+              "name": "GroupBox8",
+              "properties": {
+                "Left": 8,
+                "Top": 8,
+                "Width": 417,
+                "Height": 177,
+                "Anchors": [
+                  "akLeft",
+                  "akTop",
+                  "akRight",
+                  "akBottom"
+                ],
+                "TabOrder": 0
+              },
+              "children": [
+                {
+                  "offset": 5088,
+                  "flags": 0,
+                  "type": "TCheckBox",
+                  "name": "cbShowStable",
+                  "properties": {
+                    "Left": 8,
+                    "Top": 16,
+                    "Width": 169,
+                    "Height": 17,
+                    "Caption": "Отображать неустойчивость",
+                    "TabOrder": 0
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 5193,
+      "flags": 0,
+      "type": "TButton",
+      "name": "Button5",
+      "properties": {
+        "Left": 372,
+        "Top": 238,
+        "Width": 75,
+        "Height": 25,
+        "Anchors": [
+          "akRight",
+          "akBottom"
+        ],
+        "Caption": "Помощь",
+        "TabOrder": 3,
+        "OnClick": "Button5Click"
+      },
+      "children": []
+    },
+    {
+      "offset": 5319,
+      "flags": 0,
+      "type": "TCheckBox",
+      "name": "CBConfig",
+      "properties": {
+        "Left": 16,
+        "Top": 243,
+        "Width": 97,
+        "Height": 17,
+        "Anchors": [
+          "akLeft",
+          "akBottom"
+        ],
+        "Caption": "Сохранить",
+        "TabOrder": 4
+      },
+      "children": []
+    },
+    {
+      "offset": 5427,
+      "flags": 0,
+      "type": "TColorDialog",
+      "name": "ColorDialog1",
+      "properties": {
+        "Ctl3D": true,
+        "Left": 156,
+        "Top": 216
+      },
+      "children": []
+    }
+  ]
+}

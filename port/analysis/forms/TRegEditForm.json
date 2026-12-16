@@ -1,0 +1,266 @@
+{
+  "offset": 4,
+  "flags": 0,
+  "type": "TRegEditForm",
+  "name": "RegEditForm",
+  "properties": {
+    "Left": 90,
+    "Top": 104,
+    "ActiveControl": "Edit1",
+    "BorderIcons": [
+      "biSystemMenu"
+    ],
+    "BorderStyle": "bsDialog",
+    "Caption": "Настройка регистра",
+    "ClientHeight": 199,
+    "ClientWidth": 425,
+    "Color": "clBtnFace",
+    "Font.Charset": "DEFAULT_CHARSET",
+    "Font.Color": "clWindowText",
+    "Font.Height": -11,
+    "Font.Name": "MS Sans Serif",
+    "Font.Style": [],
+    "OldCreateOrder": false,
+    "OnShow": "FormShow",
+    "PixelsPerInch": 96,
+    "TextHeight": 13
+  },
+  "children": [
+    {
+      "offset": 358,
+      "flags": 0,
+      "type": "TGroupBox",
+      "name": "GroupBox1",
+      "properties": {
+        "Left": 216,
+        "Top": 8,
+        "Width": 201,
+        "Height": 57,
+        "Caption": "Информационные входы",
+        "TabOrder": 0
+      },
+      "children": [
+        {
+          "offset": 452,
+          "flags": 0,
+          "type": "TLabel",
+          "name": "Label2",
+          "properties": {
+            "Left": 8,
+            "Top": 32,
+            "Width": 66,
+            "Height": 13,
+            "Caption": "Разрядность"
+          },
+          "children": []
+        },
+        {
+          "offset": 519,
+          "flags": 0,
+          "type": "TEdit",
+          "name": "Edit1",
+          "properties": {
+            "Left": 112,
+            "Top": 24,
+            "Width": 65,
+            "Height": 21,
+            "TabOrder": 0,
+            "Text": "1"
+          },
+          "children": []
+        },
+        {
+          "offset": 582,
+          "flags": 0,
+          "type": "TUpDown",
+          "name": "UpDown1",
+          "properties": {
+            "Left": 177,
+            "Top": 24,
+            "Width": 15,
+            "Height": 21,
+            "Associate": "Edit1",
+            "Min": 1,
+            "Max": 16,
+            "Position": 1,
+            "TabOrder": 1,
+            "Wrap": false
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "offset": 689,
+      "flags": 0,
+      "type": "TGroupBox",
+      "name": "GroupBox3",
+      "properties": {
+        "Left": 8,
+        "Top": 8,
+        "Width": 193,
+        "Height": 144,
+        "Caption": "Синхронные управляющие входы",
+        "TabOrder": 1
+      },
+      "children": [
+        {
+          "offset": 791,
+          "flags": 0,
+          "type": "TCheckBox",
+          "name": "CSL",
+          "properties": {
+            "Left": 16,
+            "Top": 88,
+            "Width": 97,
+            "Height": 17,
+            "Caption": "SR",
+            "TabOrder": 0
+          },
+          "children": []
+        },
+        {
+          "offset": 860,
+          "flags": 0,
+          "type": "TCheckBox",
+          "name": "CINC",
+          "properties": {
+            "Left": 16,
+            "Top": 24,
+            "Width": 97,
+            "Height": 17,
+            "Caption": "+1",
+            "TabOrder": 1
+          },
+          "children": []
+        },
+        {
+          "offset": 930,
+          "flags": 0,
+          "type": "TCheckBox",
+          "name": "CDec",
+          "properties": {
+            "Left": 16,
+            "Top": 56,
+            "Width": 97,
+            "Height": 17,
+            "Caption": "-1",
+            "TabOrder": 2
+          },
+          "children": []
+        },
+        {
+          "offset": 1000,
+          "flags": 0,
+          "type": "TCheckBox",
+          "name": "CSR",
+          "properties": {
+            "Left": 16,
+            "Top": 120,
+            "Width": 97,
+            "Height": 17,
+            "Caption": "SL",
+            "TabOrder": 3
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "offset": 1070,
+      "flags": 0,
+      "type": "TGroupBox",
+      "name": "GroupBox2",
+      "properties": {
+        "Left": 216,
+        "Top": 72,
+        "Width": 201,
+        "Height": 81,
+        "Caption": "Асинхронные управляющие входы",
+        "TabOrder": 2
+      },
+      "children": [
+        {
+          "offset": 1173,
+          "flags": 0,
+          "type": "TCheckBox",
+          "name": "CR",
+          "properties": {
+            "Left": 16,
+            "Top": 24,
+            "Width": 97,
+            "Height": 17,
+            "Caption": "R",
+            "TabOrder": 0
+          },
+          "children": []
+        },
+        {
+          "offset": 1240,
+          "flags": 0,
+          "type": "TCheckBox",
+          "name": "CS",
+          "properties": {
+            "Left": 16,
+            "Top": 48,
+            "Width": 97,
+            "Height": 17,
+            "Caption": "S",
+            "TabOrder": 1
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "offset": 1308,
+      "flags": 0,
+      "type": "TButton",
+      "name": "Button1",
+      "properties": {
+        "Left": 152,
+        "Top": 168,
+        "Width": 75,
+        "Height": 25,
+        "Caption": "OK",
+        "Default": true,
+        "ModalResult": 1,
+        "TabOrder": 3,
+        "OnClick": "Button1Click"
+      },
+      "children": []
+    },
+    {
+      "offset": 1426,
+      "flags": 0,
+      "type": "TButton",
+      "name": "Button2",
+      "properties": {
+        "Left": 248,
+        "Top": 168,
+        "Width": 75,
+        "Height": 25,
+        "Caption": "Отмена",
+        "ModalResult": 2,
+        "TabOrder": 4
+      },
+      "children": []
+    },
+    {
+      "offset": 1517,
+      "flags": 0,
+      "type": "TButton",
+      "name": "Button3",
+      "properties": {
+        "Left": 344,
+        "Top": 168,
+        "Width": 75,
+        "Height": 25,
+        "Caption": "Помощь",
+        "TabOrder": 5,
+        "OnClick": "Button3Click"
+      },
+      "children": []
+    }
+  ]
+}

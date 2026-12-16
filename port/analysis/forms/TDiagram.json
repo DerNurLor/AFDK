@@ -1,0 +1,394 @@
+{
+  "offset": 4,
+  "flags": 0,
+  "type": "TDiagram",
+  "name": "Diagram",
+  "properties": {
+    "Left": 93,
+    "Top": 137,
+    "Width": 491,
+    "Height": 297,
+    "HelpContext": 161,
+    "BorderIcons": [
+      "biSystemMenu"
+    ],
+    "BorderStyle": "bsSizeToolWin",
+    "Caption": "Временная диаграмма",
+    "Color": "clBtnFace",
+    "Font.Charset": "DEFAULT_CHARSET",
+    "Font.Color": "clWindowText",
+    "Font.Height": -11,
+    "Font.Name": "MS Sans Serif",
+    "Font.Style": [],
+    "FormStyle": "fsStayOnTop",
+    "OldCreateOrder": false,
+    "Position": "poDesktopCenter",
+    "OnCreate": "FormCreate",
+    "OnDestroy": "FormDestroy",
+    "OnResize": "FormResize",
+    "OnShow": "FormShow",
+    "PixelsPerInch": 96,
+    "TextHeight": 13
+  },
+  "children": [
+    {
+      "offset": 453,
+      "flags": 0,
+      "type": "TStatusBar",
+      "name": "StatusBar1",
+      "properties": {
+        "Left": 0,
+        "Top": 255,
+        "Width": 483,
+        "Height": 15,
+        "Panels": [
+          {
+            "Width": 50
+          }
+        ],
+        "SimplePanel": false
+      },
+      "children": []
+    },
+    {
+      "offset": 541,
+      "flags": 0,
+      "type": "TPanel",
+      "name": "Panel1",
+      "properties": {
+        "Left": 0,
+        "Top": 0,
+        "Width": 483,
+        "Height": 255,
+        "Align": "alClient",
+        "Caption": "Panel1",
+        "TabOrder": 1
+      },
+      "children": [
+        {
+          "offset": 631,
+          "flags": 0,
+          "type": "TSpeedButton",
+          "name": "SpeedButton1",
+          "properties": {
+            "Left": 468,
+            "Top": 204,
+            "Width": 17,
+            "Height": 17,
+            "Anchors": [
+              "akRight",
+              "akBottom"
+            ],
+            "Glyph.Data": {
+              "dfm_offset": 732,
+              "length": 570,
+              "sha256": "ffe9317c99deab0d4506de89620bf9bce965ed6a2b1cbb92798fd56b798b145f"
+            },
+            "OnClick": "SpeedButton1Click"
+          },
+          "children": []
+        },
+        {
+          "offset": 1331,
+          "flags": 0,
+          "type": "TSpeedButton",
+          "name": "SpeedButton2",
+          "properties": {
+            "Left": 468,
+            "Top": 222,
+            "Width": 17,
+            "Height": 17,
+            "Anchors": [
+              "akRight",
+              "akBottom"
+            ],
+            "Glyph.Data": {
+              "dfm_offset": 1432,
+              "length": 570,
+              "sha256": "4a5af3d0b52d15d4feca053b6a1e1cca5c0c57a8e9a8d83b873bb2c9cfb6d85d"
+            },
+            "OnClick": "SpeedButton2Click"
+          },
+          "children": []
+        },
+        {
+          "offset": 2031,
+          "flags": 0,
+          "type": "TSpeedButton",
+          "name": "SpeedButton3",
+          "properties": {
+            "Left": 465,
+            "Top": 238,
+            "Width": 17,
+            "Height": 17,
+            "Anchors": [
+              "akBottom"
+            ]
+          },
+          "children": []
+        },
+        {
+          "offset": 2110,
+          "flags": 0,
+          "type": "TSpeedButton",
+          "name": "SpeedButton5",
+          "properties": {
+            "Left": 450,
+            "Top": 238,
+            "Width": 17,
+            "Height": 17,
+            "Anchors": [
+              "akRight",
+              "akBottom"
+            ],
+            "Glyph.Data": {
+              "dfm_offset": 2211,
+              "length": 570,
+              "sha256": "4a5af3d0b52d15d4feca053b6a1e1cca5c0c57a8e9a8d83b873bb2c9cfb6d85d"
+            },
+            "OnClick": "SpeedButton5Click"
+          },
+          "children": []
+        },
+        {
+          "offset": 2810,
+          "flags": 0,
+          "type": "TSpeedButton",
+          "name": "SpeedButton4",
+          "properties": {
+            "Left": 434,
+            "Top": 238,
+            "Width": 17,
+            "Height": 17,
+            "Anchors": [
+              "akRight",
+              "akBottom"
+            ],
+            "Glyph.Data": {
+              "dfm_offset": 2911,
+              "length": 570,
+              "sha256": "ffe9317c99deab0d4506de89620bf9bce965ed6a2b1cbb92798fd56b798b145f"
+            },
+            "OnClick": "SpeedButton4Click"
+          },
+          "children": []
+        },
+        {
+          "offset": 3510,
+          "flags": 0,
+          "type": "TPanel",
+          "name": "Panel2",
+          "properties": {
+            "Left": 0,
+            "Top": 3,
+            "Width": 469,
+            "Height": 234,
+            "Anchors": [
+              "akLeft",
+              "akTop",
+              "akRight",
+              "akBottom"
+            ],
+            "BevelOuter": "bvLowered",
+            "Color": "clBlack",
+            "TabOrder": 0
+          },
+          "children": [
+            {
+              "offset": 3645,
+              "flags": 0,
+              "type": "TPaintBox",
+              "name": "PaintBox1",
+              "properties": {
+                "Left": 65,
+                "Top": 33,
+                "Width": 403,
+                "Height": 164,
+                "Align": "alClient",
+                "OnMouseDown": "PaintBox1MouseDown",
+                "OnMouseMove": "PaintBox1MouseMove",
+                "OnPaint": "PaintBox1Paint"
+              },
+              "children": []
+            },
+            {
+              "offset": 3803,
+              "flags": 0,
+              "type": "TPaintBox",
+              "name": "PaintBox2",
+              "properties": {
+                "Left": 1,
+                "Top": 1,
+                "Width": 467,
+                "Height": 32,
+                "Align": "alTop",
+                "Color": "clBlack",
+                "ParentColor": false
+              },
+              "children": []
+            },
+            {
+              "offset": 3897,
+              "flags": 0,
+              "type": "TPaintBox",
+              "name": "PaintBox3",
+              "properties": {
+                "Left": 1,
+                "Top": 197,
+                "Width": 467,
+                "Height": 36,
+                "Align": "alBottom",
+                "Color": "clBlack",
+                "ParentColor": false,
+                "OnMouseDown": "PaintBox3MouseDown",
+                "OnMouseMove": "PaintBox3MouseMove"
+              },
+              "children": []
+            },
+            {
+              "offset": 4059,
+              "flags": 0,
+              "type": "TPaintBox",
+              "name": "PaintBox4",
+              "properties": {
+                "Left": 1,
+                "Top": 33,
+                "Width": 64,
+                "Height": 164,
+                "Align": "alLeft",
+                "OnMouseDown": "PaintBox4MouseDown",
+                "OnPaint": "PaintBox4Paint"
+              },
+              "children": []
+            },
+            {
+              "offset": 4182,
+              "flags": 0,
+              "type": "TComboBox",
+              "name": "ComboBox1",
+              "properties": {
+                "Left": 6,
+                "Top": 40,
+                "Width": 54,
+                "Height": 21,
+                "ItemHeight": 13,
+                "PopupMenu": "PopupMenu1",
+                "TabOrder": 0,
+                "Visible": false,
+                "OnChange": "ComboBox1Change"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "offset": 4316,
+          "flags": 0,
+          "type": "TScrollBar",
+          "name": "ScrollBar2",
+          "properties": {
+            "Left": 468,
+            "Top": 0,
+            "Width": 16,
+            "Height": 201,
+            "Anchors": [
+              "akTop",
+              "akRight",
+              "akBottom"
+            ],
+            "Kind": "sbVertical",
+            "LargeChange": 10,
+            "Max": 300,
+            "PageSize": 1,
+            "SmallChange": 5,
+            "TabOrder": 1,
+            "TabStop": false,
+            "OnChange": "ScrollBar2Change",
+            "OnScroll": "ScrollBar2Scroll"
+          },
+          "children": []
+        },
+        {
+          "offset": 4542,
+          "flags": 0,
+          "type": "TScrollBar",
+          "name": "ScrollBar1",
+          "properties": {
+            "Left": 0,
+            "Top": 238,
+            "Width": 434,
+            "Height": 17,
+            "Anchors": [
+              "akLeft",
+              "akRight",
+              "akBottom"
+            ],
+            "LargeChange": 20,
+            "Max": 0,
+            "PageSize": 1,
+            "SmallChange": 10,
+            "TabOrder": 2,
+            "TabStop": false,
+            "OnChange": "ScrollBar1Change",
+            "OnScroll": "ScrollBar1Scroll"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "offset": 4752,
+      "flags": 0,
+      "type": "TPopupMenu",
+      "name": "PopupMenu1",
+      "properties": {
+        "Left": 16,
+        "Top": 91
+      },
+      "children": [
+        {
+          "offset": 4788,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N1",
+          "properties": {
+            "Caption": "Вставить",
+            "OnClick": "N1Click"
+          },
+          "children": []
+        },
+        {
+          "offset": 4838,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N2",
+          "properties": {
+            "Caption": "Удалить",
+            "OnClick": "N2Click"
+          },
+          "children": []
+        },
+        {
+          "offset": 4887,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N3",
+          "properties": {
+            "Caption": "Переместить вверх"
+          },
+          "children": []
+        },
+        {
+          "offset": 4929,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N4",
+          "properties": {
+            "Caption": "Переместить вниз"
+          },
+          "children": []
+        }
+      ]
+    }
+  ]
+}

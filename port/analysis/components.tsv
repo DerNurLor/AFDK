@@ -1,0 +1,723 @@
+class	offset	type	path	caption	action	hint	shortcut
+TAboutForm	0x4	TAboutForm	AboutForm	Версия 2.0			
+TAboutForm	0x19e	TGroupBox	AboutForm.GroupBox1				
+TAboutForm	0x1de	TLabel	AboutForm.GroupBox1.Label7	версия (AFDK Educational 2.0)			
+TAboutForm	0x2b2	TLabel	AboutForm.GroupBox1.Label1	Многофункциональный комплект для			
+TAboutForm	0x382	TLabel	AboutForm.GroupBox1.Label3	лаборатория архитектуры ЦЭВМ 1998-2001			
+TAboutForm	0x458	TLabel	AboutForm.GroupBox1.Label2	проектировщиков цифровых устройств			
+TAboutForm	0x52b	TPanel	AboutForm.Panel1				
+TAboutForm	0x590	TImage	AboutForm.Panel1.Image1			Обновление программы	
+TAboutForm	0x8645	TPanel	AboutForm.Panel2				
+TAboutForm	0x86aa	TLabel	AboutForm.Panel2.Label8	НТУУ (КПИ)  ФИВТ кафедра ВТ			
+TAboutForm	0x877c	TLabel	AboutForm.Panel2.Label4	DCA Laboratory (C) 1998-2001			
+TAboutForm	0x884a	TPanel	AboutForm.Panel4				
+TAboutForm	0x88b0	TLabel	AboutForm.Panel4.Label6	scmsupport@inbox.ru			
+TAboutForm	0x8974	TLabel	AboutForm.Panel4.Label9	техническая поддержка:			
+TAboutForm	0x8a51	TLabel	AboutForm.Panel4.Label12	контактный телефон:			
+TAboutForm	0x8b2c	TLabel	AboutForm.Panel4.Label13	441-14-51			
+TAboutForm	0x8be7	TLabel	AboutForm.Panel4.Label10	Память, занимаемая программой:			
+TAboutForm	0x8cce	TLabel	AboutForm.Panel4.Label14	0			
+TAboutForm	0x8d9a	TSpeedButton	AboutForm.Panel4.SpeedButton2	Закрыть		"Закрыть сообщение ""О программе"""	
+TAboutForm	0x8e41	TTimer	AboutForm.Timer1				
+TAddForm	0x4	TAddForm	AddForm	Добавить компонент			
+TAddForm	0x15b	TButton	AddForm.Button1	OK			
+TAddForm	0x1d6	TButton	AddForm.Button2	Отмена			
+TAddForm	0x24c	TPanel	AddForm.Panel1	Panel1			
+TAddForm	0x2be	TLabel	AddForm.Panel1.Label1	Имя			
+TAddForm	0x314	TListView	AddForm.Panel1.FuncList				
+TAddForm	0x41c	TEdit	AddForm.Panel1.Edit1				
+TAutoEditForm	0x4	TAutoEditForm	AutoEditForm	Редактор цифровых автоматов			
+TAutoEditForm	0x17c	TSplitter	AutoEditForm.CompileSplitter				
+TAutoEditForm	0x1ea	TControlBar	AutoEditForm.ControlBar1				
+TAutoEditForm	0x287	TToolBar	AutoEditForm.ControlBar1.ToolBar1	ToolBar1			
+TAutoEditForm	0x33c	TToolButton	AutoEditForm.ControlBar1.ToolBar1.ToolButton1		AParameters		
+TAutoEditForm	0x380	TToolButton	AutoEditForm.ControlBar1.ToolBar1.CompileButton		ACompile		
+TAutoEditForm	0x3e0	TToolBar	AutoEditForm.ControlBar1.ToolBar2	ToolBar1			
+TAutoEditForm	0x495	TToolButton	AutoEditForm.ControlBar1.ToolBar2.KVid				
+TAutoEditForm	0x4db	TToolButton	AutoEditForm.ControlBar1.ToolBar2.KLine	KLine			
+TAutoEditForm	0x531	TToolButton	AutoEditForm.ControlBar1.ToolBar2.KOper				
+TAutoEditForm	0x58c	TToolButton	AutoEditForm.ControlBar1.ToolBar2.KCond	KCond			
+TAutoEditForm	0x5f6	TToolButton	AutoEditForm.ControlBar1.ToolBar2.KBegin	KBegin			
+TAutoEditForm	0x663	TToolButton	AutoEditForm.ControlBar1.ToolBar2.KEND	KEND			
+TAutoEditForm	0x6ca	TToolButton	AutoEditForm.ControlBar1.ToolBar2.ToolButton3	ToolButton3			
+TAutoEditForm	0x730	TToolButton	AutoEditForm.ControlBar1.ToolBar2.KDel		ADel		
+TAutoEditForm	0x75e	TToolButton	AutoEditForm.ControlBar1.ToolBar2.ToolButton5	ToolButton5			
+TAutoEditForm	0x7c4	TToolButton	AutoEditForm.ControlBar1.ToolBar2.KTrack	KTrack			
+TAutoEditForm	0x814	TToolButton	AutoEditForm.ControlBar1.ToolBar2.ToolButton6	ToolButton6			
+TAutoEditForm	0x87a	TToolButton	AutoEditForm.ControlBar1.ToolBar2.ToolButton7		AZoomIN		
+TAutoEditForm	0x8b2	TToolButton	AutoEditForm.ControlBar1.ToolBar2.ToolButton8		AZoomOut		
+TAutoEditForm	0x8ed	TPanel	AutoEditForm.Panel2				
+TAutoEditForm	0x937	TButton	AutoEditForm.Panel2.Button5	OK			
+TAutoEditForm	0x9b0	TButton	AutoEditForm.Panel2.Button6	Отмена			
+TAutoEditForm	0xa25	TButton	AutoEditForm.Panel2.Button1	Помощь			
+TAutoEditForm	0xaa3	TPanel	AutoEditForm.Panel1	Panel1			
+TAutoEditForm	0xafd	TFrpaint	AutoEditForm.Panel1.GSAPaint				
+TAutoEditForm	0xb41	TSpeedButton	AutoEditForm.Panel1.GSAPaint.SpeedButton2				
+TAutoEditForm	0xb6d	TSpeedButton	AutoEditForm.Panel1.GSAPaint.SpeedButton1				
+TAutoEditForm	0xb99	TSpeedButton	AutoEditForm.Panel1.GSAPaint.K_Center				
+TAutoEditForm	0xbc1	TPaintBox	AutoEditForm.Panel1.GSAPaint.Ris				
+TAutoEditForm	0xc81	TScrollBar	AutoEditForm.Panel1.GSAPaint.SB_V				
+TAutoEditForm	0xcc3	TScrollBar	AutoEditForm.Panel1.GSAPaint.SB_H				
+TAutoEditForm	0xd05	TPanel	AutoEditForm.Panel3	Panel3			
+TAutoEditForm	0xd68	TPageControl	AutoEditForm.Panel3.CompilePage				
+TAutoEditForm	0xdd3	TTabSheet	AutoEditForm.Panel3.CompilePage.TabSheet1	Сообщения			
+TAutoEditForm	0xdfb	TRichEdit	AutoEditForm.Panel3.CompilePage.TabSheet1.MInfo				
+TAutoEditForm	0xe60	TTabSheet	AutoEditForm.Panel3.CompilePage.TabSheet2	Таблица переходов			
+TAutoEditForm	0xe9d	TStringGrid	AutoEditForm.Panel3.CompilePage.TabSheet2.ST				
+TAutoEditForm	0xfbd	TTabSheet	AutoEditForm.Panel3.CompilePage.TabSheet3	Функции			
+TAutoEditForm	0xff0	TRichEdit	AutoEditForm.Panel3.CompilePage.TabSheet3.REFunc				
+TAutoEditForm	0x1057	TTabSheet	AutoEditForm.Panel3.CompilePage.TabSheet4	Пути			
+TAutoEditForm	0x1087	TRichEdit	AutoEditForm.Panel3.CompilePage.TabSheet4.REPath				
+TAutoEditForm	0x1103	TActionList	AutoEditForm.ActionList1				
+TAutoEditForm	0x1143	TAction	AutoEditForm.ActionList1.ADel				46
+TAutoEditForm	0x1181	TAction	AutoEditForm.ActionList1.ACompile	ACompile			16451
+TAutoEditForm	0x11da	TAction	AutoEditForm.ActionList1.AParameters	AParameters			
+TAutoEditForm	0x1230	TAction	AutoEditForm.ActionList1.AZoomIN	AZoomIN			
+TAutoEditForm	0x127a	TAction	AutoEditForm.ActionList1.AZoomOut	AZoomOut			
+TAutoParamForm	0x4	TAutoParamForm	AutoParamForm	Параметры автомата			
+TAutoParamForm	0x16d	TButton	AutoParamForm.Button1	OK			
+TAutoParamForm	0x1fc	TButton	AutoParamForm.Button2	Отмена			
+TAutoParamForm	0x270	TGroupBox	AutoParamForm.GroupBox1				
+TAutoParamForm	0x2d7	TLabel	AutoParamForm.GroupBox1.Label1	Td(вых-R)			
+TAutoParamForm	0x318	TLabel	AutoParamForm.GroupBox1.Label2	Td(вых-С)			
+TAutoParamForm	0x359	TEdit	AutoParamForm.GroupBox1.ERDelay				
+TAutoParamForm	0x39b	TEdit	AutoParamForm.GroupBox1.ETDelay				
+TAutoParamForm	0x3de	TButton	AutoParamForm.Button3	Помощь			
+TConfigForm	0x4	TConfigForm	ConfigForm	Конфигурация			
+TConfigForm	0x164	TButton	ConfigForm.Button1	OK			
+TConfigForm	0x1f5	TButton	ConfigForm.Button2	Отмена			
+TConfigForm	0x26b	TPageControl	ConfigForm.PageControl1				
+TConfigForm	0x2ef	TTabSheet	ConfigForm.PageControl1.TabSheet2	Настройки			
+TConfigForm	0x324	TGroupBox	ConfigForm.PageControl1.TabSheet2.GroupBox2	Автосохранение			
+TConfigForm	0x37b	TCheckBox	ConfigForm.PageControl1.TabSheet2.GroupBox2.CBLib	Библиотеки			
+TConfigForm	0x3cb	TGroupBox	ConfigForm.PageControl1.TabSheet2.GroupBox1	Каталоги			
+TConfigForm	0x444	TLabel	ConfigForm.PageControl1.TabSheet2.GroupBox1.Label1	Каталог библиотек			
+TConfigForm	0x4a5	TLabel	ConfigForm.PageControl1.TabSheet2.GroupBox1.Label2	Рабочий каталог			
+TConfigForm	0x504	TButton	ConfigForm.PageControl1.TabSheet2.GroupBox1.Button3	...			
+TConfigForm	0x57b	TButton	ConfigForm.PageControl1.TabSheet2.GroupBox1.Button4	...			
+TConfigForm	0x5f2	TComboBox	ConfigForm.PageControl1.TabSheet2.GroupBox1.ELib				
+TConfigForm	0x653	TComboBox	ConfigForm.PageControl1.TabSheet2.GroupBox1.EWork				
+TConfigForm	0x6b7	TTabSheet	ConfigForm.PageControl1.TabSheet3	Моделирование			
+TConfigForm	0x6f0	TGroupBox	ConfigForm.PageControl1.TabSheet3.GroupBox4	Пошаговое моделирование			
+TConfigForm	0x750	TLabel	ConfigForm.PageControl1.TabSheet3.GroupBox4.Label4	Шаг моделирования			
+TConfigForm	0x799	TEdit	ConfigForm.PageControl1.TabSheet3.GroupBox4.EStep				
+TConfigForm	0x7d2	TRadioGroup	ConfigForm.PageControl1.TabSheet3.RSynchro	Определение неустойчивости 			
+TConfigForm	0x8a6	TEdit	ConfigForm.PageControl1.TabSheet3.EMaxEvent				
+TConfigForm	0x8fc	TEdit	ConfigForm.PageControl1.TabSheet3.EMaxInterval				
+TConfigForm	0x956	TGroupBox	ConfigForm.PageControl1.TabSheet3.GroupBox3	Проверка			
+TConfigForm	0x9a8	TCheckBox	ConfigForm.PageControl1.TabSheet3.GroupBox3.CBFiltration	Фильтрация			
+TConfigForm	0x9fe	TEdit	ConfigForm.PageControl1.TabSheet3.GroupBox3.ELoadCapacity				
+TConfigForm	0xa58	TCheckBox	ConfigForm.PageControl1.TabSheet3.GroupBox3.CBLoadCapacity	Нагрузочная способность			
+TConfigForm	0xadb	TCheckBox	ConfigForm.PageControl1.TabSheet3.GroupBox3.CBOutInterSection	Наложение вых сигналов			
+TConfigForm	0xb44	TGroupBox	ConfigForm.PageControl1.TabSheet3.GroupBox7	Точность			
+TConfigForm	0xb96	TLabel	ConfigForm.PageControl1.TabSheet3.GroupBox7.Label10	Точность времени(разрядов)			
+TConfigForm	0xbea	TEdit	ConfigForm.PageControl1.TabSheet3.GroupBox7.EDispersion				
+TConfigForm	0xc42	TCheckBox	ConfigForm.PageControl1.TabSheet3.GroupBox7.CBDispersion	Разброс параметров(%)			
+TConfigForm	0xcbf	TEdit	ConfigForm.PageControl1.TabSheet3.GroupBox7.EPrecision				
+TConfigForm	0xd0f	TTabSheet	ConfigForm.PageControl1.TabSheet4	Цвета			
+TConfigForm	0xd40	TGroupBox	ConfigForm.PageControl1.TabSheet4.GroupBox5	Редактор			
+TConfigForm	0xd91	TLabel	ConfigForm.PageControl1.TabSheet4.GroupBox5.Label3	Фон			
+TConfigForm	0xdcc	TLabel	ConfigForm.PageControl1.TabSheet4.GroupBox5.Label5	Элементы			
+TConfigForm	0xe0c	TSpeedButton	ConfigForm.PageControl1.TabSheet4.GroupBox5.SpeedButton1	>>			
+TConfigForm	0xe6e	TSpeedButton	ConfigForm.PageControl1.TabSheet4.GroupBox5.SpeedButton2	>>			
+TConfigForm	0xed0	TSpeedButton	ConfigForm.PageControl1.TabSheet4.GroupBox5.SpeedButton3	>>			
+TConfigForm	0xf32	TLabel	ConfigForm.PageControl1.TabSheet4.GroupBox5.Label6	Выделенные элементы			
+TConfigForm	0xf7d	TEdit	ConfigForm.PageControl1.TabSheet4.GroupBox5.EBG				
+TConfigForm	0xfbd	TEdit	ConfigForm.PageControl1.TabSheet4.GroupBox5.ELine				
+TConfigForm	0xfff	TEdit	ConfigForm.PageControl1.TabSheet4.GroupBox5.ESel				
+TConfigForm	0x1041	TGroupBox	ConfigForm.PageControl1.TabSheet4.GroupBox6	Состояния переменных			
+TConfigForm	0x109f	TLabel	ConfigForm.PageControl1.TabSheet4.GroupBox6.Label7	Входное			
+TConfigForm	0x10de	TLabel	ConfigForm.PageControl1.TabSheet4.GroupBox6.Label8	Выход			
+TConfigForm	0x111b	TSpeedButton	ConfigForm.PageControl1.TabSheet4.GroupBox6.SpeedButton4	>>			
+TConfigForm	0x117d	TSpeedButton	ConfigForm.PageControl1.TabSheet4.GroupBox6.SpeedButton5	>>			
+TConfigForm	0x11df	TSpeedButton	ConfigForm.PageControl1.TabSheet4.GroupBox6.SpeedButton6	>>			
+TConfigForm	0x1241	TLabel	ConfigForm.PageControl1.TabSheet4.GroupBox6.Label9	Высокоомное			
+TConfigForm	0x1284	TEdit	ConfigForm.PageControl1.TabSheet4.GroupBox6.EIn				
+TConfigForm	0x12c3	TEdit	ConfigForm.PageControl1.TabSheet4.GroupBox6.EOut				
+TConfigForm	0x1303	TEdit	ConfigForm.PageControl1.TabSheet4.GroupBox6.EZ				
+TConfigForm	0x1343	TTabSheet	ConfigForm.PageControl1.TabSheet1	Диаграмма			
+TConfigForm	0x1378	TGroupBox	ConfigForm.PageControl1.TabSheet1.GroupBox8				
+TConfigForm	0x13e0	TCheckBox	ConfigForm.PageControl1.TabSheet1.GroupBox8.cbShowStable	Отображать неустойчивость			
+TConfigForm	0x1449	TButton	ConfigForm.Button5	Помощь			
+TConfigForm	0x14c7	TCheckBox	ConfigForm.CBConfig	Сохранить			
+TConfigForm	0x1533	TColorDialog	ConfigForm.ColorDialog1				
+TDiagram	0x4	TDiagram	Diagram	Временная диаграмма			
+TDiagram	0x1c5	TStatusBar	Diagram.StatusBar1				
+TDiagram	0x21d	TPanel	Diagram.Panel1	Panel1			
+TDiagram	0x277	TSpeedButton	Diagram.Panel1.SpeedButton1				
+TDiagram	0x533	TSpeedButton	Diagram.Panel1.SpeedButton2				
+TDiagram	0x7ef	TSpeedButton	Diagram.Panel1.SpeedButton3				
+TDiagram	0x83e	TSpeedButton	Diagram.Panel1.SpeedButton5				
+TDiagram	0xafa	TSpeedButton	Diagram.Panel1.SpeedButton4				
+TDiagram	0xdb6	TPanel	Diagram.Panel1.Panel2				
+TDiagram	0xe3d	TPaintBox	Diagram.Panel1.Panel2.PaintBox1				
+TDiagram	0xedb	TPaintBox	Diagram.Panel1.Panel2.PaintBox2				
+TDiagram	0xf39	TPaintBox	Diagram.Panel1.Panel2.PaintBox3				
+TDiagram	0xfdb	TPaintBox	Diagram.Panel1.Panel2.PaintBox4				
+TDiagram	0x1056	TComboBox	Diagram.Panel1.Panel2.ComboBox1				
+TDiagram	0x10dc	TScrollBar	Diagram.Panel1.ScrollBar2				
+TDiagram	0x11be	TScrollBar	Diagram.Panel1.ScrollBar1				
+TDiagram	0x1290	TPopupMenu	Diagram.PopupMenu1				
+TDiagram	0x12b4	TMenuItem	Diagram.PopupMenu1.N1	Вставить			
+TDiagram	0x12e6	TMenuItem	Diagram.PopupMenu1.N2	Удалить			
+TDiagram	0x1317	TMenuItem	Diagram.PopupMenu1.N3	Переместить вверх			
+TDiagram	0x1341	TMenuItem	Diagram.PopupMenu1.N4	Переместить вниз			
+TFEditCorp	0x4	TFEditCorp	FEditCorp	Редактор корпуса			
+TFEditCorp	0x190	TControlBar	FEditCorp.ControlBar1				
+TFEditCorp	0x1f7	TToolBar	FEditCorp.ControlBar1.TB_demo				
+TFEditCorp	0x294	TToolButton	FEditCorp.ControlBar1.TB_demo.ToolButton7		A_newlleg		
+TFEditCorp	0x2cd	TToolButton	FEditCorp.ControlBar1.TB_demo.ToolButton8		A_newrleg		
+TFEditCorp	0x306	TToolButton	FEditCorp.ControlBar1.TB_demo.ToolButton14		A_sec		
+TFEditCorp	0x33c	TToolButton	FEditCorp.ControlBar1.TB_demo.ToolButton17		A_newsep		
+TFEditCorp	0x375	TToolButton	FEditCorp.ControlBar1.TB_demo.ToolButton11		A_Reverse		
+TFEditCorp	0x3af	TToolButton	FEditCorp.ControlBar1.TB_demo.ToolButton12		A_Slash		
+TFEditCorp	0x3e7	TToolButton	FEditCorp.ControlBar1.TB_demo.ToolButton15		A_del		
+TFEditCorp	0x41e	TToolButton	FEditCorp.ControlBar1.TB_demo.ToolButton16	ToolButton16			
+TFEditCorp	0x486	TToolButton	FEditCorp.ControlBar1.TB_demo.ToolButton6		A_zoomin		
+TFEditCorp	0x4bf	TToolButton	FEditCorp.ControlBar1.TB_demo.ToolButton4		A_zoomout		
+TFEditCorp	0x4f9	TToolButton	FEditCorp.ControlBar1.TB_demo.ToolButton1	ToolButton1			
+TFEditCorp	0x55f	TToolButton	FEditCorp.ControlBar1.TB_demo.ToolButton2		A_Default		
+TFEditCorp	0x59b	TPanel	FEditCorp.Panel1	Panel1			
+TFEditCorp	0x5f5	TSplitter	FEditCorp.Panel1.Splitter2				
+TFEditCorp	0x654	TPanel	FEditCorp.Panel1.Panel2				
+TFEditCorp	0x6b1	TButton	FEditCorp.Panel1.Panel2.BitBtn4	OK			
+TFEditCorp	0x726	TButton	FEditCorp.Panel1.Panel2.BitBtn3	Cancel			
+TFEditCorp	0x781	TListView	FEditCorp.Panel1.ListView1				
+TFEditCorp	0x829	TPanel	FEditCorp.Panel1.P_color				
+TFEditCorp	0x86d	TSpeedButton	FEditCorp.Panel1.P_color.SpeedButton1	Цвет фона			
+TFEditCorp	0x8ba	TBitBtn	FEditCorp.Panel1.P_color.BitBtn1				
+TFEditCorp	0x900	TBitBtn	FEditCorp.Panel1.P_color.BitBtn2				
+TFEditCorp	0x94a	TGroupBox	FEditCorp.Panel1.P_color.GroupBox1	Цвет элемента			
+TFEditCorp	0x9a0	TSpeedButton	FEditCorp.Panel1.P_color.GroupBox1.SpeedButton3	Выбранный			
+TFEditCorp	0x9ed	TSpeedButton	FEditCorp.Panel1.P_color.GroupBox1.SpeedButton2	Обычнный			
+TFEditCorp	0xa39	TPanel	FEditCorp.Panel1.P_color.GroupBox1.P_clLine				
+TFEditCorp	0xa74	TPanel	FEditCorp.Panel1.P_color.GroupBox1.P_clact				
+TFEditCorp	0xaaf	TPanel	FEditCorp.Panel1.P_color.P_clfon				
+TFEditCorp	0xaea	TFrpaint	FEditCorp.Panel1.P_Edit				
+TFEditCorp	0xb37	TSpeedButton	FEditCorp.Panel1.P_Edit.SpeedButton2				
+TFEditCorp	0xb63	TSpeedButton	FEditCorp.Panel1.P_Edit.SpeedButton1				
+TFEditCorp	0xb8f	TSpeedButton	FEditCorp.Panel1.P_Edit.K_Center				
+TFEditCorp	0xbb7	TPaintBox	FEditCorp.Panel1.P_Edit.Ris				
+TFEditCorp	0xc8b	TScrollBar	FEditCorp.Panel1.P_Edit.SB_V				
+TFEditCorp	0xccb	TScrollBar	FEditCorp.Panel1.P_Edit.SB_H				
+TFEditCorp	0xd09	TEdit	FEditCorp.Panel1.P_Edit.Edit1				
+TFEditCorp	0xd36	TMainMenu	FEditCorp.MainMenu1				
+TFEditCorp	0xd6b	TMenuItem	FEditCorp.MainMenu1.N1	Файл			
+TFEditCorp	0xd87	TMenuItem	FEditCorp.MainMenu1.N1.N11	Новый			
+TFEditCorp	0xdb8	TMenuItem	FEditCorp.MainMenu1.N1.N4	Открыть			
+TFEditCorp	0xde9	TMenuItem	FEditCorp.MainMenu1.N1.N5	Сохранить			
+TFEditCorp	0xe0b	TMenuItem	FEditCorp.MainMenu1.N1.N6	-			
+TFEditCorp	0xe25	TMenuItem	FEditCorp.MainMenu1.N1.N7	Выход			
+TFEditCorp	0xe44	TMenuItem	FEditCorp.MainMenu1.N2	Правка			
+TFEditCorp	0xe62	TMenuItem	FEditCorp.MainMenu1.N2.N12		A_newlleg		
+TFEditCorp	0xe84	TMenuItem	FEditCorp.MainMenu1.N2.N13		A_newrleg		
+TFEditCorp	0xea6	TMenuItem	FEditCorp.MainMenu1.N2.N14		A_sec		
+TFEditCorp	0xec4	TMenuItem	FEditCorp.MainMenu1.N2.N20		A_newsep		
+TFEditCorp	0xee5	TMenuItem	FEditCorp.MainMenu1.N2.N21		A_Reverse		
+TFEditCorp	0xf07	TMenuItem	FEditCorp.MainMenu1.N2.N22		A_Slash		
+TFEditCorp	0xf27	TMenuItem	FEditCorp.MainMenu1.N2.N15		A_del		
+TFEditCorp	0xf45	TMenuItem	FEditCorp.MainMenu1.N2.N16	-			
+TFEditCorp	0xf60	TMenuItem	FEditCorp.MainMenu1.N2.N17		A_color		
+TFEditCorp	0xf80	TMenuItem	FEditCorp.MainMenu1.N2.N18		A_zoomin		
+TFEditCorp	0xfa1	TMenuItem	FEditCorp.MainMenu1.N2.N19		A_zoomout		
+TFEditCorp	0xfc4	TMenuItem	FEditCorp.MainMenu1.N3	Помощь			
+TFEditCorp	0xfe2	TMenuItem	FEditCorp.MainMenu1.N3.N8	Справка			
+TFEditCorp	0x1002	TMenuItem	FEditCorp.MainMenu1.N3.N9	-			
+TFEditCorp	0x101c	TMenuItem	FEditCorp.MainMenu1.N3.N10	О программе			
+TFEditCorp	0x1043	TImageList	FEditCorp.ImageList1				
+TFEditCorp	0x331b	TActionList	FEditCorp.ActionList1				
+TFEditCorp	0x3354	TAction	FEditCorp.ActionList1.A_newlleg	Левая ножка		Добавить левую ножку	
+TFEditCorp	0x33c1	TAction	FEditCorp.ActionList1.A_newrleg	Правая ножка		Добавить правую ножку	
+TFEditCorp	0x3430	TAction	FEditCorp.ActionList1.A_sec	Секция		Добавить секцию	
+TFEditCorp	0x348b	TAction	FEditCorp.ActionList1.A_newsep	Сепаратор		Добавить сепаратор после ножки	
+TFEditCorp	0x34fe	TAction	FEditCorp.ActionList1.A_del	Удалить		Удалить текущий элемент	46
+TFEditCorp	0x356d	TAction	FEditCorp.ActionList1.A_color	Цветовая схема		Цветовая схема	
+TFEditCorp	0x35b9	TAction	FEditCorp.ActionList1.A_zoomin	Увеличить		Увеличить изображение	
+TFEditCorp	0x3623	TAction	FEditCorp.ActionList1.A_zoomout	Уменьшить		Уменьшить изображение	
+TFEditCorp	0x368f	TAction	FEditCorp.ActionList1.A_Reverse	Изменение инверсии		Изменение инверсии	16457
+TFEditCorp	0x370d	TAction	FEditCorp.ActionList1.A_Slash	Фронт		Фронт сигнала	
+TFEditCorp	0x3769	TAction	FEditCorp.ActionList1.A_Default	A_Default			
+TFrpaint	0x4	TFrpaint	Frpaint				
+TFrpaint	0x8b	TSpeedButton	Frpaint.SpeedButton2				
+TFrpaint	0x3b8	TSpeedButton	Frpaint.SpeedButton1				
+TFrpaint	0x6e5	TSpeedButton	Frpaint.K_Center				
+TFrpaint	0x839	TPaintBox	Frpaint.Ris				
+TFrpaint	0x912	TScrollBar	Frpaint.SB_V				
+TFrpaint	0x9c4	TScrollBar	Frpaint.SB_H				
+TFrpaint	0xa66	TEdit	Frpaint.Edit1				
+TGenerEditForm	0x4	TGenerEditForm	GenerEditForm	Настройка генератора			
+TGenerEditForm	0x152	TGroupBox	GenerEditForm.GroupBox1				
+TGenerEditForm	0x1b9	TLabel	GenerEditForm.GroupBox1.Label1	Разрядность			
+TGenerEditForm	0x1fc	TEdit	GenerEditForm.GroupBox1.Edit1				
+TGenerEditForm	0x23b	TUpDown	GenerEditForm.GroupBox1.UpDown1				
+TGenerEditForm	0x2a6	TButton	GenerEditForm.Button1	OK			
+TGenerEditForm	0x335	TButton	GenerEditForm.Button2	Отмена			
+TGenerEditForm	0x3a9	TButton	GenerEditForm.Button3	Помощь			
+TGenerParamForm	0x4	TGenerParamForm	GenerParamForm	Параметры генератора			
+TGenerParamForm	0x155	TStringGrid	GenerParamForm.StringGrid1				
+TGenerParamForm	0x24c	TButton	GenerParamForm.Button1	OK			
+TGenerParamForm	0x2dc	TButton	GenerParamForm.Button2	Отмена			
+TGenerParamForm	0x351	TButton	GenerParamForm.Button3	Помощь			
+TLibForm	0x4	TLibForm	LibForm	Редактор библиотек			
+TLibForm	0x63a	TSplitter	LibForm.Splitter1				
+TLibForm	0x69f	TSplitter	LibForm.Splitter2				
+TLibForm	0x704	TControlBar	LibForm.ControlBar1				
+TLibForm	0x783	TToolBar	LibForm.ControlBar1.ToolBar1	Правка			
+TLibForm	0x83f	TToolButton	LibForm.ControlBar1.ToolBar1.ToolButton6		AAddGroup		
+TLibForm	0x878	TToolButton	LibForm.ControlBar1.ToolBar1.ToolButton5		AAddComp		
+TLibForm	0x8b0	TToolButton	LibForm.ControlBar1.ToolBar1.ToolButton12		ADelete		
+TLibForm	0x8e8	TToolButton	LibForm.ControlBar1.ToolBar1.ToolButton2	ToolButton2			
+TLibForm	0x94d	TToolButton	LibForm.ControlBar1.ToolBar1.ToolButton8		ACut		
+TLibForm	0x981	TToolButton	LibForm.ControlBar1.ToolBar1.ToolButton9		ACopy		
+TLibForm	0x9b6	TToolButton	LibForm.ControlBar1.ToolBar1.ToolButton10		APaste		
+TLibForm	0x9f8	TToolBar	LibForm.ControlBar1.TModel	Моделирование			
+TLibForm	0xad0	TToolButton	LibForm.ControlBar1.TModel.ModelButton		AModel		
+TLibForm	0xb10	TToolButton	LibForm.ControlBar1.TModel.SynchroButton	Авто	ASynchro		
+TLibForm	0xb62	TToolButton	LibForm.ControlBar1.TModel.ToolButton21		AStep		
+TLibForm	0xba2	TToolButton	LibForm.ControlBar1.TModel.ToolButton15	ToolButton15			
+TLibForm	0xc0a	TToolButton	LibForm.ControlBar1.TModel.ToolButton16		ADiagram		
+TLibForm	0xc4f	TToolBar	LibForm.ControlBar1.ToolBar3	Стандартная			
+TLibForm	0xd0f	TToolButton	LibForm.ControlBar1.ToolBar3.ToolButton33		ANew		
+TLibForm	0xd44	TToolButton	LibForm.ControlBar1.ToolBar3.ToolButton1		AOpen		
+TLibForm	0xd79	TToolButton	LibForm.ControlBar1.ToolBar3.ToolButton3		AClose		
+TLibForm	0xdaf	TToolButton	LibForm.ControlBar1.ToolBar3.ToolButton4	ToolButton4			
+TLibForm	0xe14	TToolButton	LibForm.ControlBar1.ToolBar3.ToolButton7		ASave		
+TLibForm	0xe49	TToolButton	LibForm.ControlBar1.ToolBar3.ToolButton19		ASaveAs		
+TLibForm	0xe81	TToolButton	LibForm.ControlBar1.ToolBar3.ToolButton20		ASaveAll		
+TLibForm	0xebc	TPanel	LibForm.DemoPanel	DemoPanel			
+TLibForm	0xf30	TFrpaint	LibForm.DemoPanel.PDemo				
+TLibForm	0xf64	TSpeedButton	LibForm.DemoPanel.PDemo.SpeedButton2				
+TLibForm	0xfb7	TSpeedButton	LibForm.DemoPanel.PDemo.SpeedButton1				
+TLibForm	0x1002	TSpeedButton	LibForm.DemoPanel.PDemo.K_Center				
+TLibForm	0x1045	TPaintBox	LibForm.DemoPanel.PDemo.Ris				
+TLibForm	0x10dd	TScrollBar	LibForm.DemoPanel.PDemo.SB_V				
+TLibForm	0x111b	TScrollBar	LibForm.DemoPanel.PDemo.SB_H				
+TLibForm	0x1159	TStatusBar	LibForm.StatusBar1				
+TLibForm	0x11c6	TPanel	LibForm.Panel1	Panel1			
+TLibForm	0x1226	TTreeView	LibForm.Panel1.LibTreeView				
+TLibForm	0x1387	TListView	LibForm.LibListView				
+TLibForm	0x152e	TMainMenu	LibForm.MainMenu1				
+TLibForm	0x1551	TMenuItem	LibForm.MainMenu1.LibFileMenu	Файл			
+TLibForm	0x1576	TMenuItem	LibForm.MainMenu1.LibFileMenu.New1		ANew		
+TLibForm	0x1594	TMenuItem	LibForm.MainMenu1.LibFileMenu.AOpen1		AOpen		
+TLibForm	0x15b5	TMenuItem	LibForm.MainMenu1.LibFileMenu.ASave1		ASave		
+TLibForm	0x15d6	TMenuItem	LibForm.MainMenu1.LibFileMenu.ASaveAs1		ASaveAs		
+TLibForm	0x15fb	TMenuItem	LibForm.MainMenu1.LibFileMenu.AClose1		AClose		
+TLibForm	0x161e	TMenuItem	LibForm.MainMenu1.LibFileMenu.AExit1	-			
+TLibForm	0x163c	TMenuItem	LibForm.MainMenu1.LibFileMenu.AExit2		AExit		
+TLibForm	0x165e	TMenuItem	LibForm.MainMenu1.LibEditMenu	Редактор			
+TLibForm	0x1687	TMenuItem	LibForm.MainMenu1.LibEditMenu.N2		AUndo		
+TLibForm	0x16a4	TMenuItem	LibForm.MainMenu1.LibEditMenu.Redo1		ARedo		
+TLibForm	0x16c4	TMenuItem	LibForm.MainMenu1.LibEditMenu.N3	-			
+TLibForm	0x16de	TMenuItem	LibForm.MainMenu1.LibEditMenu.AAddComp1		AAddComp		
+TLibForm	0x1705	TMenuItem	LibForm.MainMenu1.LibEditMenu.AAddGroup1		AAddGroup		
+TLibForm	0x172e	TMenuItem	LibForm.MainMenu1.LibEditMenu.ADelete1		ADelete		
+TLibForm	0x1753	TMenuItem	LibForm.MainMenu1.LibEditMenu.ASort1		ASort		
+TLibForm	0x1774	TMenuItem	LibForm.MainMenu1.LibEditMenu.ACut1	-			
+TLibForm	0x17a6	TMenuItem	LibForm.MainMenu1.LibEditMenu.ACut2		ACut		
+TLibForm	0x17c5	TMenuItem	LibForm.MainMenu1.LibEditMenu.ACopy1		ACopy		
+TLibForm	0x17e6	TMenuItem	LibForm.MainMenu1.LibEditMenu.APaste1		APaste		
+TLibForm	0x1809	TMenuItem	LibForm.MainMenu1.LibEditMenu.N1	-			
+TLibForm	0x1823	TMenuItem	LibForm.MainMenu1.LibEditMenu.N4		AEdit		
+TLibForm	0x1840	TMenuItem	LibForm.MainMenu1.LibEditMenu.N5		AParam		
+TLibForm	0x185e	TMenuItem	LibForm.MainMenu1.LibEditMenu.N15		ACorpusEdit		
+TLibForm	0x1882	TMenuItem	LibForm.MainMenu1.LibEditMenu.N16		AVarEdit		
+TLibForm	0x18a3	TMenuItem	LibForm.MainMenu1.LibEditMenu.N6		ADescription		
+TLibForm	0x18c9	TActionList	LibForm.LibActions				
+TLibForm	0x190f	TAction	LibForm.LibActions.AEdit	Настройка...		Настройка...	
+TLibForm	0x1960	TAction	LibForm.LibActions.AOpen	Подключить		Подключить	16463
+TLibForm	0x19c6	TAction	LibForm.LibActions.ASave	Сохранить		Сохранить	16467
+TLibForm	0x1a2a	TAction	LibForm.LibActions.ASaveAs	Сохранить как...		Сохранить как...	16449
+TLibForm	0x1aa0	TAction	LibForm.LibActions.ASaveAll	Сохранить все		Сохранить все	
+TLibForm	0x1b06	TAction	LibForm.LibActions.AClose	Отключить		Отключить	16451
+TLibForm	0x1b6c	TAction	LibForm.LibActions.AExit	Выход		Выход	16472
+TLibForm	0x1bb0	TAction	LibForm.LibActions.ASort	Сортировка		Сортировка	
+TLibForm	0x1bfd	TAction	LibForm.LibActions.AAddGroup	Добавить группу		Добавить группу	
+TLibForm	0x1c69	TAction	LibForm.LibActions.AAddComp	Добавить компонент...		Добавить компонент...	45
+TLibForm	0x1cea	TAction	LibForm.LibActions.ANew	Новая библиотека		Новая библиотека	16462
+TLibForm	0x1d5a	TAction	LibForm.LibActions.AVarEdit	Редактор переменных...		Редактор переменных...	
+TLibForm	0x1dc5	TAction	LibForm.LibActions.ACopy	Копировать		Копировать	16451
+TLibForm	0x1e2b	TAction	LibForm.LibActions.APaste	Вставить		Вставить	16470
+TLibForm	0x1e8f	TAction	LibForm.LibActions.ADelete	Удалить		Удалить	16430
+TLibForm	0x1ef3	TAction	LibForm.LibActions.ACut	Вырезать		Вырезать	16472
+TLibForm	0x1f53	TAction	LibForm.LibActions.AUndo	Undo			16469
+TLibForm	0x1f8a	TAction	LibForm.LibActions.ARedo	Redo			16466
+TLibForm	0x1fc1	TAction	LibForm.LibActions.AParam	Параметры...		Параметры...	
+TLibForm	0x2021	TAction	LibForm.LibActions.ADescription	Описание...		Описание...	16452
+TLibForm	0x206b	TAction	LibForm.LibActions.ACorpusEdit	Редактор корпуса...		Редактор корпуса...	
+TLibForm	0x20e3	TAction	LibForm.LibActions.AModel	Тест		Моделирование	
+TLibForm	0x213c	TAction	LibForm.LibActions.ASynchro	Синхро		Синхро	
+TLibForm	0x2194	TAction	LibForm.LibActions.AStep	Такт		Такт	83
+TLibForm	0x21ed	TAction	LibForm.LibActions.AAddMacros	Вставить макрос		Вставить макрос	
+TLibForm	0x225b	TAction	LibForm.LibActions.ARename	Переименовать		Переименовать	
+TLibForm	0x2298	TAction	LibForm.LibActions.AGenerMacros	Создать макрос...		Создать макрос...	
+TLibForm	0x2301	TAction	LibForm.LibActions.ADefCorp	Корпус  по умолчанию		Корпус  по умолчанию	
+TLibForm	0x2375	TAction	LibForm.LibActions.AGener	Генератор		Генератор	71
+TLibForm	0x23cd	TAction	LibForm.LibActions.ADiagram	Диаграмма		Диаграмма	32836
+TLibForm	0x2439	TAction	LibForm.LibActions.ATable	Таблица		Таблица	32852
+TLibForm	0x249e	TOpenDialog	LibForm.LibOpenDialog				
+TLibForm	0x256d	TSaveDialog	LibForm.LibSaveDialog				
+TLibForm	0x261b	TPopupMenu	LibForm.ComponentPopup				
+TLibForm	0x2665	TMenuItem	LibForm.ComponentPopup.N7		AEdit		
+TLibForm	0x2682	TMenuItem	LibForm.ComponentPopup.N8		AParam		
+TLibForm	0x26a0	TMenuItem	LibForm.ComponentPopup.N17		ACorpusEdit		
+TLibForm	0x26c4	TMenuItem	LibForm.ComponentPopup.N9		ADescription		
+TLibForm	0x26e8	TMenuItem	LibForm.ComponentPopup.N10		ARename		
+TLibForm	0x2708	TMenuItem	LibForm.ComponentPopup.N11		AGenerMacros		
+TMacrosParamForm	0x4	TMacrosParamForm	MacrosParamForm	Параметры макроса			
+TMacrosParamForm	0x136	TButton	MacrosParamForm.Button1	OK			
+TMacrosParamForm	0x1c5	TButton	MacrosParamForm.Button2	Отмена			
+TMacrosParamForm	0x23a	TGroupBox	MacrosParamForm.GroupBox1				
+TMacrosParamForm	0x298	TLabel	MacrosParamForm.GroupBox1.Label1	Временной коэффициент			
+TMacrosParamForm	0x2e6	TEdit	MacrosParamForm.GroupBox1.ETimeScale				
+TMacrosParamForm	0x34b	TButton	MacrosParamForm.Button3	Помощь			
+TMainForm	0x4	TMainForm	MainForm	AFDK cracked by Sergey Nesterenko v2			
+TMainForm	0x686	TSplitter	MainForm.Splitter1				
+TMainForm	0x6eb	TStatusBar	MainForm.MainStatus				
+TMainForm	0x763	TControlBar	MainForm.ControlBar1				
+TMainForm	0x83c	TToolBar	MainForm.ControlBar1.TStandart	Стандартная			
+TMainForm	0x906	TToolButton	MainForm.ControlBar1.TStandart.ToolButton1		ANew	Создать	
+TMainForm	0x948	TToolButton	MainForm.ControlBar1.TStandart.ToolButton2		AOpen	Открыть	
+TMainForm	0x98b	TToolButton	MainForm.ControlBar1.TStandart.ToolButton3		ASave	Сохранить	
+TMainForm	0x9d0	TToolButton	MainForm.ControlBar1.TStandart.ToolButton4	ToolButton4			
+TMainForm	0xa35	TToolButton	MainForm.ControlBar1.TStandart.ToolButton8		ACut	Вырезать	
+TMainForm	0xa78	TToolButton	MainForm.ControlBar1.TStandart.ToolButton9		ACopy	Копировать	
+TMainForm	0xabe	TToolButton	MainForm.ControlBar1.TStandart.K_Paste		APaste	Вставить	
+TMainForm	0xaff	TToolButton	MainForm.ControlBar1.TStandart.ToolButton22		ADel	Удалить	
+TMainForm	0xb43	TToolButton	MainForm.ControlBar1.TStandart.ToolButton11	ToolButton11			
+TMainForm	0xbab	TToolButton	MainForm.ControlBar1.TStandart.ToolButton23		AZoomIn	Увеличить	
+TMainForm	0xbf4	TToolButton	MainForm.ControlBar1.TStandart.ToolButton24		AZoomOut	Уменьшить	
+TMainForm	0xc3f	TToolBar	MainForm.ControlBar1.TEdit	Редактор			
+TMainForm	0xce0	TToolButton	MainForm.ControlBar1.TEdit.K_Vid		AVid	Выделение	
+TMainForm	0xd3d	TToolButton	MainForm.ControlBar1.TEdit.K_Corp		AElement		
+TMainForm	0xd89	TToolButton	MainForm.ControlBar1.TEdit.K_Line		ALine	Линия	
+TMainForm	0xdde	TToolButton	MainForm.ControlBar1.TEdit.K_NameLine		AName	Переменная	
+TMainForm	0xe3c	TToolButton	MainForm.ControlBar1.TEdit.K_Track		ATrack	Захват	
+TMainForm	0xe95	TToolBar	MainForm.ControlBar1.TTools	Инструменты			
+TMainForm	0xf81	TToolButton	MainForm.ControlBar1.TTools.ToolButton6		ADiagram		
+TMainForm	0xfc3	TToolButton	MainForm.ControlBar1.TTools.ToolButton7		ATable		
+TMainForm	0x1004	TToolBar	MainForm.ControlBar1.TModel	Моделирование			
+TMainForm	0x10f1	TToolButton	MainForm.ControlBar1.TModel.ToolButton15		AEdit		
+TMainForm	0x114a	TToolButton	MainForm.ControlBar1.TModel.ModelButton		AModel		
+TMainForm	0x11b4	TToolButton	MainForm.ControlBar1.TModel.SynchroButton		ASynchro		
+TMainForm	0x1209	TToolButton	MainForm.ControlBar1.TModel.ToolButton19	ToolButton5			
+TMainForm	0x1270	TToolButton	MainForm.ControlBar1.TModel.ToolButton20		AStep1		
+TMainForm	0x12b2	TToolButton	MainForm.ControlBar1.TModel.ToolButton21		AStep10		
+TMainForm	0x12f5	TToolButton	MainForm.ControlBar1.TModel.ToolButton25		AStep100		
+TMainForm	0x133b	TPanel	MainForm.Panel1	Panel1			
+TMainForm	0x1393	TTreeView	MainForm.Panel1.MainTreeView				
+TMainForm	0x14b7	TMainMenu	MainForm.MainMenu1				
+TMainForm	0x14fc	TMenuItem	MainForm.MainMenu1.FileMenu	Файл			
+TMainForm	0x1565	TMenuItem	MainForm.MainMenu1.FileMenu.N1		ANew		
+TMainForm	0x1581	TMenuItem	MainForm.MainMenu1.FileMenu.N2		AOpen		
+TMainForm	0x159e	TMenuItem	MainForm.MainMenu1.FileMenu.N3		ASave		
+TMainForm	0x15bb	TMenuItem	MainForm.MainMenu1.FileMenu.N4		ASaveAS		
+TMainForm	0x15da	TMenuItem	MainForm.MainMenu1.FileMenu.N6		AClose		
+TMainForm	0x15f8	TMenuItem	MainForm.MainMenu1.FileMenu.N7	-			
+TMainForm	0x1612	TMenuItem	MainForm.MainMenu1.FileMenu.N8		AExit		
+TMainForm	0x1630	TMenuItem	MainForm.MainMenu1.EditMenu	Правка			
+TMainForm	0x1663	TMenuItem	MainForm.MainMenu1.EditMenu.N24		ACut		
+TMainForm	0x1680	TMenuItem	MainForm.MainMenu1.EditMenu.N23		ACopy		
+TMainForm	0x169e	TMenuItem	MainForm.MainMenu1.EditMenu.N25		APaste		
+TMainForm	0x16bd	TMenuItem	MainForm.MainMenu1.EditMenu.N26		ADel		
+TMainForm	0x16db	TMenuItem	MainForm.MainMenu1.N5	Проект			
+TMainForm	0x1708	TMenuItem	MainForm.MainMenu1.N5.N18		ACorpus		
+TMainForm	0x1728	TMenuItem	MainForm.MainMenu1.N5.N21		ACorpusEdit		
+TMainForm	0x174c	TMenuItem	MainForm.MainMenu1.N5.N29		ACompile		
+TMainForm	0x176d	TMenuItem	MainForm.MainMenu1.N5.N17		AAddToLib		
+TMainForm	0x178f	TMenuItem	MainForm.MainMenu1.N5.N36	-			
+TMainForm	0x17aa	TMenuItem	MainForm.MainMenu1.N5.N35		AProjConfig		
+TMainForm	0x17cf	TMenuItem	MainForm.MainMenu1.N27	Моделирование			
+TMainForm	0x1804	TMenuItem	MainForm.MainMenu1.N27.N19		AStep		
+TMainForm	0x1822	TMenuItem	MainForm.MainMenu1.N27.N28		AWorkThrough		
+TMainForm	0x1847	TMenuItem	MainForm.MainMenu1.N27.N22		AWorkTo		
+TMainForm	0x1867	TMenuItem	MainForm.MainMenu1.N27.N31		AGenerator		
+TMainForm	0x188b	TMenuItem	MainForm.MainMenu1.ViewMenu	Инструменты			
+TMainForm	0x18c3	TMenuItem	MainForm.MainMenu1.ViewMenu.ALibEdit1		ALibEdit		32844
+TMainForm	0x18f8	TMenuItem	MainForm.MainMenu1.ViewMenu.N15		AConfig		
+TMainForm	0x1918	TMenuItem	MainForm.MainMenu1.ViewMenu.N12	-			
+TMainForm	0x1933	TMenuItem	MainForm.MainMenu1.ViewMenu.N33		ADiagram		
+TMainForm	0x1954	TMenuItem	MainForm.MainMenu1.ViewMenu.N34		ATable		
+TMainForm	0x1974	TMenuItem	MainForm.MainMenu1.WindowMenu	Окно			
+TMainForm	0x19a7	TMenuItem	MainForm.MainMenu1.WindowMenu.N9		ACascade		
+TMainForm	0x19c7	TMenuItem	MainForm.MainMenu1.WindowMenu.N10		ATileHor		
+TMainForm	0x19e8	TMenuItem	MainForm.MainMenu1.WindowMenu.N13		ATileVert		
+TMainForm	0x1a0a	TMenuItem	MainForm.MainMenu1.WindowMenu.AZoomIn1		AZoomIn		
+TMainForm	0x1a2f	TMenuItem	MainForm.MainMenu1.WindowMenu.AZoomOut1		AZoomOut		
+TMainForm	0x1a57	TMenuItem	MainForm.MainMenu1.HelpMenu	?			
+TMainForm	0x1a85	TMenuItem	MainForm.MainMenu1.HelpMenu.N20		AAbout		
+TMainForm	0x1aa4	TMenuItem	MainForm.MainMenu1.HelpMenu.N11		AHelp		
+TMainForm	0x1ac4	TActionList	MainForm.ActionList1				
+TMainForm	0x1b1e	TAction	MainForm.ActionList1.ANew	Создать...			16462
+TMainForm	0x1b71	TAction	MainForm.ActionList1.AOpen	Открыть...			16463
+TMainForm	0x1bc6	TAction	MainForm.ActionList1.ASave	Сохранить			16467
+TMainForm	0x1c1a	TAction	MainForm.ActionList1.ASaveAS	Сохранить как...			16449
+TMainForm	0x1c79	TAction	MainForm.ActionList1.AClose	Закрыть			16499
+TMainForm	0x1ccd	TAction	MainForm.ActionList1.AExit	Выход			32883
+TMainForm	0x1d1f	TAction	MainForm.ActionList1.AHelp	Помощь...			
+TMainForm	0x1d67	TAction	MainForm.ActionList1.ACopy	Копировать			16451
+TMainForm	0x1dbc	TAction	MainForm.ActionList1.ACut	Вырезать			16472
+TMainForm	0x1e0d	TAction	MainForm.ActionList1.APaste	Вставить			16470
+TMainForm	0x1e62	TAction	MainForm.ActionList1.AAddToLib	Добавить в библиотеку...			
+TMainForm	0x1ec1	TAction	MainForm.ActionList1.ALibEdit	Редактор библиотек			
+TMainForm	0x1f18	TAction	MainForm.ActionList1.AUndo	Undo			16474
+TMainForm	0x1f4f	TAction	MainForm.ActionList1.ARedo	Redo			24666
+TMainForm	0x1f86	TAction	MainForm.ActionList1.ACorpusEdit	Редактор корпуса...			
+TMainForm	0x1fe4	TAction	MainForm.ActionList1.AModel	Модель			120
+TMainForm	0x2036	TAction	MainForm.ActionList1.AAbout	О программе...			
+TMainForm	0x2078	TAction	MainForm.ActionList1.ASynchro	Авто			
+TMainForm	0x20c1	TAction	MainForm.ActionList1.AStep100	100		100 тактов	
+TMainForm	0x211a	TAction	MainForm.ActionList1.AStep10	10		10 тактов	
+TMainForm	0x216f	TAction	MainForm.ActionList1.AStep1	1		1 такт	
+TMainForm	0x21be	TAction	MainForm.ActionList1.AStep	Шаг		Шаг	83
+TMainForm	0x2215	TAction	MainForm.ActionList1.AVarEdit	Редактор переменных...			
+TMainForm	0x2263	TAction	MainForm.ActionList1.ASaveConfig	Сохранить			
+TMainForm	0x22aa	TAction	MainForm.ActionList1.AConfig	Настройки...			
+TMainForm	0x22f9	TAction	MainForm.ActionList1.ATileVert	Разделить по вертикали			
+TMainForm	0x2356	TAction	MainForm.ActionList1.ATileHor	Разделить по горизонтали			
+TMainForm	0x23b3	TAction	MainForm.ActionList1.ACascade	Каскадом			
+TMainForm	0x2400	TAction	MainForm.ActionList1.AZoomIn	Увеличить			
+TMainForm	0x244c	TAction	MainForm.ActionList1.AZoomOut	Уменьшить			
+TMainForm	0x249a	TAction	MainForm.ActionList1.AZoomCenter	AZoomCenter			
+TMainForm	0x24d2	TAction	MainForm.ActionList1.ADel	Удалить			46
+TMainForm	0x2521	TAction	MainForm.ActionList1.AVid	Вид			
+TMainForm	0x2561	TAction	MainForm.ActionList1.ALine	Линия			
+TMainForm	0x25a5	TAction	MainForm.ActionList1.AElement	Элемент		Элемент	
+TMainForm	0x25ff	TAction	MainForm.ActionList1.ATrack	Автоперетаскивание			
+TMainForm	0x2652	TAction	MainForm.ActionList1.AName	Именованый узел			
+TMainForm	0x26a0	TAction	MainForm.ActionList1.ACorpus	Корпус микросхемы			
+TMainForm	0x26f4	TAction	MainForm.ActionList1.AGenerator	Генератор			71
+TMainForm	0x2744	TAction	MainForm.ActionList1.ATable	Таблица			32852
+TMainForm	0x279a	TAction	MainForm.ActionList1.ADiagram	Диаграмма			32836
+TMainForm	0x27f6	TAction	MainForm.ActionList1.AProjConfig	Настройка...			
+TMainForm	0x284d	TAction	MainForm.ActionList1.AWorkThrough	Отработать интервал...			
+TMainForm	0x28b0	TAction	MainForm.ActionList1.AWorkTo	Отработать до ...			
+TMainForm	0x28f7	TAction	MainForm.ActionList1.ACompile	Компиляция			32835
+TMainForm	0x2954	TAction	MainForm.ActionList1.AParameters	Параметры...			
+TMainForm	0x29ab	TAction	MainForm.ActionList1.APastePopUp	Вставить			
+TMainForm	0x29fe	TAction	MainForm.ActionList1.AEdit	Редактор			
+TMainForm	0x2a46	TOpenDialog	MainForm.OpenDialog1				
+TMainForm	0x2af0	TSaveDialog	MainForm.SaveDialog1				
+TMainForm	0x2b9c	TImageList	MainForm.ComponentImages				
+TMainForm	0x9292	TImageList	MainForm.StandartImages				
+TMainForm	0x13d6e	TDdeServerConv	MainForm.AFDKDDE				
+TMemEditForm	0x4	TMemEditForm	MemEditForm	Редактирование ЗУ			
+TMemEditForm	0x14c	TGroupBox	MemEditForm.GroupBox1	Рвзрядность			
+TMemEditForm	0x1c8	TLabel	MemEditForm.GroupBox1.Label1	Разрядность адреса			
+TMemEditForm	0x212	TLabel	MemEditForm.GroupBox1.Label2	Разрядность данных			
+TMemEditForm	0x25c	TEdit	MemEditForm.GroupBox1.Edit1				
+TMemEditForm	0x29c	TUpDown	MemEditForm.GroupBox1.UAdr				
+TMemEditForm	0x303	TEdit	MemEditForm.GroupBox1.Edit2				
+TMemEditForm	0x343	TUpDown	MemEditForm.GroupBox1.UData				
+TMemEditForm	0x3ac	TButton	MemEditForm.Button1	OK			
+TMemEditForm	0x43c	TButton	MemEditForm.Button2	Отмена			
+TMemEditForm	0x4b1	TRadioGroup	MemEditForm.RRom	Тип ЗУ			
+TMemEditForm	0x556	TCheckBox	MemEditForm.CDuplex	Совмещенные шины данных			
+TMemEditForm	0x5b5	TButton	MemEditForm.Button3	Помощь			
+TMemParamForm	0x4	TMemParamForm	MemParamForm	Параметры ЗУ			
+TMemParamForm	0x161	TButton	MemParamForm.Button1	OK			
+TMemParamForm	0x1f1	TButton	MemParamForm.Button2	Отмена			
+TMemParamForm	0x267	TGroupBox	MemParamForm.GroupBox1				
+TMemParamForm	0x2cf	TLabel	MemParamForm.GroupBox1.LCA	Td(накопитель-адрес)			
+TMemParamForm	0x318	TLabel	MemParamForm.GroupBox1.LCs	Td(выход-Cs)			
+TMemParamForm	0x359	TLabel	MemParamForm.GroupBox1.LDR	Td(выход-накопитель)			
+TMemParamForm	0x3a2	TLabel	MemParamForm.GroupBox1.LDW	TD(накопитель-вход)			
+TMemParamForm	0x3eb	TLabel	MemParamForm.GroupBox1.Label1	Td(выход-RD)			
+TMemParamForm	0x430	TEdit	MemParamForm.GroupBox1.EAddr				
+TMemParamForm	0x48c	TEdit	MemParamForm.GroupBox1.EWrite				
+TMemParamForm	0x4ea	TEdit	MemParamForm.GroupBox1.ERead				
+TMemParamForm	0x546	TEdit	MemParamForm.GroupBox1.ECS				
+TMemParamForm	0x59e	TEdit	MemParamForm.GroupBox1.ERD				
+TMemParamForm	0x5f7	TButton	MemParamForm.GroupBox1.StoreButton	Редактор памяти			
+TMemParamForm	0x68b	TButton	MemParamForm.Button3	Help			
+TPlmEditForm	0x4	TPlmEditForm	PlmEditForm	Настройка ПЛМ			
+TPlmEditForm	0x159	TPanel	PlmEditForm.Panel1				
+TPlmEditForm	0x1ba	TLabel	PlmEditForm.Panel1.Label1	Разрядность входов (X)			
+TPlmEditForm	0x208	TLabel	PlmEditForm.Panel1.Label2	Разрядность выходов (Y)			
+TPlmEditForm	0x258	TEdit	PlmEditForm.Panel1.edtX				
+TPlmEditForm	0x2b9	TEdit	PlmEditForm.Panel1.edtY				
+TPlmEditForm	0x31a	TCheckBox	PlmEditForm.Panel1.cbCS	Выбор модуля(CS)			
+TPlmEditForm	0x36f	TButton	PlmEditForm.Button1	OK			
+TPlmEditForm	0x3fe	TButton	PlmEditForm.Button2	Отмена			
+TPlmEditForm	0x472	TButton	PlmEditForm.Button3	Помощь			
+TPlmParamForm	0x4	TPlmParamForm	PlmParamForm	Параметры ПЛМ			
+TPlmParamForm	0x180	TButton	PlmParamForm.Button1	OK			
+TPlmParamForm	0x210	TButton	PlmParamForm.Button2	Отмена			
+TPlmParamForm	0x286	TButton	PlmParamForm.Button3	Помощь			
+TPlmParamForm	0x2ee	TPageControl	PlmParamForm.PageControl1				
+TPlmParamForm	0x372	TTabSheet	PlmParamForm.PageControl1.TabSheet1	Таблица настройки			
+TPlmParamForm	0x3a2	TStringGrid	PlmParamForm.PageControl1.TabSheet1.sgTable				
+TPlmParamForm	0x4ff	TToolBar	PlmParamForm.PageControl1.TabSheet1.ToolBar1	ToolBar1			
+TPlmParamForm	0x5e4	TToolButton	PlmParamForm.PageControl1.TabSheet1.ToolBar1.ToolButton2		acAdd		
+TPlmParamForm	0x63d	TToolButton	PlmParamForm.PageControl1.TabSheet1.ToolBar1.ToolButton3		acDelete		
+TPlmParamForm	0x69b	TTabSheet	PlmParamForm.PageControl1.TabSheet2	Временные параметры			
+TPlmParamForm	0x6da	TLabel	PlmParamForm.PageControl1.TabSheet2.Label1	Td(вых-вх)			
+TPlmParamForm	0x71c	TLabel	PlmParamForm.PageControl1.TabSheet2.lblCsDelay	Td(вых-вх)			
+TPlmParamForm	0x762	TEdit	PlmParamForm.PageControl1.TabSheet2.edtDelay				
+TPlmParamForm	0x7cb	TEdit	PlmParamForm.PageControl1.TabSheet2.edtCsDelay				
+TPlmParamForm	0x83a	TActionList	PlmParamForm.ActionList1				
+TPlmParamForm	0x86e	TAction	PlmParamForm.ActionList1.acAdd	acAdd			45
+TPlmParamForm	0x8bd	TAction	PlmParamForm.ActionList1.acDelete	acDelete			46
+TPlmParamForm	0x916	TImageList	PlmParamForm.ImageList1				
+TPrimEditForm	0x4	TPrimEditForm	PrimEditForm	Настройка логического элемента			
+TPrimEditForm	0x198	TButton	PrimEditForm.Button1	OK			
+TPrimEditForm	0x20d	TButton	PrimEditForm.Button2	Отмена			
+TPrimEditForm	0x268	TGroupBox	PrimEditForm.GroupBox1	Входы			
+TPrimEditForm	0x2b6	TLabel	PrimEditForm.GroupBox1.Label2	Разрядность			
+TPrimEditForm	0x2f9	TEdit	PrimEditForm.GroupBox1.EInpBitCount				
+TPrimEditForm	0x340	TGroupBox	PrimEditForm.GroupBox2	Выход			
+TPrimEditForm	0x38f	TLabel	PrimEditForm.GroupBox2.Label3	Логическая операция			
+TPrimEditForm	0x3da	TComboBox	PrimEditForm.GroupBox2.FuncComboBox				
+TPrimEditForm	0x43e	TGroupBox	PrimEditForm.GroupBox3	Управляющие входы			
+TPrimEditForm	0x498	TCheckBox	PrimEditForm.GroupBox3.CCs	Выбор модуля (CS)			
+TPrimEditForm	0x4ed	TButton	PrimEditForm.Button3	Помощь			
+TPrimParamForm	0x4	TPrimParamForm	PrimParamForm	Параметры логического элемента			
+TPrimParamForm	0x17f	TButton	PrimParamForm.Button1	OK			
+TPrimParamForm	0x20e	TButton	PrimParamForm.Button2	Отмена			
+TPrimParamForm	0x282	TGroupBox	PrimParamForm.GroupBox1				
+TPrimParamForm	0x2e1	TLabel	PrimParamForm.GroupBox1.Label1	Td(вых-вх)			
+TPrimParamForm	0x323	TLabel	PrimParamForm.GroupBox1.Label2	Td(вых-СS)			
+TPrimParamForm	0x365	TEdit	PrimParamForm.GroupBox1.EDelay				
+TPrimParamForm	0x3a6	TEdit	PrimParamForm.GroupBox1.ECSDelay				
+TPrimParamForm	0x3ea	TButton	PrimParamForm.Button3	Помощь			
+TProjectConfig	0x4	TProjectConfig	ProjectConfig	Настройки проекта			
+TProjectConfig	0x163	TPageControl	ProjectConfig.PageControl1				
+TProjectConfig	0x1e7	TTabSheet	ProjectConfig.PageControl1.TabSheet2	Переменные			
+TProjectConfig	0x21d	TGroupBox	ProjectConfig.PageControl1.TabSheet2.GroupBox2				
+TProjectConfig	0x285	TLabel	ProjectConfig.PageControl1.TabSheet2.GroupBox2.Label3	Внутренние			
+TProjectConfig	0x2c7	TLabel	ProjectConfig.PageControl1.TabSheet2.GroupBox2.Label4	Внешние			
+TProjectConfig	0x307	TButton	ProjectConfig.PageControl1.TabSheet2.GroupBox2.Button3	>			
+TProjectConfig	0x364	TButton	ProjectConfig.PageControl1.TabSheet2.GroupBox2.Button4	<			
+TProjectConfig	0x3c1	TListView	ProjectConfig.PageControl1.TabSheet2.GroupBox2.IntList				
+TProjectConfig	0x4ff	TListView	ProjectConfig.PageControl1.TabSheet2.GroupBox2.ExtList				
+TProjectConfig	0x632	TButton	ProjectConfig.PageControl1.TabSheet2.GroupBox2.Button5	>>			
+TProjectConfig	0x690	TButton	ProjectConfig.PageControl1.TabSheet2.GroupBox2.Button6	<<			
+TProjectConfig	0x6f2	TButton	ProjectConfig.Button1	OK			
+TProjectConfig	0x783	TButton	ProjectConfig.Button2	Cancel			
+TProjectConfig	0x7f9	TButton	ProjectConfig.Button7	Help			
+TProjectForm	0x4	TProjectForm	ProjectForm				
+TProjectForm	0x236	TPanel	ProjectForm.Panel1				
+TProjectForm	0x280	TSplitter	ProjectForm.Panel1.Splitter1				
+TProjectForm	0x2f8	TPanel	ProjectForm.Panel1.PanelCorpus	PanelCorpus			
+TProjectForm	0x35a	TFrpaint	ProjectForm.Panel1.PanelCorpus.PCorpus				
+TProjectForm	0x39d	TSpeedButton	ProjectForm.Panel1.PanelCorpus.PCorpus.SpeedButton2				
+TProjectForm	0x3c9	TSpeedButton	ProjectForm.Panel1.PanelCorpus.PCorpus.SpeedButton1				
+TProjectForm	0x3f5	TSpeedButton	ProjectForm.Panel1.PanelCorpus.PCorpus.K_Center				
+TProjectForm	0x43b	TPaintBox	ProjectForm.Panel1.PanelCorpus.PCorpus.Ris				
+TProjectForm	0x4f9	TScrollBar	ProjectForm.Panel1.PanelCorpus.PCorpus.SB_V				
+TProjectForm	0x53a	TScrollBar	ProjectForm.Panel1.PanelCorpus.PCorpus.SB_H				
+TProjectForm	0x57b	TFrpaint	ProjectForm.Panel1.PShema				
+TProjectForm	0x5c9	TSpeedButton	ProjectForm.Panel1.PShema.SpeedButton2				
+TProjectForm	0x5f5	TSpeedButton	ProjectForm.Panel1.PShema.SpeedButton1				
+TProjectForm	0x621	TSpeedButton	ProjectForm.Panel1.PShema.K_Center				
+TProjectForm	0x666	TPaintBox	ProjectForm.Panel1.PShema.Ris				
+TProjectForm	0x71c	TScrollBar	ProjectForm.Panel1.PShema.SB_V				
+TProjectForm	0x75c	TScrollBar	ProjectForm.Panel1.PShema.SB_H				
+TProjectForm	0x79c	TPopupMenu	ProjectForm.PopupMenu1				
+TProjectForm	0x7e1	TMenuItem	ProjectForm.PopupMenu1.N1		MainForm.ADel		
+TProjectForm	0x806	TMenuItem	ProjectForm.PopupMenu1.N5	-			
+TProjectForm	0x820	TMenuItem	ProjectForm.PopupMenu1.N2		MainForm.ACut		
+TProjectForm	0x845	TMenuItem	ProjectForm.PopupMenu1.N3		MainForm.ACopy		
+TProjectForm	0x86b	TMenuItem	ProjectForm.PopupMenu1.N4		MainForm.APastePopUp		
+TProjectForm	0x898	TPopupMenu	ProjectForm.PopupMenu2				
+TProjectForm	0x8dd	TMenuItem	ProjectForm.PopupMenu2.N6		MainForm.ACorpusEdit		
+TProjectForm	0x909	TMenuItem	ProjectForm.PopupMenu2.N9		MainForm.AProjConfig		
+TProjectForm	0x935	TMenuItem	ProjectForm.PopupMenu2.N7		MainForm.AAddToLib		
+TRegEditForm	0x4	TRegEditForm	RegEditForm	Настройка регистра			
+TRegEditForm	0x166	TGroupBox	RegEditForm.GroupBox1	Информационные входы			
+TRegEditForm	0x1c4	TLabel	RegEditForm.GroupBox1.Label2	Разрядность			
+TRegEditForm	0x207	TEdit	RegEditForm.GroupBox1.Edit1				
+TRegEditForm	0x246	TUpDown	RegEditForm.GroupBox1.UpDown1				
+TRegEditForm	0x2b1	TGroupBox	RegEditForm.GroupBox3	Синхронные управляющие входы			
+TRegEditForm	0x317	TCheckBox	RegEditForm.GroupBox3.CSL	SR			
+TRegEditForm	0x35c	TCheckBox	RegEditForm.GroupBox3.CINC	+1			
+TRegEditForm	0x3a2	TCheckBox	RegEditForm.GroupBox3.CDec	-1			
+TRegEditForm	0x3e8	TCheckBox	RegEditForm.GroupBox3.CSR	SL			
+TRegEditForm	0x42e	TGroupBox	RegEditForm.GroupBox2	Асинхронные управляющие входы			
+TRegEditForm	0x495	TCheckBox	RegEditForm.GroupBox2.CR	R			
+TRegEditForm	0x4d8	TCheckBox	RegEditForm.GroupBox2.CS	S			
+TRegEditForm	0x51c	TButton	RegEditForm.Button1	OK			
+TRegEditForm	0x592	TButton	RegEditForm.Button2	Отмена			
+TRegEditForm	0x5ed	TButton	RegEditForm.Button3	Помощь			
+TRegParamForm	0x4	TRegParamForm	RegParamForm	Параметры регистра			
+TRegParamForm	0x186	TGroupBox	RegParamForm.GroupBox1				
+TRegParamForm	0x1e6	TLabel	RegParamForm.GroupBox1.Label1	Td (D-W)			
+TRegParamForm	0x226	TLabel	RegParamForm.GroupBox1.Label2	Td (вых-С)			
+TRegParamForm	0x268	TLabel	RegParamForm.GroupBox1.Label3	Td (вых-RS)			
+TRegParamForm	0x2ab	TLabel	RegParamForm.GroupBox1.Label4	Td (P+-)			
+TRegParamForm	0x2eb	TEdit	RegParamForm.GroupBox1.EDWDelay				
+TRegParamForm	0x335	TEdit	RegParamForm.GroupBox1.EQCDelay				
+TRegParamForm	0x37c	TEdit	RegParamForm.GroupBox1.EQRSDelay				
+TRegParamForm	0x3c4	TEdit	RegParamForm.GroupBox1.EPDelay				
+TRegParamForm	0x40b	TButton	RegParamForm.Button1	OK			
+TRegParamForm	0x49b	TButton	RegParamForm.Button2	Отмена			
+TRegParamForm	0x510	TButton	RegParamForm.Button3	Помощь			
+TSplashForm	0x4	TSplashForm	SplashForm	SplashForm			
+TSplashForm	0x156	TImage	SplashForm.Image1				
+TSplashForm	0x301ea	TTimer	SplashForm.Timer1				
+TStoreEditForm	0x4	TStoreEditForm	StoreEditForm	Редактор памяти			
+TStoreEditForm	0x131	TPanel	StoreEditForm.Panel1	Panel1			
+TStoreEditForm	0x1a3	TStringGrid	StoreEditForm.Panel1.SStore				
+TStoreEditForm	0x285	TButton	StoreEditForm.Button1	OK			
+TStoreEditForm	0x300	TButton	StoreEditForm.Button2	Cancel			
+TTable	0x4	TTable	Table	Таблица			
+TTable	0x1a3	TToolBar	Table.ToolBar1	ToolBar1			
+TTable	0x25b	TToolButton	Table.ToolBar1.ToolButton2			Добавить строки	
+TTable	0x2e3	TToolButton	Table.ToolBar1.ToolButton3			Удалить строки	
+TTable	0x36b	TPanel	Table.Panel1				
+TTable	0x3d8	TStringGrid	Table.Panel1.SG				
+TTable	0x566	TImageList	Table.ImageList1				
+TTable	0x196f	TActionList	Table.ActionList1				
+TTable	0x19a9	TAction	Table.ActionList1.A_Add	Добавить			45
+TTable	0x19fb	TAction	Table.ActionList1.A_Del	A_Del			46
+TTable	0x1a3e	TPopupMenu	Table.PopupMenu1				
+TTable	0x1a63	TMenuItem	Table.PopupMenu1.Hex1	Hex			
+TTable	0x1a94	TMenuItem	Table.PopupMenu1.Bin1	Bin			
+TTable	0x1ac6	TPopupMenu	Table.PopupMenu2				
+TTable	0x1aeb	TMenuItem	Table.PopupMenu2.N1	Выбор переменных			
+TVarCountForm	0x4	TVarCountForm	VarCountForm	Параметры автомата			
+TVarCountForm	0x139	TButton	VarCountForm.Button1	OK			
+TVarCountForm	0x1a5	TButton	VarCountForm.Button2	Отмена			
+TVarCountForm	0x200	TPanel	VarCountForm.Panel1				
+TVarCountForm	0x23a	TGroupBox	VarCountForm.Panel1.GroupBox1	Разрядность			
+TVarCountForm	0x28e	TLabel	VarCountForm.Panel1.GroupBox1.Label1	Кол-во входов			
+TVarCountForm	0x2d3	TLabel	VarCountForm.Panel1.GroupBox1.Label2	Кол-во выодов			
+TVarCountForm	0x318	TEdit	VarCountForm.Panel1.GroupBox1.EX				
+TVarCountForm	0x354	TUpDown	VarCountForm.Panel1.GroupBox1.UDX				
+TVarCountForm	0x3b7	TUpDown	VarCountForm.Panel1.GroupBox1.UDY				
+TVarCountForm	0x41a	TEdit	VarCountForm.Panel1.GroupBox1.EY				
+TVarCountForm	0x457	TRadioGroup	VarCountForm.Panel1.RType	Тип автомата			
+TVarCountForm	0x4d3	TRadioGroup	VarCountForm.Panel1.RTr	Триггер			
+TVarCountForm	0x547	TButton	VarCountForm.Button3	Помощь			
+TVarEditForm	0x4	TVarEditForm	VarEditForm	Редактор переменных			
+TVarEditForm	0x185	TButton	VarEditForm.Button1	OK			
+TVarEditForm	0x1fb	TButton	VarEditForm.Button2	Отмена			
+TVarEditForm	0x256	TStringGrid	VarEditForm.SVar				
+TVarEditForm	0x381	TFrpaint	VarEditForm.PCorpus				
+TVarEditForm	0x3cc	TSpeedButton	VarEditForm.PCorpus.K_Center				
+TVarEditForm	0x3f4	TScrollBar	VarEditForm.PCorpus.SB_H				
+TVarEditForm	0x417	TScrollBar	VarEditForm.PCorpus.SB_V				
+TVarEditForm	0x43c	TPanel	VarEditForm.PCorpus.Panel1				
+TVarEditForm	0x45f	TPaintBox	VarEditForm.PCorpus.Panel1.Ris				
+TVarSelectForm	0x4	TVarSelectForm	VarSelectForm	Выбор переменных			
+TVarSelectForm	0x17e	TGroupBox	VarSelectForm.GroupBox2				
+TVarSelectForm	0x1e6	TLabel	VarSelectForm.GroupBox2.Label3	Входные			
+TVarSelectForm	0x226	TLabel	VarSelectForm.GroupBox2.Label1	Выходные			
+TVarSelectForm	0x268	TLabel	VarSelectForm.GroupBox2.Label2	Невыбранные			
+TVarSelectForm	0x2ab	TLabel	VarSelectForm.GroupBox2.Label4	Выбранные			
+TVarSelectForm	0x2ed	TLabel	VarSelectForm.GroupBox2.Label5	Невыбранные			
+TVarSelectForm	0x331	TLabel	VarSelectForm.GroupBox2.Label6	Выбранные			
+TVarSelectForm	0x374	TButton	VarSelectForm.GroupBox2.Button3	>			
+TVarSelectForm	0x3d1	TButton	VarSelectForm.GroupBox2.Button4	<			
+TVarSelectForm	0x42e	TListView	VarSelectForm.GroupBox2.InpList				
+TVarSelectForm	0x557	TListView	VarSelectForm.GroupBox2.InpSelList				
+TVarSelectForm	0x678	TButton	VarSelectForm.GroupBox2.Button5	>>			
+TVarSelectForm	0x6d6	TButton	VarSelectForm.GroupBox2.Button6	<<			
+TVarSelectForm	0x735	TListView	VarSelectForm.GroupBox2.OutList				
+TVarSelectForm	0x85f	TButton	VarSelectForm.GroupBox2.Button1	>			
+TVarSelectForm	0x8bd	TButton	VarSelectForm.GroupBox2.Button2	<			
+TVarSelectForm	0x91b	TButton	VarSelectForm.GroupBox2.Button7	>>			
+TVarSelectForm	0x97a	TButton	VarSelectForm.GroupBox2.Button8	<<			
+TVarSelectForm	0x9d9	TListView	VarSelectForm.GroupBox2.OutSelList				
+TVarSelectForm	0xafc	TButton	VarSelectForm.Button9	OK			
+TVarSelectForm	0xb8d	TButton	VarSelectForm.Button10	Cancel			

@@ -1,0 +1,367 @@
+{
+  "offset": 4,
+  "flags": 0,
+  "type": "TPlmParamForm",
+  "name": "PlmParamForm",
+  "properties": {
+    "Left": 205,
+    "Top": 144,
+    "Width": 352,
+    "Height": 272,
+    "Anchors": [
+      "akRight",
+      "akBottom"
+    ],
+    "BorderIcons": [
+      "biSystemMenu",
+      "biMinimize"
+    ],
+    "Caption": "Параметры ПЛМ",
+    "Color": "clBtnFace",
+    "Font.Charset": "DEFAULT_CHARSET",
+    "Font.Color": "clWindowText",
+    "Font.Height": -11,
+    "Font.Name": "MS Sans Serif",
+    "Font.Style": [],
+    "OldCreateOrder": false,
+    "OnCreate": "FormCreate",
+    "OnDestroy": "FormDestroy",
+    "OnShow": "FormShow",
+    "PixelsPerInch": 96,
+    "TextHeight": 13
+  },
+  "children": [
+    {
+      "offset": 384,
+      "flags": 0,
+      "type": "TButton",
+      "name": "Button1",
+      "properties": {
+        "Left": 99,
+        "Top": 212,
+        "Width": 75,
+        "Height": 25,
+        "Anchors": [
+          "akRight",
+          "akBottom"
+        ],
+        "Caption": "OK",
+        "Default": true,
+        "ModalResult": 1,
+        "TabOrder": 0,
+        "OnClick": "Button1Click"
+      },
+      "children": []
+    },
+    {
+      "offset": 528,
+      "flags": 0,
+      "type": "TButton",
+      "name": "Button2",
+      "properties": {
+        "Left": 179,
+        "Top": 212,
+        "Width": 75,
+        "Height": 25,
+        "Anchors": [
+          "akRight",
+          "akBottom"
+        ],
+        "Caption": "Отмена",
+        "ModalResult": 2,
+        "TabOrder": 1
+      },
+      "children": []
+    },
+    {
+      "offset": 646,
+      "flags": 0,
+      "type": "TButton",
+      "name": "Button3",
+      "properties": {
+        "Left": 261,
+        "Top": 212,
+        "Width": 75,
+        "Height": 25,
+        "Anchors": [
+          "akRight",
+          "akBottom"
+        ],
+        "Caption": "Помощь",
+        "TabOrder": 2
+      },
+      "children": []
+    },
+    {
+      "offset": 750,
+      "flags": 0,
+      "type": "TPageControl",
+      "name": "PageControl1",
+      "properties": {
+        "Left": 8,
+        "Top": 8,
+        "Width": 329,
+        "Height": 198,
+        "ActivePage": "TabSheet1",
+        "Anchors": [
+          "akLeft",
+          "akTop",
+          "akRight",
+          "akBottom"
+        ],
+        "TabOrder": 3
+      },
+      "children": [
+        {
+          "offset": 882,
+          "flags": 0,
+          "type": "TTabSheet",
+          "name": "TabSheet1",
+          "properties": {
+            "Caption": "Таблица настройки"
+          },
+          "children": [
+            {
+              "offset": 930,
+              "flags": 0,
+              "type": "TStringGrid",
+              "name": "sgTable",
+              "properties": {
+                "Left": 0,
+                "Top": 30,
+                "Width": 321,
+                "Height": 140,
+                "Align": "alClient",
+                "ColCount": 10,
+                "DefaultColWidth": 18,
+                "DefaultRowHeight": 15,
+                "RowCount": 2,
+                "Options": [
+                  "goFixedVertLine",
+                  "goFixedHorzLine",
+                  "goVertLine",
+                  "goHorzLine",
+                  "goRowMoving"
+                ],
+                "TabOrder": 0,
+                "OnDblClick": "sgTableDblClick",
+                "OnDrawCell": "sgTableDrawCell",
+                "OnKeyPress": "sgTableKeyPress",
+                "ColWidths": [
+                  36,
+                  19,
+                  18,
+                  18,
+                  18,
+                  18,
+                  18,
+                  18,
+                  18,
+                  18
+                ],
+                "RowHeights": [
+                  15,
+                  15
+                ]
+              },
+              "children": []
+            },
+            {
+              "offset": 1279,
+              "flags": 0,
+              "type": "TToolBar",
+              "name": "ToolBar1",
+              "properties": {
+                "Left": 0,
+                "Top": 0,
+                "Width": 321,
+                "Height": 30,
+                "AutoSize": true,
+                "ButtonHeight": 30,
+                "ButtonWidth": 78,
+                "Caption": "ToolBar1",
+                "Color": "clBtnFace",
+                "EdgeBorders": [],
+                "EdgeInner": "esNone",
+                "EdgeOuter": "esNone",
+                "Flat": true,
+                "Images": "ImageList1",
+                "List": true,
+                "ParentColor": false,
+                "TabOrder": 1
+              },
+              "children": [
+                {
+                  "offset": 1508,
+                  "flags": 0,
+                  "type": "TToolButton",
+                  "name": "ToolButton2",
+                  "properties": {
+                    "Left": 0,
+                    "Top": 0,
+                    "Action": "acAdd",
+                    "AutoSize": true,
+                    "ParentShowHint": false,
+                    "ShowHint": true
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 1597,
+                  "flags": 0,
+                  "type": "TToolButton",
+                  "name": "ToolButton3",
+                  "properties": {
+                    "Left": 35,
+                    "Top": 0,
+                    "Action": "acDelete",
+                    "AutoSize": true,
+                    "ParentShowHint": false,
+                    "ShowHint": true
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "offset": 1691,
+          "flags": 0,
+          "type": "TTabSheet",
+          "name": "TabSheet2",
+          "properties": {
+            "Caption": "Временные параметры",
+            "ImageIndex": 1
+          },
+          "children": [
+            {
+              "offset": 1754,
+              "flags": 0,
+              "type": "TLabel",
+              "name": "Label1",
+              "properties": {
+                "Left": 8,
+                "Top": 8,
+                "Width": 52,
+                "Height": 13,
+                "Caption": "Td(вых-вх)"
+              },
+              "children": []
+            },
+            {
+              "offset": 1820,
+              "flags": 0,
+              "type": "TLabel",
+              "name": "lblCsDelay",
+              "properties": {
+                "Left": 8,
+                "Top": 40,
+                "Width": 52,
+                "Height": 13,
+                "Caption": "Td(вых-вх)"
+              },
+              "children": []
+            },
+            {
+              "offset": 1890,
+              "flags": 0,
+              "type": "TEdit",
+              "name": "edtDelay",
+              "properties": {
+                "Left": 104,
+                "Top": 8,
+                "Width": 207,
+                "Height": 21,
+                "Anchors": [
+                  "akLeft",
+                  "akTop",
+                  "akRight"
+                ],
+                "TabOrder": 0,
+                "Text": "edtDelay"
+              },
+              "children": []
+            },
+            {
+              "offset": 1995,
+              "flags": 0,
+              "type": "TEdit",
+              "name": "edtCsDelay",
+              "properties": {
+                "Left": 104,
+                "Top": 40,
+                "Width": 211,
+                "Height": 21,
+                "Anchors": [
+                  "akLeft",
+                  "akTop",
+                  "akRight"
+                ],
+                "TabOrder": 1,
+                "Text": "edtCsDelay"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 2106,
+      "flags": 0,
+      "type": "TActionList",
+      "name": "ActionList1",
+      "properties": {
+        "Images": "ImageList1",
+        "Left": 308
+      },
+      "children": [
+        {
+          "offset": 2158,
+          "flags": 0,
+          "type": "TAction",
+          "name": "acAdd",
+          "properties": {
+            "Caption": "acAdd",
+            "ImageIndex": 0,
+            "ShortCut": 45,
+            "OnExecute": "acAddExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 2237,
+          "flags": 0,
+          "type": "TAction",
+          "name": "acDelete",
+          "properties": {
+            "Caption": "acDelete",
+            "ImageIndex": 1,
+            "ShortCut": 46,
+            "OnExecute": "acDeleteExecute"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "offset": 2326,
+      "flags": 0,
+      "type": "TImageList",
+      "name": "ImageList1",
+      "properties": {
+        "Height": 24,
+        "Width": 24,
+        "Left": 264,
+        "Top": 65528,
+        "Bitmap": {
+          "dfm_offset": 2394,
+          "length": 5062,
+          "sha256": "dc0fc83f757665c8b071c500fec78e0fc88ca0089542b487467406582452607a"
+        }
+      },
+      "children": []
+    }
+  ]
+}

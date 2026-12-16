@@ -1,0 +1,196 @@
+{
+  "offset": 4,
+  "flags": 0,
+  "type": "TFrpaint",
+  "name": "Frpaint",
+  "properties": {
+    "Left": 0,
+    "Top": 0,
+    "Width": 332,
+    "Height": 246,
+    "Anchors": [
+      "akLeft",
+      "akTop",
+      "akRight",
+      "akBottom"
+    ],
+    "AutoScroll": false,
+    "TabOrder": 0,
+    "OnResize": "FrameResize"
+  },
+  "children": [
+    {
+      "offset": 139,
+      "flags": 0,
+      "type": "TSpeedButton",
+      "name": "SpeedButton2",
+      "properties": {
+        "Left": 316,
+        "Top": 197,
+        "Width": 16,
+        "Height": 16,
+        "Anchors": [
+          "akRight",
+          "akBottom"
+        ],
+        "Font.Charset": "DEFAULT_CHARSET",
+        "Font.Color": "clBlue",
+        "Font.Height": -16,
+        "Font.Name": "MS Sans Serif",
+        "Font.Style": [],
+        "Glyph.Data": {
+          "dfm_offset": 341,
+          "length": 570,
+          "sha256": "ffe9317c99deab0d4506de89620bf9bce965ed6a2b1cbb92798fd56b798b145f"
+        },
+        "ParentFont": false,
+        "OnClick": "SpeedButton2Click"
+      },
+      "children": []
+    },
+    {
+      "offset": 952,
+      "flags": 0,
+      "type": "TSpeedButton",
+      "name": "SpeedButton1",
+      "properties": {
+        "Left": 316,
+        "Top": 214,
+        "Width": 16,
+        "Height": 16,
+        "Anchors": [
+          "akRight",
+          "akBottom"
+        ],
+        "Font.Charset": "DEFAULT_CHARSET",
+        "Font.Color": "clBlue",
+        "Font.Height": -16,
+        "Font.Name": "MS Sans Serif",
+        "Font.Style": [],
+        "Glyph.Data": {
+          "dfm_offset": 1154,
+          "length": 570,
+          "sha256": "4a5af3d0b52d15d4feca053b6a1e1cca5c0c57a8e9a8d83b873bb2c9cfb6d85d"
+        },
+        "ParentFont": false,
+        "OnClick": "SpeedButton1Click"
+      },
+      "children": []
+    },
+    {
+      "offset": 1765,
+      "flags": 0,
+      "type": "TSpeedButton",
+      "name": "K_Center",
+      "properties": {
+        "Left": 316,
+        "Top": 231,
+        "Width": 16,
+        "Height": 16,
+        "Anchors": [
+          "akRight",
+          "akBottom"
+        ],
+        "Glyph.Data": {
+          "dfm_offset": 1862,
+          "length": 218,
+          "sha256": "e582cead285dad8df101bf3e5d00d04bbe5548936e7edcb1c5488910bbdc7a04"
+        },
+        "OnClick": "K_CenterClick"
+      },
+      "children": []
+    },
+    {
+      "offset": 2105,
+      "flags": 0,
+      "type": "TPaintBox",
+      "name": "Ris",
+      "properties": {
+        "Left": 0,
+        "Top": 0,
+        "Width": 315,
+        "Height": 232,
+        "Anchors": [
+          "akLeft",
+          "akTop",
+          "akRight",
+          "akBottom"
+        ],
+        "Font.Charset": "RUSSIAN_CHARSET",
+        "Font.Color": "clWindowText",
+        "Font.Height": -11,
+        "Font.Name": "Arial",
+        "Font.Style": [],
+        "ParentFont": false,
+        "OnPaint": "RisPaint"
+      },
+      "children": []
+    },
+    {
+      "offset": 2322,
+      "flags": 0,
+      "type": "TScrollBar",
+      "name": "SB_V",
+      "properties": {
+        "Left": 316,
+        "Top": 0,
+        "Width": 16,
+        "Height": 195,
+        "Anchors": [
+          "akTop",
+          "akRight",
+          "akBottom"
+        ],
+        "Kind": "sbVertical",
+        "LargeChange": 50,
+        "Max": 1000,
+        "PageSize": 0,
+        "SmallChange": 10,
+        "TabOrder": 1,
+        "OnChange": "SB_VChange"
+      },
+      "children": []
+    },
+    {
+      "offset": 2500,
+      "flags": 0,
+      "type": "TScrollBar",
+      "name": "SB_H",
+      "properties": {
+        "Left": 0,
+        "Top": 231,
+        "Width": 316,
+        "Height": 16,
+        "Anchors": [
+          "akLeft",
+          "akRight",
+          "akBottom"
+        ],
+        "LargeChange": 50,
+        "Max": 1000,
+        "PageSize": 0,
+        "SmallChange": 10,
+        "TabOrder": 0,
+        "OnChange": "SB_VChange"
+      },
+      "children": []
+    },
+    {
+      "offset": 2662,
+      "flags": 0,
+      "type": "TEdit",
+      "name": "Edit1",
+      "properties": {
+        "Left": 5,
+        "Top": 5,
+        "Width": 96,
+        "Height": 21,
+        "TabOrder": 2,
+        "Text": "Edit1",
+        "Visible": false,
+        "OnChange": "Edit1Change"
+      },
+      "children": []
+    }
+  ]
+}

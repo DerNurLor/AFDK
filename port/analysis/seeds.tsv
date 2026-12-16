@@ -1,0 +1,1596 @@
+va	name
+00402b10	
+00403020	
+00403034	
+0040307c	
+004032b0	
+004032b8	
+004032bc	
+004032c0	
+004032c4	
+00405b64	
+00405b70	
+00405b80	
+00405b90	
+00405bb8	
+0040b844	
+0040cbe0	
+00410908	
+0041095c	
+004109d8	
+00410aac	
+00410ce8	
+00410d40	
+00410eb4	
+00411068	
+00411094	
+00411178	
+00411180	
+00411184	
+00411238	
+00411270	
+004112dc	
+004113e4	
+004113ec	
+0041145c	
+004114ac	
+00411544	
+004115c0	
+00411980	
+00411984	
+004119d0	
+00411a00	
+00411a24	
+00411a50	
+00411b08	
+00411be8	
+00411d84	
+00411e6c	
+00411e74	
+00411e78	
+00411ecc	
+00412040	
+004121e8	
+0041223c	
+004122e8	
+00412398	
+004123c8	
+0041247c	
+004124d4	
+00412530	
+00412568	
+004125b8	
+00412678	
+004127a4	
+00412800	
+00412858	
+00412874	
+00412890	
+004128c8	
+0041292c	
+004129a8	
+00412a10	
+00412a44	
+00412a48	
+00412a4c	
+00412aa8	
+00412ae0	
+00412b90	
+00412be8	
+00412cb8	
+00412cf0	
+00412d18	
+00412d28	
+00412dac	
+00412f98	
+00412fa8	
+00412fb8	
+00412fc4	
+0041309c	
+004130cc	
+00413104	
+00413128	
+00413194	
+004131c0	
+00413244	
+004133c8	
+00413400	
+00413460	
+00413488	
+00413a1c	
+00413a7c	
+00413ab0	
+00413ba0	
+00413bc0	
+00413dc8	
+00414024	
+00414044	
+004148dc	
+0041491c	
+0041590c	
+004159b4	
+00415a6c	
+00415a84	
+00415b1c	
+00415b54	
+00415b7c	
+00415bb8	
+00415bf8	
+00415ee4	
+00417524	
+00417570	
+004175f8	
+00417850	
+004178ac	
+00417984	
+00417990	
+00417998	
+004179a0	
+00417a88	
+00417ca0	
+00417cb8	
+00417cc0	
+00417d00	
+00417d44	
+00417d48	
+00417d7c	
+00417d94	
+00417da4	
+00417dd0	
+00417dd4	
+00417ddc	
+00417de8	
+00417e2c	
+00417e78	
+00417e7c	
+00417e80	
+00417ea0	
+00417ebc	
+00417f10	
+00417fb8	
+00417ff0	
+00418058	
+004180c0	
+00418138	
+0041819c	
+00418384	
+00418390	
+0041839c	
+004183a8	
+004183b4	
+00418434	
+00419514	
+00419f78	
+00419fbc	
+0041a494	
+0041a4bc	
+0041a780	
+0041a7a8	
+0041ab00	
+0041b370	
+0041b43c	
+0041b450	
+0041c86c	
+0041c8a4	
+0041c914	
+0041c960	
+0041caa4	
+0041caa8	
+0041caac	
+0041cb28	
+0041cb34	
+0041cb8c	
+0041cb90	
+0041cba0	
+0041cd7c	
+0041d018	
+0041d1b0	
+0041d1e0	
+0041d448	
+0041d51c	
+0041d734	
+0041d7b0	
+0041d7ec	
+0041d7f0	
+0041d838	
+0041d868	
+0041d8fc	
+0041d990	
+0041d998	
+0041d9fc	
+0041da88	
+0041daec	
+0041db68	
+0041de24	
+0041deb0	
+0041decc	
+0041dfb8	
+0041dfbc	
+0041e114	
+0041e36c	
+0041e3f0	
+0041e624	
+0041e6f0	
+0041e800	
+0041e85c	
+0041f27c	
+0041f2e4	
+0041f320	
+0041f4f4	
+0041f51c	
+0041f7d0	
+0041f828	
+0041f878	
+0041f888	
+0041f8b8	
+0041fa00	
+0041fbb4	
+0041fc38	
+0041fdbc	
+00420428	
+00420560	
+00420634	
+004208c0	
+00420914	
+00420bec	
+00420bf4	
+00420c94	
+00420cc4	
+00420cdc	
+00420d30	
+00420d60	
+00420dc0	
+00420e00	
+00420e2c	
+00420e40	
+00420f80	
+004210c4	
+004210dc	
+004210e0	
+004210f8	
+00421124	
+00421138	
+004212d0	
+00421864	
+00421894	
+004218a8	
+004218c8	
+00422e64	TPrinterCanvas__CreateHandle
+00422e88	TPrinterCanvas__Changing
+00422ea8	TPrinterCanvas__UpdateFont
+00422f2c	
+00428574	
+004285d0	
+0042862c	
+0042863c	
+00428910	
+0042897c	
+00428b00	
+00428c04	
+00428cfc	
+00428dc8	
+00428ec8	
+00428f70	
+004290a4	
+00429168	
+0042918c	
+004291ac	
+004291dc	
+00429240	
+00429294	
+00429330	
+004293cc	
+00429488	
+004294f8	
+0042959c	
+004296c0	
+00429828	
+0042988c	
+004298d0	
+00429944	
+00429a50	
+00429ae0	
+00429af0	
+00429b40	
+00429b54	
+00429c28	
+00429cac	
+00429cdc	
+00429d40	
+00429e14	
+00429e78	
+00429f2c	
+00429f48	
+00429f8c	
+0042a004	
+0042a028	
+0042a0ac	
+0042a12c	
+0042a14c	
+0042a1bc	
+0042a1f0	
+0042a218	
+0042a314	
+0042a4bc	
+0042a540	
+0042a5a4	
+0042a708	
+0042a984	
+0042a98c	
+0042ac68	
+0042adb4	
+0042ae70	
+0042afe0	
+0042b0b8	
+0042b284	
+0042b2a8	
+0042b2e0	
+0042b344	
+0042b3e8	
+0042b40c	
+0042b410	
+0042b488	
+0042b514	
+0042b59c	
+0042b5d8	
+0042b754	
+0042b7ec	
+0042b840	
+0042b860	
+0042b8c4	
+0042b920	
+0042b968	
+0042ba14	
+0042ba74	
+0042bb24	
+0042bbac	
+0042bc04	
+0042bc38	
+0042bcf0	
+0042bda8	
+0042be2c	
+0042c654	
+0042c7c4	
+0042c9ac	
+0042ee24	
+0042eebc	
+0042ef14	
+0042ef1c	
+0042f048	
+0042f04c	
+0042f064	
+0042f068	
+0042f070	
+0042f074	
+0042f098	
+0042f0c4	
+0042f0e8	
+0042f11c	
+0042f134	
+0042f140	
+0042f160	
+0042f180	
+0042f1e4	
+0042f214	
+0042f278	
+0042f2bc	
+0042f33c	
+0042f350	
+0042f364	
+0042f370	
+00430484	
+004304b0	
+004305d0	
+0043060c	
+00430714	
+00430730	
+00430818	
+0043088c	
+004308c0	
+004308f4	
+00430924	
+0043094c	
+0043096c	
+0043098c	
+004309b0	
+004309d0	
+004309fc	
+00430acc	
+00430b84	
+00430b88	
+00430d04	
+00430d38	
+00430dcc	
+00430ea4	
+00431270	
+0043130c	
+00431604	
+004316f0	
+00431780	
+004318b8	
+004319f4	
+00431b1c	
+00431cdc	
+00431d24	
+00431d40	
+00432678	
+0043267c	
+00432748	
+00432918	
+00432a30	
+00432b08	
+00433578	
+004335b0	
+00433744	
+00433770	
+004337f0	
+00433974	
+00433998	
+004339cc	
+004339ec	
+00433b08	
+00433cb0	
+00433d28	
+004342d0	
+00434a44	
+00434b70	
+00434d08	
+00434d4c	
+00434da4	
+00434e50	
+00435318	
+004354f8	
+00435758	
+00436054	
+00436138	
+00436580	
+00436948	
+004373f4	
+00437650	
+004377a0	
+004377f4	
+00437854	
+00437870	
+00437900	
+00437994	
+00437a28	
+00437a48	
+00437ea4	
+00437f9c	
+00438400	
+004384a4	
+004384d4	
+004387dc	
+00438ad0	
+00438b2c	
+00438c14	
+00438c18	
+00438c80	
+00438d44	
+00438de0	
+00438ee4	
+00439000	
+0043902c	
+004390c8	
+0043920c	
+004393dc	
+00439438	
+00439488	
+00439534	
+004399e4	
+00439b4c	
+00439b98	
+00439d10	
+00439d20	
+0043a498	
+0043a780	
+0043a85c	
+0043a9c0	
+0043abcc	
+0043ae6c	
+0043b0a8	
+0043bb68	
+0043c9b0	
+0043ca20	
+0043cb74	
+0043cbcc	
+0043cc34	
+0043cc84	
+0043cd3c	
+0043cdc0	
+0043cec8	
+0043cedc	
+0043cef0	
+0043cf04	
+0043cf18	
+0043cf2c	
+0043cf40	
+0043cf54	
+0043cf68	
+0043cf6c	
+0043cf70	
+0043cf74	
+0043cf78	
+0043cf7c	
+0043cf80	
+0043cf84	
+0043cf88	
+0043cfd0	
+0043d008	
+0043d368	
+0043d634	
+0043d6d4	
+0043d740	
+0043e02c	
+0043e408	
+0043e4c8	
+0043e60c	
+0043e850	
+0043ece4	
+004401b8	
+004401d4	
+0044020c	
+0044023c	
+0044026c	
+0044029c	
+004402d0	
+00440300	
+00440334	
+00440364	
+0044038c	
+004403ac	
+004403cc	
+004403ec	
+00440408	
+0044042c	
+0044044c	
+0044046c	
+0044048c	
+004404b8	
+00440534	
+00440974	
+00440ae0	
+00440d38	
+00441ea4	
+004424ac	
+00442560	
+00442690	
+0044275c	
+00442bbc	
+00442c34	
+00443574	
+0044360c	
+00443644	
+00443660	
+00443a00	
+00443d68	
+00443d80	
+00443d98	
+00443e1c	
+0044429c	
+00444358	
+004443b4	
+00444934	
+004449a8	
+004449dc	
+00444a94	
+0044842c	
+00448f20	
+00448f88	
+00448fc4	
+00448fd4	
+00449000	
+00449020	
+00449040	
+004492d0	
+00449504	
+00449508	
+0044962c	
+00449730	
+00449790	
+00449828	
+00449934	
+00449a24	
+00449aec	
+00449b48	
+00449cd4	
+00449d0c	
+00449e6c	
+00449ed4	
+00449fb8	
+0044a02c	
+0044a08c	
+0044a0c8	
+0044a1d4	
+0044a3e4	
+0044a6d4	
+0044a75c	
+0044a7c8	
+0044a888	
+0044a954	
+0044a9b8	
+0044a9bc	
+0044a9f4	
+0044aa34	
+0044af48	
+0044b01c	
+0044bb10	
+0044bd24	
+0044be64	
+0044bf64	
+0044bfa8	
+0044c130	
+0044c658	
+0044c9e4	
+0044cb8c	
+0044cc54	
+0044cf1c	
+0044d094	
+0044d208	
+0044d804	
+0044d914	
+0044da40	
+0044dad8	
+0044dde8	
+0044e160	
+0044e26c	
+0044e3dc	
+0044e75c	
+0044e884	
+0044f17c	
+0044f320	
+0044f3a8	
+0044f6e8	
+0044f880	
+00451e00	
+00451f28	
+00451f58	
+00451fe0	
+00451ffc	
+0045200c	
+0045202c	
+0045205c	
+0045206c	
+004520dc	
+004525d4	
+00452610	
+004526dc	
+00452820	
+00452840	
+004528d8	
+004529cc	
+0045338c	
+004533e0	
+00453418	
+004564f0	
+0045654c	
+004565c0	
+00456654	
+00456740	
+00456a74	
+00456adc	
+00456b2c	
+00456cb0	
+00456d48	
+00456f30	
+0045712c	
+004572bc	
+004574c0	
+004575f4	
+00457684	
+004578e0	
+004578f4	
+00457b5c	
+00457b68	
+00457be0	
+00457e68	
+00457fc4	
+00457ff4	
+004586a4	
+00458770	
+004587e8	
+00458834	
+00459788	
+00459840	
+00459e88	
+00459f48	
+00459fdc	
+0045a578	
+0045a69c	
+0045a6bc	
+0045b448	
+0045b490	
+0045b4c4	
+0045b4ec	
+0045b570	
+0045b5c0	
+0045b730	
+0045b79c	
+0045b7fc	
+0045b9bc	
+0045be7c	
+0045bf90	
+0045bfc4	TSaveDialog__Execute
+0045bfdc	
+0045c020	
+0045c1e4	
+0045d444	
+0045d564	
+0045d6f0	
+0045d734	
+0045d748	
+0045d970	
+004657e8	
+00465858	
+004658f4	
+004659ec	
+00465a08	
+00465aa8	
+00465b88	
+00465c28	
+00465d08	
+00465d4c	
+00465e0c	
+00465e88	
+00465eac	
+00465fb0	
+00466034	
+0046609c	
+004660e0	
+00466110	
+004662d0	
+00466344	
+00466410	
+004664a8	
+00466a14	
+00466a48	
+00466aac	
+00466ba4	
+00466bb4	
+00466e50	
+00466ea4	
+00466f44	
+00466f58	
+00467124	
+00467274	
+00467364	
+00467548	
+004675dc	
+004676dc	
+00467824	
+00467a68	
+00467ab4	
+00467ba4	
+00467c98	
+00467cc8	
+00467d84	
+00467dc0	
+00467e44	
+00467ec4	
+0046890c	
+004693a0	
+004695e4	
+0046987c	
+00469e80	
+00469fa0	
+0046a18c	
+0046a318	
+0046a3a0	
+0046a4c4	
+0046a5f8	
+0046a9d8	
+0046ab4c	
+0046b69c	
+0046b6bc	
+0046b8dc	
+0046b8fc	
+0046bad4	
+0046bb6c	
+0046bfcc	
+0046c024	
+0046c42c	
+0046c558	
+0046c9dc	
+0046ca78	
+0046ca8c	
+0046cb9c	
+0046cbcc	
+0046cc44	
+0046cc9c	
+0046ccf0	
+0046cd7c	
+0046cf08	
+0046cfb4	
+0046cfc4	
+0046d070	
+0046d24c	
+0046d3ac	
+0046d4bc	
+0046d5c4	
+0046d6b8	
+0046d7d4	
+0046d830	
+0046d848	
+0046d8d4	
+0046da00	
+0046db4c	
+0046db6c	
+0046dbcc	
+0046dbf4	
+0046dc18	
+0046dc8c	
+0046dd6c	
+0046de1c	
+0046de44	
+0046e274	
+0046e294	
+0046e348	
+0046e3dc	
+0046e954	
+0046ed04	
+0046eda4	
+0046ee00	
+0046effc	
+0046f1c0	
+0046f234	
+0046f2b4	
+0046f3c4	
+0046f408	
+0046f41c	
+0046f450	
+0046f67c	
+0046f6ac	
+0046f6d4	
+0046f748	
+0046f788	
+0046f7d0	
+0046f84c	
+0046fd08	
+0046fec8	
+00470274	
+00470364	
+004709c4	
+00470bac	
+00470ca4	
+00470e84	
+0047106c	
+0047117c	
+00471d48	
+00471d70	
+00471dbc	
+00471de4	
+00471e18	
+00472e74	
+00472e90	
+00473de4	
+00473e3c	
+00473eac	
+00473f24	
+004742ac	
+004743f8	
+00474464	
+0047451c	
+00474588	
+0047461c	
+00474808	
+00474f04	
+00474f0c	
+00474f40	
+00474f64	
+00475074	
+00475110	
+004752ac	
+00475360	
+004753ec	
+004762e0	
+0047693c	
+00476cc8	
+00477764	
+00477f7c	
+00478310	
+00478368	
+00478f40	
+00478f64	
+00478f98	
+00478fcc	
+00478fec	
+00479340	
+0047af30	
+0047b038	
+0047b188	
+0047bdf4	
+0047beb0	
+0047bee8	
+0047c194	
+0047c880	
+0047c928	
+0047c964	
+0047c990	
+0047c9a0	
+0047ca3c	
+0047df14	TFrpaint__K_CenterClick
+0047df60	TFrpaint__SB_VChange
+0047df84	TFrpaint__RisPaint
+0047e524	TFrpaint__Edit1Change
+0047eac4	TFrpaint__SpeedButton2Click
+0047eafc	TFrpaint__SpeedButton1Click
+0047ef90	TFrpaint__FrameResize
+0047ffa8	
+00480088	
+00480614	
+0048065c	
+0048069c	
+004806ec	
+00480834	
+00480fac	
+00481108	
+0048145c	
+004814a8	
+00481540	
+00481700	
+00481728	
+0048176c	
+00481864	
+004818a8	
+00481df0	
+00481e28	
+0048230c	TMacrosParamForm__Button1Click
+00482324	TMacrosParamForm__FormShow
+0048233c	TMacrosParamForm__Button3Click
+004829e8	
+00482a14	
+00482e3c	
+00483074	
+004830e8	
+004831d8	
+004832b0	
+004832d4	
+004832e4	
+00483350	
+0048337c	
+004833a8	
+00483410	
+004834b8	
+004834f8	
+00483540	
+004835e0	
+004838a0	
+00483934	
+004839a8	
+00483a68	
+00483a80	
+00483af8	
+00483c28	
+00483c5c	
+00483cc8	
+00483d98	
+00483db4	
+00483fb4	
+0048402c	
+00484058	
+004840e8	
+00484320	
+0048437c	
+00484694	
+004847f8	
+00484828	
+00484920	
+00484960	
+004849e4	
+00484b0c	
+00484c00	
+00484e24	
+00485160	TAddForm__FormCreate
+004851c4	TAddForm__FuncListDblClick
+004851fc	TAddForm__FormShow
+0048521c	TAddForm__FuncListSelectItem
+004866c8	TLibForm__ANewExecute
+00486850	TLibForm__ACLoseExecute
+00486a9c	TLibForm__ASaveAsExecute
+00486c58	TLibForm__LibTreeViewChange
+00486ca4	TLibForm__ASaveExecute
+00486d48	TLibForm__AOpenExecute
+00486e18	TLibForm__ASortExecute
+00486e7c	TLibForm__FormClose
+00486ec4	TLibForm__FormCreate
+00486f70	TLibForm__AEditExecute
+004870c4	TLibForm__ADeleteExecute
+00487368	TLibForm__AAddGroupExecute
+004874a0	TLibForm__AAddCompExecute
+00487630	TLibForm__ACopyExecute
+004876b8	TLibForm__ACutExecute
+004877fc	TLibForm__APasteExecute
+004879d0	TLibForm__LibTreeViewEditing
+00487a0c	TLibForm__LibTreeViewEdited
+00487bd8	TLibForm__LibTreeViewDblClick
+00487c04	TLibForm__AParamExecute
+00487c2c	TLibForm__AVarEditExecute
+00487d10	TLibForm__AModelExecute
+00487d74	TLibForm__ASynchroExecute
+00487db0	TLibForm__PDemoRisMouseDown
+00487df0	TLibForm__PDemoRisMouseMove
+00487e5c	TLibForm__AStepExecute
+00487e84	TLibForm__ACorpusEditExecute
+00487ef8	TLibForm__AAddMacrosExecute
+00487f08	TLibForm__FormShow
+00487f20	TLibForm__LibListViewSelectItem
+00487fbc	TLibForm__LibListViewDblClick
+00488054	TLibForm__LibListViewEdited
+004880fc	TLibForm__N10Click
+00488120	TLibForm__AGenerMacrosExecute
+0048828c	TLibForm__PDemoSB_VChange
+004882b0	TLibForm__ADefCorpExecute
+004882d8	TLibForm__AGenerExecute
+00488300	TLibForm__PDemoRisDblClick
+00488664	
+00488680	
+0048869c	
+004886d4	
+00488700	TLibForm__LibTreeViewClick
+00488718	TLibForm__LibListViewClick
+00488730	TLibForm__ADiagramExecute
+00488778	TLibForm__FormActivate
+00488810	TLibForm__ATableExecute
+00488858	TLibForm__PDemoRisPaint
+0048887c	TLibForm__PDemoSB_HChange
+004888a0	TLibForm__ASaveAllExecute
+00488954	TLibForm__PDemoSpeedButton2Click
+00488978	TLibForm__PDemoK_CenterClick
+0048899c	TLibForm__PDemoSpeedButton1Click
+00489248	
+00489428	TProjectForm__FormCreate
+00489494	TProjectForm__PShemaRisMouseDown
+004897b4	TProjectForm__PShemaRisMouseMove
+00489a5c	TProjectForm__PShemaRisMouseUp
+00489b60	TProjectForm__FormActivate
+00489c78	TProjectForm__PCorpusRisMouseDown
+00489cb0	TProjectForm__PCorpusRisMouseMove
+0048a498	
+0048a4cc	TProjectForm__Panel1Click
+0048a4f0	
+0048a5a8	TProjectForm__ACorpusEditExecute
+0048a7a8	
+0048a9b4	TProjectForm__PShemaRisDblClick
+0048ab64	TProjectForm__FormDeactivate
+0048ac6c	TProjectForm__FormCloseQuery
+0048ad7c	TProjectForm__FormClose
+0048ad98	TProjectForm__FormDestroy
+0048add4	
+0048ade8	
+0048ae08	
+0048ae4c	TProjectForm__PShemaRisPaint
+0048ae70	TProjectForm__PCorpusRisPaint
+0048ae94	TProjectForm__PShemaSB_VChange
+0048aeb8	TProjectForm__PShemaSB_HChange
+0048aedc	TProjectForm__PCorpusSB_VChange
+0048af00	TProjectForm__PCorpusSB_HChange
+0048af24	
+0048b410	TProjectForm__PCorpusRisDblClick
+0048b420	
+0048b54c	TProjectForm__PCorpusRisMouseUp
+0048b56c	TProjectForm__PCorpusK_CenterClick
+0048b590	TProjectForm__PShemaK_CenterClick
+0048b914	
+0048b944	
+0048b948	
+0048b9bc	
+0048ba00	
+0048ba80	
+0048be64	
+0048c1ec	
+0048c20c	
+0048c7a0	
+0048c7cc	
+0048c834	
+0048c860	
+0048c89c	
+0048c8bc	
+0048c928	
+0048ca88	
+0048cab4	
+0048cae0	
+0048cb28	
+0048cb80	
+0048cbc8	
+0049f158	TAboutForm__FormClose
+0049f174	TAboutForm__SpeedButton1Click
+0049f18c	TAboutForm__FormShow
+0049f1b8	TAboutForm__FormHide
+0049f1d8	TAboutForm__Timer1Timer
+0049f7b8	TProjectConfig__FormShow
+0049f800	TProjectConfig__Button1Click
+0049fa40	TProjectConfig__Button3Click
+0049fae8	TProjectConfig__Button4Click
+0049fb90	TProjectConfig__Button5Click
+0049fc64	TProjectConfig__Button6Click
+0049fd38	TProjectConfig__IntListStartDrag
+0049fd64	TProjectConfig__ExtListStartDrag
+0049fd90	TProjectConfig__ExtListDragDrop
+0049fe54	TProjectConfig__ExtListDragOver
+0049fe70	TProjectConfig__IntListDragOver
+0049fe8c	TProjectConfig__IntListDragDrop
+0049ff50	TProjectConfig__Button7Click
+004a0afc	
+004a15a0	
+004a15a8	
+004a15ac	
+004a1dbc	
+004a1e5c	
+004a251c	
+004a4298	
+004a42f8	
+004a43b0	
+004a43e4	
+004a484c	
+004a4a80	
+004a4ae8	
+004a4ba4	
+004a4cf0	
+004a4d44	
+004a4e64	
+004a504c	
+004a5320	
+004a5578	
+004a5c00	
+004a6648	
+004a82d4	
+004a82e4	
+004a8c7c	
+004aa01c	
+004aa040	
+004aa134	
+004aa140	
+004aa14c	
+004aa158	
+004aa164	
+004aa170	
+004aa290	
+004aa2c0	
+004aa2ec	
+004aa688	
+004aa8e8	
+004aabe8	
+004aacfc	
+004aad2c	
+004aad5c	
+004aad64	
+004aad84	
+004aadec	
+004aae40	
+004aae70	
+004aae7c	
+004aaeb4	
+004aaf20	
+004ab058	
+004ab12c	
+004ab1a0	
+004ab1e8	
+004ab228	
+004ab24c	
+004ab280	
+004ab2cc	
+004ab2fc	
+004ab32c	
+004ab338	
+004ab380	
+004ab498	
+004ab4dc	
+004ab59c	
+004abbc4	TPrimEditForm__Button1Click
+004abbdc	TPrimEditForm__FormShow
+004abd80	TPrimEditForm__FormCreate
+004abdd4	TPrimEditForm__Button3Click
+004ac1c4	TPrimParamForm__FormShow
+004ac240	TPrimParamForm__Button1Click
+004ac258	TPrimParamForm__Button3Click
+004ac3f8	
+004ac434	
+004ac488	
+004ac4d0	
+004ac58c	
+004ac630	
+004ac6cc	
+004ac758	
+004ac794	
+004ac7a4	
+004ac83c	
+004ac880	
+004ac8c4	
+004ac8e0	
+004aca34	
+004acad0	
+004acaf8	
+004acb10	
+004acda0	
+004acdcc	
+004b0060	TFEditCorp__FormCreate
+004b0104	TFEditCorp__FormCanResize
+004b011c	TFEditCorp__N11Click
+004b0140	TFEditCorp__P_EditRisMouseDown
+004b0240	TFEditCorp__P_EditRisMouseMove
+004b0424	TFEditCorp__ToolButton9Click
+004b0434	TFEditCorp__ToolButton10Click
+004b0444	TFEditCorp__A_zoominExecute
+004b0494	TFEditCorp__A_zoomoutExecute
+004b04e4	TFEditCorp__A_newllegExecute
+004b0510	TFEditCorp__A_secExecute
+004b053c	TFEditCorp__A_delExecute
+004b0568	TFEditCorp__A_newrlegExecute
+004b0594	TFEditCorp__A_newsepExecute
+004b05c0	TFEditCorp__N4Click
+004b0884	TFEditCorp__A_ReverseExecute
+004b0910	TFEditCorp__FormShow
+004b0a2c	TFEditCorp__BitBtn4Click
+004b0a7c	TFEditCorp__P_EditEdit1Change
+004b0aa0	TFEditCorp__A_SlashExecute
+004b129c	TFEditCorp__P_DemoRisDragOver
+004b14a0	TFEditCorp__P_DemoRisDragDrop
+004b1948	TFEditCorp__P_DemoRisMouseUp
+004b1b1c	TFEditCorp__A_DefaultExecute
+004b1c88	TFEditCorp__P_DemoRisDblClick
+004b1cc4	TFEditCorp__FormResize
+004b1d44	TFEditCorp__P_EditSB_HChange
+004b1d68	TFEditCorp__P_EditSB_VChange
+004b1d8c	TFEditCorp__P_EditRisPaint
+004b2b2c	TVarCountForm__FormShow
+004b2ba8	TVarCountForm__Button1Click
+004b2c20	TVarCountForm__Button3Click
+004b325c	TAutoEditForm__FormCreate
+004b32e8	TAutoEditForm__SCaptionSetEditText
+004b330c	TAutoEditForm__Button5Click
+004b33b0	TAutoEditForm__FormShow
+004b3410	TAutoEditForm__FormDestroy
+004b345c	TAutoEditForm__AParametersExecute
+004b348c	TAutoEditForm__ACompileExecute
+004b3580	TAutoEditForm__GSAPaintRisMouseDown
+004b37c0	TAutoEditForm__GSAPaintRisMouseMove
+004b3a78	TAutoEditForm__GSAPaintRisMouseUp
+004b3b80	TAutoEditForm__KOperClick
+004b3b9c	TAutoEditForm__KCondClick
+004b3bb8	TAutoEditForm__KBeginClick
+004b3bd4	TAutoEditForm__KENDClick
+004b3bf0	TAutoEditForm__AZoomINExecute
+004b3c40	TAutoEditForm__ADelExecute
+004b3c74	TAutoEditForm__AZoomOutExecute
+004b3cc4	TAutoEditForm__GSAPaintRisDblClick
+004b4f58	TAutoEditForm__GSAPaintRisPaint
+004b4f7c	TAutoEditForm__GSAPaintSB_VChange
+004b4fa0	TAutoEditForm__GSAPaintSB_HChange
+004b4fc4	TAutoEditForm__Button1Click
+004b53b0	TAutoParamForm__Button1Click
+004b53c8	TAutoParamForm__FormShow
+004b53e0	TAutoParamForm__Button3Click
+004b55e0	
+004b5610	
+004b5620	
+004b5698	
+004b56dc	
+004b5720	
+004b5730	
+004b575c	
+004b577c	
+004b5794	
+004b5854	
+004b59ac	
+004b5a0c	
+004b6354	
+004b644c	
+004b6540	
+004b65b0	
+004b6744	
+004b6864	
+004b7520	
+004b8a54	
+004bb43c	
+004bb478	
+004bb664	
+004bddf0	
+004be230	
+004be980	TRegEditForm__FormShow
+004be9b4	TRegEditForm__Button1Click
+004be9cc	TRegEditForm__Button3Click
+004beebc	TRegParamForm__FormShow
+004bef4c	TRegParamForm__Button1Click
+004bef64	TRegParamForm__Button3Click
+004bf06c	
+004bf1fc	
+004bf2dc	
+004bf338	
+004bf350	
+004bfa0c	
+004bfc04	
+004c0194	
+004c0354	
+004c03b4	
+004c044c	
+004c04c4	
+004c053c	
+004c0590	
+004c05dc	
+004c0614	
+004c062c	
+004c0ae4	
+004c0cac	
+004c0d64	
+004c10bc	TGenerEditForm__FormShow
+004c10e8	TGenerEditForm__Button1Click
+004c1114	TGenerEditForm__Button3Click
+004c1370	TGenerParamForm__FormShow
+004c1580	TGenerParamForm__FormCreate
+004c163c	TGenerParamForm__Button1Click
+004c17a0	TGenerParamForm__Button3Click
+004c18a8	
+004c18e8	
+004c1914	
+004c1970	
+004c1988	
+004c1998	
+004c1a10	
+004c1aa4	
+004c1ae8	
+004c1b58	
+004c1b74	
+004c1bf0	
+004c1c10	
+004c1c64	
+004c1d30	
+004c1dc8	
+004c1de0	
+004c1dec	
+004c1ecc	
+004c2010	
+004c22d8	TMemEditForm__FormShow
+004c2390	TMemEditForm__RRomClick
+004c23fc	TMemEditForm__Button1Click
+004c248c	TMemEditForm__Button3Click
+004c26c0	TStoreEditForm__FormShow
+004c2944	TStoreEditForm__SStoreMouseDown
+004c2d9c	TMemParamForm__FormShow
+004c2f68	TMemParamForm__StoreButtonClick
+004c300c	TMemParamForm__Button1Click
+004c3120	TMemParamForm__Button3Click
+004c3228	
+004c32e4	
+004c3328	
+004c3354	
+004c3444	
+004c34d4	
+004c35dc	
+004c36a0	
+004c36fc	
+004c37d0	
+004c3848	
+004c38a4	
+004c38bc	
+004c38cc	
+004c39dc	
+004c3d1c	
+004c3e08	
+004c3e44	
+004c3f44	
+004c4198	
+004c43b8	
+004c441c	
+004c44fc	
+004c4804	TPlmEditForm__FormShow
+004c48b4	TPlmEditForm__Button1Click
+004c4d6c	TPlmParamForm__FormShow
+004c51cc	TPlmParamForm__Button1Click
+004c5410	TPlmParamForm__acAddExecute
+004c555c	TPlmParamForm__acDeleteExecute
+004c5644	TPlmParamForm__sgTableKeyPress
+004c57d0	TPlmParamForm__sgTableDblClick
+004c5940	TPlmParamForm__sgTableDrawCell
+004c5b40	TPlmParamForm__FormCreate
+004c5b68	TPlmParamForm__FormDestroy
+004c5ee8	
+004c5fd0	
+004c6098	
+004c60d8	
+004c6100	
+004c6148	
+004c6168	
+004c6188	
+004c61f8	
+004c6238	
+004c628c	
+004c62e0	
+004c630c	
+004c6390	
+004c63dc	
+004c63f8	
+004c6410	
+004c6628	
+004c66c4	
+004c68a8	
+004c6944	
+004c69f4	
+004c6b4c	
+004c6e30	
+004c7104	
+004c72a4	
+004c78fc	TVarSelectForm__FormShow
+004c7b64	TVarSelectForm__Button3Click
+004c7b90	TVarSelectForm__Button4Click
+004c7bbc	TVarSelectForm__Button1Click
+004c7be8	TVarSelectForm__Button2Click
+004c7c14	TVarSelectForm__Button5Click
+004c7c40	TVarSelectForm__Button6Click
+004c7c6c	TVarSelectForm__Button7Click
+004c7c98	TVarSelectForm__Button8Click
+004c7cc4	TVarSelectForm__ListStartDrag
+004c7d5c	TVarSelectForm__ListDragOver
+004c7e40	TVarSelectForm__ListDragDrop
+004c7f30	TVarSelectForm__Button9Click
+004c8008	TVarSelectForm__FormCreate
+004c8030	TVarSelectForm__FormDestroy
+004c8a44	TTable__SGDrawCell
+004c8cd4	TTable__FormCreate
+004c8cec	TTable__SGMouseDown
+004c8ddc	TTable__ToolButton1Click
+004c8eac	TTable__ToolButton4Click
+004c8ec4	TTable__SGMouseMove
+004c8f58	TTable__SGMouseUp
+004c9228	TTable__ToolButton2Click
+004c9248	TTable__ToolButton3Click
+004c9334	TTable__SGKeyPress
+004c96cc	TTable__SGDblClick
+004ca3dc	TTable__A_AddExecute
+004ca3f4	TTable__A_DelExecute
+004ca40c	TTable__Hex1Click
+004ca43c	TTable__Bin1Click
+004ca8f0	TTable__SGSelectCell
+004cae38	TTable__FormDestroy
+004cb46c	TTable__N1Click
+004cb9bc	TDiagram__PaintBox1MouseDown
+004cbb4c	TDiagram__ScrollBar1Change
+004cc804	TDiagram__ScrollBar2Change
+004cc820	TDiagram__FormCreate
+004cc870	TDiagram__SpeedButton1Click
+004cc8a0	TDiagram__SpeedButton2Click
+004cc950	TDiagram__PaintBox1Paint
+004ccb04	TDiagram__SpeedButton4Click
+004ccb34	TDiagram__SpeedButton5Click
+004ccbac	TDiagram__PaintBox1MouseMove
+004ccd60	TDiagram__SpeedButton6Click
+004cce44	TDiagram__SpeedButton7Click
+004ccf5c	TDiagram__ComboBox1Change
+004cdcd4	TDiagram__ScrollBar1Scroll
+004cdd34	TDiagram__ScrollBar2Scroll
+004cde84	TDiagram__FormDestroy
+004cdec8	TDiagram__N1Click
+004cdf6c	TDiagram__N2Click
+004cdffc	TDiagram__FormShow
+004ce014	TDiagram__FormResize
+004ce134	TDiagram__PaintBox3MouseDown
+004ce14c	TDiagram__PaintBox3MouseMove
+004ce164	TDiagram__PaintBox4MouseDown
+004ce200	TDiagram__PaintBox4Paint
+004cf3cc	
+004d0128	
+004d05b8	
+004d2bf4	
+004d30bc	
+004d3380	
+004d33b4	
+004d3560	
+004d359c	
+004d3eb0	
+004d3ee4	
+004d65e4	
+004d6624	
+004d723c	
+004d7354	
+004d78b0	
+004d91e4	TMainForm__ALibEditExecute
+004d9224	TMainForm__FormCreate
+004d9310	TMainForm__ANewExecute
+004d9348	TMainForm__ACorpusEditExecute
+004d9b24	TMainForm__AModelExecute
+004d9b88	TMainForm__ASynchroExecute
+004d9bc4	TMainForm__AStep1Execute
+004d9c24	TMainForm__AOpenExecute
+004d9cec	TMainForm__ASaveASExecute
+004d9dec	TMainForm__AVarEditExecute
+004d9e10	TMainForm__AAddToLibExecute
+004d9ef0	TMainForm__ACorpusExecute
+004d9f24	TMainForm__ASaveExecute
+004d9fc4	TMainForm__AZoomInExecute
+004da03c	TMainForm__AZoomOutExecute
+004da0b4	TMainForm__ADelExecute
+004da0dc	TMainForm__AElementExecute
+004da13c	TMainForm__ATileVertExecute
+004da160	TMainForm__ATileHorExecute
+004da184	TMainForm__ACascadeExecute
+004da19c	TMainForm__FormClose
+004da200	TMainForm__AAboutExecute
+004da234	TMainForm__FormDestroy
+004da288	TMainForm__MainTreeViewChange
+004da2e8	TMainForm__Button1Click
+004da308	TMainForm__Button2Click
+004da324	TMainForm__ToolButton7Click
+004da340	TMainForm__FormActivate
+004da3fc	TMainForm__K_LineClick
+004da40c	TMainForm__K_NameLineClick
+004da41c	TMainForm__K_TrackClick
+004da42c	TMainForm__ATrackExecute
+004da43c	TMainForm__ALineExecute
+004da44c	TMainForm__AVidExecute
+004da45c	TMainForm__FormCloseQuery
+004da530	TMainForm__ACopyExecute
+004da558	TMainForm__APasteExecute
+004da5dc	TMainForm__AGeneratorExecute
+004da600	TMainForm__ANameExecute
+004da610	TMainForm__ADiagramExecute
+004da670	TMainForm__MainTreeViewClick
+004da6bc	TMainForm__ATableExecute
+004da734	TMainForm__AConfigExecute
+004da754	TMainForm__ASaveConfigExecute
+004da7bc	TMainForm__ASaveAllExecute
+004da7cc	TMainForm__ACloseAllExecute
+004da7dc	TMainForm__ACloseExecute
+004da7f8	TMainForm__AExitExecute
+004da810	TMainForm__AProjConfigExecute
+004da860	TMainForm__AWorkThroughExecute
+004da940	TMainForm__AWorkToExecute
+004daa18	TMainForm__ACompileExecute
+004daa3c	TMainForm__AParametersExecute
+004daa60	TMainForm__AFDKDDEExecuteMacro
+004dac34	TMainForm__AFDKDDEClose
+004dac44	TMainForm__DdeServerItem1Change
+004dac54	TMainForm__DdeServerItem1PokeData
+004dac64	TMainForm__AFDKDDEOpen
+004daf00	TMainForm__FormShow
+004daf18	TMainForm__Action1Execute
+004daf48	TMainForm__ACutExecute
+004daf70	TMainForm__AHelpExecute
+004daf94	TMainForm__APastePopUpExecute
+004db02c	TMainForm__AEditExecute
+004db078	TMainForm__ActionList1Update
+004db09c	TMainForm__AStep10Execute
+004db0fc	TMainForm__AStep100Execute
+004db15c	TMainForm__AStepExecute
+004dc29c	TConfigForm__FormShow
+004dc648	TConfigForm__Button1Click
+004dc98c	TConfigForm__Button3Click
+004dca28	TConfigForm__Button4Click
+004dcc50	TConfigForm__RSynchroClick
+004dcd18	TConfigForm__CBLoadCapacityClick
+004dcea0	TConfigForm__SpeedButton1Click
+004dcec4	TConfigForm__SpeedButton2Click
+004dcee8	TConfigForm__SpeedButton3Click
+004dcf0c	TConfigForm__SpeedButton4Click
+004dcf30	TConfigForm__SpeedButton5Click
+004dcf54	TConfigForm__SpeedButton6Click
+004dd014	TConfigForm__Button5Click
+004dd038	TConfigForm__CBDispersionClick
+004dec3c	
+004decd8	
+004ded0c	
+004dffc0	
+004e0020	
+004e0040	
+004e0050	
+004e04bc	
+004e04c8	
+004e04d8	
+004e056c	
+004e0620	
+004e065c	
+004e06a0	
+004e0918	
+004e0924	
+004e0968	
+004e09c4	
+004e0c18	
+004e0c88	
+004e0cb4	
+004e11cc	
+004e1230	
+004e1250	
+004e1284	
+004e14e4	
+004e1594	
+004e2258	TSplashForm__Timer1Timer
+004e2274	TSplashForm__FormCreate
+004e22c8	

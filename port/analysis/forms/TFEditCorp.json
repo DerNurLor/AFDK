@@ -1,0 +1,982 @@
+{
+  "offset": 4,
+  "flags": 0,
+  "type": "TFEditCorp",
+  "name": "FEditCorp",
+  "properties": {
+    "Left": 76,
+    "Top": 50,
+    "Width": 506,
+    "Height": 369,
+    "BorderIcons": [
+      "biSystemMenu",
+      "biHelp"
+    ],
+    "BorderStyle": "bsSizeToolWin",
+    "Caption": "Редактор корпуса",
+    "Color": "clBtnFace",
+    "Font.Charset": "DEFAULT_CHARSET",
+    "Font.Color": "clWindowText",
+    "Font.Height": -11,
+    "Font.Name": "MS Sans Serif",
+    "Font.Style": [],
+    "OldCreateOrder": false,
+    "OnCanResize": "FormCanResize",
+    "OnCreate": "FormCreate",
+    "OnResize": "FormResize",
+    "OnShow": "FormShow",
+    "PixelsPerInch": 96,
+    "TextHeight": 13
+  },
+  "children": [
+    {
+      "offset": 400,
+      "flags": 0,
+      "type": "TControlBar",
+      "name": "ControlBar1",
+      "properties": {
+        "Left": 0,
+        "Top": 0,
+        "Width": 498,
+        "Height": 26,
+        "Align": "alTop",
+        "AutoSize": true,
+        "BevelEdges": [],
+        "TabOrder": 0
+      },
+      "children": [
+        {
+          "offset": 503,
+          "flags": 0,
+          "type": "TToolBar",
+          "name": "TB_demo",
+          "properties": {
+            "Left": 11,
+            "Top": 2,
+            "Width": 246,
+            "Height": 22,
+            "AutoSize": true,
+            "DragMode": "dmAutomatic",
+            "EdgeBorders": [],
+            "Flat": true,
+            "Images": "ImageList1",
+            "ParentShowHint": false,
+            "ShowHint": true,
+            "TabOrder": 0
+          },
+          "children": [
+            {
+              "offset": 660,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton7",
+              "properties": {
+                "Left": 0,
+                "Top": 0,
+                "Action": "A_newlleg"
+              },
+              "children": []
+            },
+            {
+              "offset": 717,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton8",
+              "properties": {
+                "Left": 23,
+                "Top": 0,
+                "Action": "A_newrleg"
+              },
+              "children": []
+            },
+            {
+              "offset": 774,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton14",
+              "properties": {
+                "Left": 46,
+                "Top": 0,
+                "Action": "A_sec"
+              },
+              "children": []
+            },
+            {
+              "offset": 828,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton17",
+              "properties": {
+                "Left": 69,
+                "Top": 0,
+                "Action": "A_newsep"
+              },
+              "children": []
+            },
+            {
+              "offset": 885,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton11",
+              "properties": {
+                "Left": 92,
+                "Top": 0,
+                "Action": "A_Reverse"
+              },
+              "children": []
+            },
+            {
+              "offset": 943,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton12",
+              "properties": {
+                "Left": 115,
+                "Top": 0,
+                "Action": "A_Slash"
+              },
+              "children": []
+            },
+            {
+              "offset": 999,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton15",
+              "properties": {
+                "Left": 138,
+                "Top": 0,
+                "Action": "A_del"
+              },
+              "children": []
+            },
+            {
+              "offset": 1054,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton16",
+              "properties": {
+                "Left": 161,
+                "Top": 0,
+                "Width": 8,
+                "Caption": "ToolButton16",
+                "ImageIndex": 1,
+                "Style": "tbsSeparator"
+              },
+              "children": []
+            },
+            {
+              "offset": 1158,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton6",
+              "properties": {
+                "Left": 169,
+                "Top": 0,
+                "Action": "A_zoomin"
+              },
+              "children": []
+            },
+            {
+              "offset": 1215,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton4",
+              "properties": {
+                "Left": 192,
+                "Top": 0,
+                "Action": "A_zoomout"
+              },
+              "children": []
+            },
+            {
+              "offset": 1273,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton1",
+              "properties": {
+                "Left": 215,
+                "Top": 0,
+                "Width": 8,
+                "Caption": "ToolButton1",
+                "ImageIndex": 10,
+                "Style": "tbsSeparator"
+              },
+              "children": []
+            },
+            {
+              "offset": 1375,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton2",
+              "properties": {
+                "Left": 223,
+                "Top": 0,
+                "Action": "A_Default"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 1435,
+      "flags": 0,
+      "type": "TPanel",
+      "name": "Panel1",
+      "properties": {
+        "Left": 0,
+        "Top": 26,
+        "Width": 498,
+        "Height": 316,
+        "Align": "alClient",
+        "Caption": "Panel1",
+        "TabOrder": 1
+      },
+      "children": [
+        {
+          "offset": 1525,
+          "flags": 0,
+          "type": "TSplitter",
+          "name": "Splitter2",
+          "properties": {
+            "Left": 324,
+            "Top": 1,
+            "Width": 4,
+            "Height": 276,
+            "Cursor": "crHSplit",
+            "Align": "alRight",
+            "Beveled": true
+          },
+          "children": []
+        },
+        {
+          "offset": 1620,
+          "flags": 0,
+          "type": "TPanel",
+          "name": "Panel2",
+          "properties": {
+            "Left": 1,
+            "Top": 277,
+            "Width": 496,
+            "Height": 38,
+            "Align": "alBottom",
+            "BevelOuter": "bvNone",
+            "TabOrder": 1
+          },
+          "children": [
+            {
+              "offset": 1713,
+              "flags": 0,
+              "type": "TButton",
+              "name": "BitBtn4",
+              "properties": {
+                "Left": 160,
+                "Top": 8,
+                "Width": 75,
+                "Height": 25,
+                "Caption": "OK",
+                "Default": true,
+                "ModalResult": 1,
+                "TabOrder": 0,
+                "OnClick": "BitBtn4Click"
+              },
+              "children": []
+            },
+            {
+              "offset": 1830,
+              "flags": 0,
+              "type": "TButton",
+              "name": "BitBtn3",
+              "properties": {
+                "Left": 248,
+                "Top": 8,
+                "Width": 75,
+                "Height": 25,
+                "Caption": "Cancel",
+                "ModalResult": 2,
+                "TabOrder": 1
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "offset": 1921,
+          "flags": 0,
+          "type": "TListView",
+          "name": "ListView1",
+          "properties": {
+            "Left": 328,
+            "Top": 1,
+            "Width": 169,
+            "Height": 276,
+            "Align": "alRight",
+            "Columns": [],
+            "DragMode": "dmAutomatic",
+            "SmallImages": "MainForm.StandartImages",
+            "TabOrder": 2,
+            "ViewStyle": "vsList"
+          },
+          "children": []
+        },
+        {
+          "offset": 2089,
+          "flags": 0,
+          "type": "TPanel",
+          "name": "P_color",
+          "properties": {
+            "Left": 65,
+            "Top": 103,
+            "Width": 206,
+            "Height": 151,
+            "TabOrder": 0,
+            "Visible": false
+          },
+          "children": [
+            {
+              "offset": 2157,
+              "flags": 0,
+              "type": "TSpeedButton",
+              "name": "SpeedButton1",
+              "properties": {
+                "Left": 20,
+                "Top": 15,
+                "Width": 81,
+                "Height": 21,
+                "Caption": "Цвет фона"
+              },
+              "children": []
+            },
+            {
+              "offset": 2234,
+              "flags": 0,
+              "type": "TBitBtn",
+              "name": "BitBtn1",
+              "properties": {
+                "Left": 10,
+                "Top": 115,
+                "Width": 91,
+                "Height": 26,
+                "TabOrder": 0,
+                "Kind": "bkOK"
+              },
+              "children": []
+            },
+            {
+              "offset": 2304,
+              "flags": 0,
+              "type": "TBitBtn",
+              "name": "BitBtn2",
+              "properties": {
+                "Left": 105,
+                "Top": 115,
+                "Width": 91,
+                "Height": 26,
+                "TabOrder": 1,
+                "Kind": "bkCancel"
+              },
+              "children": []
+            },
+            {
+              "offset": 2378,
+              "flags": 0,
+              "type": "TGroupBox",
+              "name": "GroupBox1",
+              "properties": {
+                "Left": 10,
+                "Top": 40,
+                "Width": 186,
+                "Height": 66,
+                "Caption": "Цвет элемента",
+                "TabOrder": 2
+              },
+              "children": [
+                {
+                  "offset": 2464,
+                  "flags": 0,
+                  "type": "TSpeedButton",
+                  "name": "SpeedButton3",
+                  "properties": {
+                    "Left": 10,
+                    "Top": 40,
+                    "Width": 81,
+                    "Height": 21,
+                    "Caption": "Выбранный"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 2541,
+                  "flags": 0,
+                  "type": "TSpeedButton",
+                  "name": "SpeedButton2",
+                  "properties": {
+                    "Left": 10,
+                    "Top": 15,
+                    "Width": 81,
+                    "Height": 21,
+                    "Caption": "Обычнный"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 2617,
+                  "flags": 0,
+                  "type": "TPanel",
+                  "name": "P_clLine",
+                  "properties": {
+                    "Left": 100,
+                    "Top": 15,
+                    "Width": 81,
+                    "Height": 21,
+                    "TabOrder": 0
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 2676,
+                  "flags": 0,
+                  "type": "TPanel",
+                  "name": "P_clact",
+                  "properties": {
+                    "Left": 100,
+                    "Top": 40,
+                    "Width": 81,
+                    "Height": 21,
+                    "TabOrder": 1
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "offset": 2735,
+              "flags": 0,
+              "type": "TPanel",
+              "name": "P_clfon",
+              "properties": {
+                "Left": 110,
+                "Top": 15,
+                "Width": 81,
+                "Height": 21,
+                "TabOrder": 3
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "offset": 2794,
+          "flags": 244,
+          "type": "TFrpaint",
+          "name": "P_Edit",
+          "properties": {
+            "Left": 1,
+            "Top": 1,
+            "Width": 323,
+            "Height": 276,
+            "Align": "alClient",
+            "TabOrder": 3
+          },
+          "children": [
+            {
+              "offset": 2871,
+              "flags": 241,
+              "type": "TSpeedButton",
+              "name": "SpeedButton2",
+              "properties": {
+                "Left": 305,
+                "Top": 227
+              },
+              "children": []
+            },
+            {
+              "offset": 2915,
+              "flags": 241,
+              "type": "TSpeedButton",
+              "name": "SpeedButton1",
+              "properties": {
+                "Left": 305,
+                "Top": 244
+              },
+              "children": []
+            },
+            {
+              "offset": 2959,
+              "flags": 241,
+              "type": "TSpeedButton",
+              "name": "K_Center",
+              "properties": {
+                "Left": 305,
+                "Top": 259
+              },
+              "children": []
+            },
+            {
+              "offset": 2999,
+              "flags": 241,
+              "type": "TPaintBox",
+              "name": "Ris",
+              "properties": {
+                "Width": 307,
+                "Height": 260,
+                "OnDragDrop": "P_DemoRisDragDrop",
+                "OnDragOver": "P_DemoRisDragOver",
+                "OnMouseDown": "P_EditRisMouseDown",
+                "OnMouseMove": "P_EditRisMouseMove",
+                "OnMouseUp": "P_DemoRisMouseUp",
+                "OnPaint": "P_EditRisPaint"
+              },
+              "children": []
+            },
+            {
+              "offset": 3211,
+              "flags": 241,
+              "type": "TScrollBar",
+              "name": "SB_V",
+              "properties": {
+                "Left": 305,
+                "Height": 225,
+                "OnChange": "P_EditSB_VChange"
+              },
+              "children": []
+            },
+            {
+              "offset": 3275,
+              "flags": 241,
+              "type": "TScrollBar",
+              "name": "SB_H",
+              "properties": {
+                "Top": 259,
+                "Width": 306,
+                "OnChange": "P_EditSB_HChange"
+              },
+              "children": []
+            },
+            {
+              "offset": 3337,
+              "flags": 241,
+              "type": "TEdit",
+              "name": "Edit1",
+              "properties": {
+                "OnChange": "P_EditEdit1Change"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 3382,
+      "flags": 0,
+      "type": "TMainMenu",
+      "name": "MainMenu1",
+      "properties": {
+        "Images": "ImageList1",
+        "Left": 8,
+        "Top": 120
+      },
+      "children": [
+        {
+          "offset": 3435,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N1",
+          "properties": {
+            "Caption": "Файл"
+          },
+          "children": [
+            {
+              "offset": 3463,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N11",
+              "properties": {
+                "Caption": "Новый",
+                "OnClick": "N11Click"
+              },
+              "children": []
+            },
+            {
+              "offset": 3512,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N4",
+              "properties": {
+                "Caption": "Открыть",
+                "OnClick": "N4Click"
+              },
+              "children": []
+            },
+            {
+              "offset": 3561,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N5",
+              "properties": {
+                "Caption": "Сохранить"
+              },
+              "children": []
+            },
+            {
+              "offset": 3595,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N6",
+              "properties": {
+                "Caption": "-"
+              },
+              "children": []
+            },
+            {
+              "offset": 3621,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N7",
+              "properties": {
+                "Caption": "Выход"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "offset": 3652,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N2",
+          "properties": {
+            "Caption": "Правка"
+          },
+          "children": [
+            {
+              "offset": 3682,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N12",
+              "properties": {
+                "Action": "A_newlleg"
+              },
+              "children": []
+            },
+            {
+              "offset": 3716,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N13",
+              "properties": {
+                "Action": "A_newrleg"
+              },
+              "children": []
+            },
+            {
+              "offset": 3750,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N14",
+              "properties": {
+                "Action": "A_sec"
+              },
+              "children": []
+            },
+            {
+              "offset": 3780,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N20",
+              "properties": {
+                "Action": "A_newsep"
+              },
+              "children": []
+            },
+            {
+              "offset": 3813,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N21",
+              "properties": {
+                "Action": "A_Reverse"
+              },
+              "children": []
+            },
+            {
+              "offset": 3847,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N22",
+              "properties": {
+                "Action": "A_Slash"
+              },
+              "children": []
+            },
+            {
+              "offset": 3879,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N15",
+              "properties": {
+                "Action": "A_del"
+              },
+              "children": []
+            },
+            {
+              "offset": 3909,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N16",
+              "properties": {
+                "Caption": "-"
+              },
+              "children": []
+            },
+            {
+              "offset": 3936,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N17",
+              "properties": {
+                "Action": "A_color"
+              },
+              "children": []
+            },
+            {
+              "offset": 3968,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N18",
+              "properties": {
+                "Action": "A_zoomin"
+              },
+              "children": []
+            },
+            {
+              "offset": 4001,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N19",
+              "properties": {
+                "Action": "A_zoomout"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "offset": 4036,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N3",
+          "properties": {
+            "Caption": "Помощь"
+          },
+          "children": [
+            {
+              "offset": 4066,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N8",
+              "properties": {
+                "Caption": "Справка"
+              },
+              "children": []
+            },
+            {
+              "offset": 4098,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N9",
+              "properties": {
+                "Caption": "-"
+              },
+              "children": []
+            },
+            {
+              "offset": 4124,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N10",
+              "properties": {
+                "Caption": "О программе"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 4163,
+      "flags": 0,
+      "type": "TImageList",
+      "name": "ImageList1",
+      "properties": {
+        "Left": 8,
+        "Top": 152,
+        "Bitmap": {
+          "dfm_offset": 4211,
+          "length": 8870,
+          "sha256": "d484b5def2752a5d99a8d24b05e678c50bd89a7e6b478e1fa21122531182d005"
+        }
+      },
+      "children": []
+    },
+    {
+      "offset": 13083,
+      "flags": 0,
+      "type": "TActionList",
+      "name": "ActionList1",
+      "properties": {
+        "Images": "ImageList1",
+        "Left": 8,
+        "Top": 88
+      },
+      "children": [
+        {
+          "offset": 13140,
+          "flags": 0,
+          "type": "TAction",
+          "name": "A_newlleg",
+          "properties": {
+            "Caption": "Левая ножка",
+            "Hint": "Добавить левую ножку",
+            "ImageIndex": 0,
+            "OnExecute": "A_newllegExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 13249,
+          "flags": 0,
+          "type": "TAction",
+          "name": "A_newrleg",
+          "properties": {
+            "Caption": "Правая ножка",
+            "Hint": "Добавить правую ножку",
+            "ImageIndex": 1,
+            "OnExecute": "A_newrlegExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 13360,
+          "flags": 0,
+          "type": "TAction",
+          "name": "A_sec",
+          "properties": {
+            "Caption": "Секция",
+            "Hint": "Добавить секцию",
+            "ImageIndex": 2,
+            "OnExecute": "A_secExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 13451,
+          "flags": 0,
+          "type": "TAction",
+          "name": "A_newsep",
+          "properties": {
+            "Caption": "Сепаратор",
+            "Hint": "Добавить сепаратор после ножки",
+            "ImageIndex": 3,
+            "OnExecute": "A_newsepExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 13566,
+          "flags": 0,
+          "type": "TAction",
+          "name": "A_del",
+          "properties": {
+            "Caption": "Удалить",
+            "Hint": "Удалить текущий элемент",
+            "ImageIndex": 4,
+            "ShortCut": 46,
+            "OnExecute": "A_delExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 13677,
+          "flags": 0,
+          "type": "TAction",
+          "name": "A_color",
+          "properties": {
+            "Caption": "Цветовая схема",
+            "Hint": "Цветовая схема",
+            "ImageIndex": 5
+          },
+          "children": []
+        },
+        {
+          "offset": 13753,
+          "flags": 0,
+          "type": "TAction",
+          "name": "A_zoomin",
+          "properties": {
+            "Caption": "Увеличить",
+            "Hint": "Увеличить изображение",
+            "ImageIndex": 12,
+            "OnExecute": "A_zoominExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 13859,
+          "flags": 0,
+          "type": "TAction",
+          "name": "A_zoomout",
+          "properties": {
+            "Caption": "Уменьшить",
+            "Hint": "Уменьшить изображение",
+            "ImageIndex": 11,
+            "OnExecute": "A_zoomoutExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 13967,
+          "flags": 0,
+          "type": "TAction",
+          "name": "A_Reverse",
+          "properties": {
+            "Caption": "Изменение инверсии",
+            "Hint": "Изменение инверсии",
+            "ImageIndex": 8,
+            "ShortCut": 16457,
+            "OnExecute": "A_ReverseExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 14093,
+          "flags": 0,
+          "type": "TAction",
+          "name": "A_Slash",
+          "properties": {
+            "Caption": "Фронт",
+            "Hint": "Фронт сигнала",
+            "ImageIndex": 9,
+            "OnExecute": "A_SlashExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 14185,
+          "flags": 0,
+          "type": "TAction",
+          "name": "A_Default",
+          "properties": {
+            "Caption": "A_Default",
+            "ImageIndex": 10,
+            "OnExecute": "A_DefaultExecute"
+          },
+          "children": []
+        }
+      ]
+    }
+  ]
+}

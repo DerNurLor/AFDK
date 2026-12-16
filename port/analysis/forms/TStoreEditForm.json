@@ -1,0 +1,128 @@
+{
+  "offset": 4,
+  "flags": 0,
+  "type": "TStoreEditForm",
+  "name": "StoreEditForm",
+  "properties": {
+    "Left": 98,
+    "Top": 129,
+    "Width": 438,
+    "Height": 299,
+    "BorderIcons": [
+      "biSystemMenu"
+    ],
+    "Caption": "Редактор памяти",
+    "Color": "clBtnFace",
+    "Font.Charset": "DEFAULT_CHARSET",
+    "Font.Color": "clWindowText",
+    "Font.Height": -11,
+    "Font.Name": "MS Sans Serif",
+    "Font.Style": [],
+    "OldCreateOrder": false,
+    "OnShow": "FormShow",
+    "PixelsPerInch": 96,
+    "TextHeight": 13
+  },
+  "children": [
+    {
+      "offset": 305,
+      "flags": 0,
+      "type": "TPanel",
+      "name": "Panel1",
+      "properties": {
+        "Left": 8,
+        "Top": 8,
+        "Width": 412,
+        "Height": 216,
+        "Anchors": [
+          "akLeft",
+          "akTop",
+          "akRight",
+          "akBottom"
+        ],
+        "Caption": "Panel1",
+        "TabOrder": 0
+      },
+      "children": [
+        {
+          "offset": 419,
+          "flags": 0,
+          "type": "TStringGrid",
+          "name": "SStore",
+          "properties": {
+            "Left": 9,
+            "Top": 9,
+            "Width": 394,
+            "Height": 199,
+            "Anchors": [
+              "akLeft",
+              "akTop",
+              "akRight",
+              "akBottom"
+            ],
+            "ColCount": 10,
+            "DefaultColWidth": 18,
+            "DefaultRowHeight": 15,
+            "RowCount": 257,
+            "TabOrder": 0,
+            "OnMouseDown": "SStoreMouseDown",
+            "ColWidths": [
+              36,
+              45,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18,
+              18
+            ]
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "offset": 645,
+      "flags": 0,
+      "type": "TButton",
+      "name": "Button1",
+      "properties": {
+        "Left": 250,
+        "Top": 239,
+        "Width": 75,
+        "Height": 25,
+        "Anchors": [
+          "akRight",
+          "akBottom"
+        ],
+        "Caption": "OK",
+        "Default": true,
+        "ModalResult": 1,
+        "TabOrder": 1
+      },
+      "children": []
+    },
+    {
+      "offset": 768,
+      "flags": 0,
+      "type": "TButton",
+      "name": "Button2",
+      "properties": {
+        "Left": 346,
+        "Top": 239,
+        "Width": 75,
+        "Height": 25,
+        "Anchors": [
+          "akRight",
+          "akBottom"
+        ],
+        "Caption": "Cancel",
+        "ModalResult": 2,
+        "TabOrder": 2
+      },
+      "children": []
+    }
+  ]
+}

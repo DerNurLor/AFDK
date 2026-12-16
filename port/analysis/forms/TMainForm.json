@@ -1,0 +1,1724 @@
+{
+  "offset": 4,
+  "flags": 0,
+  "type": "TMainForm",
+  "name": "MainForm",
+  "properties": {
+    "Left": 12,
+    "Top": 29,
+    "HelpContext": 200,
+    "AutoScroll": false,
+    "Caption": "AFDK cracked by Sergey Nesterenko v2",
+    "ClientHeight": 353,
+    "ClientWidth": 576,
+    "Color": "clAppWorkSpace",
+    "UseDockManager": true,
+    "DefaultMonitor": "dmMainForm",
+    "Font.Charset": "DEFAULT_CHARSET",
+    "Font.Color": "clWindowText",
+    "Font.Height": -11,
+    "Font.Name": "MS Sans Serif",
+    "Font.Style": [],
+    "FormStyle": "fsMDIForm",
+    "Icon.Data": {
+      "dfm_offset": 348,
+      "length": 1078,
+      "sha256": "aa7ff90f7a8f7047bdb37b6ec79457849b3c928ed98cf135282d64024da24e31"
+    },
+    "Menu": "MainMenu1",
+    "OldCreateOrder": false,
+    "WindowState": "wsMaximized",
+    "WindowMenu": "WindowMenu",
+    "OnActivate": "FormActivate",
+    "OnClose": "FormClose",
+    "OnCloseQuery": "FormCloseQuery",
+    "OnCreate": "FormCreate",
+    "OnDestroy": "FormDestroy",
+    "OnShow": "FormShow",
+    "PixelsPerInch": 96,
+    "TextHeight": 13
+  },
+  "children": [
+    {
+      "offset": 1670,
+      "flags": 0,
+      "type": "TSplitter",
+      "name": "Splitter1",
+      "properties": {
+        "Left": 185,
+        "Top": 52,
+        "Width": 4,
+        "Height": 282,
+        "Cursor": "crHSplit",
+        "Color": "clBtnFace",
+        "ParentColor": false
+      },
+      "children": []
+    },
+    {
+      "offset": 1771,
+      "flags": 0,
+      "type": "TStatusBar",
+      "name": "MainStatus",
+      "properties": {
+        "Left": 0,
+        "Top": 334,
+        "Width": 576,
+        "Height": 19,
+        "Panels": [
+          {
+            "Width": 210
+          },
+          {
+            "Width": 120
+          },
+          {
+            "Width": 135
+          },
+          {
+            "Width": 50
+          }
+        ],
+        "SimplePanel": false
+      },
+      "children": []
+    },
+    {
+      "offset": 1891,
+      "flags": 0,
+      "type": "TControlBar",
+      "name": "ControlBar1",
+      "properties": {
+        "Left": 0,
+        "Top": 0,
+        "Width": 576,
+        "Height": 52,
+        "HelpContext": 210,
+        "Align": "alTop",
+        "AutoSize": true,
+        "BevelInner": "bvNone",
+        "BevelOuter": "bvNone",
+        "BevelKind": "bkNone",
+        "Color": "clBtnFace",
+        "ParentColor": false,
+        "ParentShowHint": false,
+        "ShowHint": true,
+        "TabOrder": 1
+      },
+      "children": [
+        {
+          "offset": 2108,
+          "flags": 0,
+          "type": "TToolBar",
+          "name": "TStandart",
+          "properties": {
+            "Left": 11,
+            "Top": 2,
+            "Width": 223,
+            "Height": 22,
+            "HelpContext": 211,
+            "Caption": "Стандартная",
+            "DragKind": "dkDock",
+            "DragMode": "dmAutomatic",
+            "EdgeInner": "esNone",
+            "EdgeOuter": "esNone",
+            "Flat": true,
+            "Images": "StandartImages",
+            "TabOrder": 0
+          },
+          "children": [
+            {
+              "offset": 2310,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton1",
+              "properties": {
+                "Left": 0,
+                "Top": 0,
+                "Hint": "Создать",
+                "Action": "ANew"
+              },
+              "children": []
+            },
+            {
+              "offset": 2376,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton2",
+              "properties": {
+                "Left": 23,
+                "Top": 0,
+                "Hint": "Открыть",
+                "Action": "AOpen"
+              },
+              "children": []
+            },
+            {
+              "offset": 2443,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton3",
+              "properties": {
+                "Left": 46,
+                "Top": 0,
+                "Hint": "Сохранить",
+                "Action": "ASave"
+              },
+              "children": []
+            },
+            {
+              "offset": 2512,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton4",
+              "properties": {
+                "Left": 69,
+                "Top": 0,
+                "Width": 8,
+                "Caption": "ToolButton4",
+                "ImageIndex": 3,
+                "Style": "tbsSeparator"
+              },
+              "children": []
+            },
+            {
+              "offset": 2613,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton8",
+              "properties": {
+                "Left": 77,
+                "Top": 0,
+                "Hint": "Вырезать",
+                "Action": "ACut"
+              },
+              "children": []
+            },
+            {
+              "offset": 2680,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton9",
+              "properties": {
+                "Left": 100,
+                "Top": 0,
+                "Hint": "Копировать",
+                "Action": "ACopy"
+              },
+              "children": []
+            },
+            {
+              "offset": 2750,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "K_Paste",
+              "properties": {
+                "Left": 123,
+                "Top": 0,
+                "Hint": "Вставить",
+                "Action": "APaste"
+              },
+              "children": []
+            },
+            {
+              "offset": 2815,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton22",
+              "properties": {
+                "Left": 146,
+                "Top": 0,
+                "Hint": "Удалить",
+                "Action": "ADel"
+              },
+              "children": []
+            },
+            {
+              "offset": 2883,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton11",
+              "properties": {
+                "Left": 169,
+                "Top": 0,
+                "Width": 8,
+                "Caption": "ToolButton11",
+                "ImageIndex": 3,
+                "Style": "tbsSeparator"
+              },
+              "children": []
+            },
+            {
+              "offset": 2987,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton23",
+              "properties": {
+                "Left": 177,
+                "Top": 0,
+                "Hint": "Увеличить",
+                "Action": "AZoomIn"
+              },
+              "children": []
+            },
+            {
+              "offset": 3060,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton24",
+              "properties": {
+                "Left": 200,
+                "Top": 0,
+                "Hint": "Уменьшить",
+                "Action": "AZoomOut"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "offset": 3135,
+          "flags": 0,
+          "type": "TToolBar",
+          "name": "TEdit",
+          "properties": {
+            "Left": 247,
+            "Top": 2,
+            "Width": 117,
+            "Height": 22,
+            "HelpContext": 212,
+            "Anchors": [],
+            "Caption": "Редактор",
+            "DragKind": "dkDock",
+            "EdgeBorders": [],
+            "Flat": true,
+            "Images": "StandartImages",
+            "TabOrder": 1
+          },
+          "children": [
+            {
+              "offset": 3296,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "K_Vid",
+              "properties": {
+                "Left": 0,
+                "Top": 0,
+                "Hint": "Выделение",
+                "Action": "AVid",
+                "Down": true,
+                "Grouped": true,
+                "Style": "tbsCheck"
+              },
+              "children": []
+            },
+            {
+              "offset": 3389,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "K_Corp",
+              "properties": {
+                "Left": 23,
+                "Top": 0,
+                "Action": "AElement",
+                "Grouped": true,
+                "Style": "tbsCheck"
+              },
+              "children": []
+            },
+            {
+              "offset": 3465,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "K_Line",
+              "properties": {
+                "Left": 46,
+                "Top": 0,
+                "Hint": "Линия",
+                "Action": "ALine",
+                "Grouped": true,
+                "Style": "tbsCheck"
+              },
+              "children": []
+            },
+            {
+              "offset": 3550,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "K_NameLine",
+              "properties": {
+                "Left": 69,
+                "Top": 0,
+                "Hint": "Переменная",
+                "Action": "AName",
+                "Grouped": true,
+                "Style": "tbsCheck"
+              },
+              "children": []
+            },
+            {
+              "offset": 3644,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "K_Track",
+              "properties": {
+                "Left": 92,
+                "Top": 0,
+                "Hint": "Захват",
+                "Action": "ATrack",
+                "Grouped": true,
+                "Style": "tbsCheck"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "offset": 3733,
+          "flags": 0,
+          "type": "TToolBar",
+          "name": "TTools",
+          "properties": {
+            "Left": 366,
+            "Top": 28,
+            "Width": 165,
+            "Height": 22,
+            "HelpContext": 214,
+            "AutoSize": true,
+            "ButtonWidth": 87,
+            "Caption": "Инструменты",
+            "DragKind": "dkDock",
+            "EdgeBorders": [],
+            "EdgeInner": "esNone",
+            "EdgeOuter": "esNone",
+            "Flat": true,
+            "Images": "StandartImages",
+            "List": true,
+            "ShowCaptions": true,
+            "TabOrder": 2
+          },
+          "children": [
+            {
+              "offset": 3969,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton6",
+              "properties": {
+                "Left": 0,
+                "Top": 0,
+                "Action": "ADiagram",
+                "AutoSize": true
+              },
+              "children": []
+            },
+            {
+              "offset": 4035,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton7",
+              "properties": {
+                "Left": 91,
+                "Top": 0,
+                "Action": "ATable",
+                "AutoSize": true
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "offset": 4100,
+          "flags": 0,
+          "type": "TToolBar",
+          "name": "TModel",
+          "properties": {
+            "Left": 11,
+            "Top": 28,
+            "Width": 342,
+            "Height": 22,
+            "HelpContext": 213,
+            "AutoSize": true,
+            "ButtonWidth": 75,
+            "Caption": "Моделирование",
+            "DragKind": "dkDock",
+            "EdgeBorders": [],
+            "EdgeInner": "esNone",
+            "EdgeOuter": "esNone",
+            "Flat": true,
+            "Images": "StandartImages",
+            "List": true,
+            "ShowCaptions": true,
+            "TabOrder": 3
+          },
+          "children": [
+            {
+              "offset": 4337,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton15",
+              "properties": {
+                "Left": 0,
+                "Top": 0,
+                "Action": "AEdit",
+                "AutoSize": true,
+                "Grouped": true,
+                "Style": "tbsCheck"
+              },
+              "children": []
+            },
+            {
+              "offset": 4426,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ModelButton",
+              "properties": {
+                "Left": 79,
+                "Top": 0,
+                "Action": "AModel",
+                "AutoSize": true,
+                "DragKind": "dkDock",
+                "Grouped": true,
+                "Style": "tbsCheck"
+              },
+              "children": []
+            },
+            {
+              "offset": 4532,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "SynchroButton",
+              "properties": {
+                "Left": 149,
+                "Top": 0,
+                "Action": "ASynchro",
+                "AutoSize": true,
+                "Style": "tbsCheck"
+              },
+              "children": []
+            },
+            {
+              "offset": 4617,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton19",
+              "properties": {
+                "Left": 204,
+                "Top": 0,
+                "Width": 8,
+                "Caption": "ToolButton5",
+                "ImageIndex": 0,
+                "Style": "tbsSeparator"
+              },
+              "children": []
+            },
+            {
+              "offset": 4720,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton20",
+              "properties": {
+                "Left": 212,
+                "Top": 0,
+                "Action": "AStep1",
+                "AutoSize": true
+              },
+              "children": []
+            },
+            {
+              "offset": 4786,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton21",
+              "properties": {
+                "Left": 249,
+                "Top": 0,
+                "Action": "AStep10",
+                "AutoSize": true
+              },
+              "children": []
+            },
+            {
+              "offset": 4853,
+              "flags": 0,
+              "type": "TToolButton",
+              "name": "ToolButton25",
+              "properties": {
+                "Left": 292,
+                "Top": 0,
+                "Action": "AStep100",
+                "AutoSize": true
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 4923,
+      "flags": 0,
+      "type": "TPanel",
+      "name": "Panel1",
+      "properties": {
+        "Left": 0,
+        "Top": 52,
+        "Width": 185,
+        "Height": 282,
+        "Align": "alLeft",
+        "Caption": "Panel1",
+        "TabOrder": 2
+      },
+      "children": [
+        {
+          "offset": 5011,
+          "flags": 0,
+          "type": "TTreeView",
+          "name": "MainTreeView",
+          "properties": {
+            "Left": 1,
+            "Top": 1,
+            "Width": 183,
+            "Height": 280,
+            "HelpContext": 220,
+            "Align": "alClient",
+            "BiDiMode": "bdRightToLeftReadingOnly",
+            "HideSelection": false,
+            "Images": "StandartImages",
+            "Indent": 19,
+            "ParentBiDiMode": false,
+            "ReadOnly": true,
+            "RightClickSelect": true,
+            "ShowRoot": false,
+            "TabOrder": 0,
+            "OnChange": "MainTreeViewChange",
+            "OnClick": "MainTreeViewClick"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "offset": 5303,
+      "flags": 0,
+      "type": "TMainMenu",
+      "name": "MainMenu1",
+      "properties": {
+        "AutoMerge": true,
+        "Images": "StandartImages",
+        "Left": 112,
+        "Top": 168
+      },
+      "children": [
+        {
+          "offset": 5372,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "FileMenu",
+          "properties": {
+            "AutoHotkeys": "maAutomatic",
+            "AutoLineReduction": "maAutomatic",
+            "Caption": "Файл",
+            "HelpContext": 201
+          },
+          "children": [
+            {
+              "offset": 5477,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N1",
+              "properties": {
+                "Action": "ANew"
+              },
+              "children": []
+            },
+            {
+              "offset": 5505,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N2",
+              "properties": {
+                "Action": "AOpen"
+              },
+              "children": []
+            },
+            {
+              "offset": 5534,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N3",
+              "properties": {
+                "Action": "ASave"
+              },
+              "children": []
+            },
+            {
+              "offset": 5563,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N4",
+              "properties": {
+                "Action": "ASaveAS"
+              },
+              "children": []
+            },
+            {
+              "offset": 5594,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N6",
+              "properties": {
+                "Action": "AClose"
+              },
+              "children": []
+            },
+            {
+              "offset": 5624,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N7",
+              "properties": {
+                "Caption": "-"
+              },
+              "children": []
+            },
+            {
+              "offset": 5650,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N8",
+              "properties": {
+                "Action": "AExit"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "offset": 5680,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "EditMenu",
+          "properties": {
+            "Caption": "Правка",
+            "HelpContext": 202
+          },
+          "children": [
+            {
+              "offset": 5731,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N24",
+              "properties": {
+                "Action": "ACut"
+              },
+              "children": []
+            },
+            {
+              "offset": 5760,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N23",
+              "properties": {
+                "Action": "ACopy"
+              },
+              "children": []
+            },
+            {
+              "offset": 5790,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N25",
+              "properties": {
+                "Action": "APaste"
+              },
+              "children": []
+            },
+            {
+              "offset": 5821,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N26",
+              "properties": {
+                "Action": "ADel"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "offset": 5851,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N5",
+          "properties": {
+            "Caption": "Проект",
+            "HelpContext": 203
+          },
+          "children": [
+            {
+              "offset": 5896,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N18",
+              "properties": {
+                "Action": "ACorpus"
+              },
+              "children": []
+            },
+            {
+              "offset": 5928,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N21",
+              "properties": {
+                "Action": "ACorpusEdit"
+              },
+              "children": []
+            },
+            {
+              "offset": 5964,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N29",
+              "properties": {
+                "Action": "ACompile"
+              },
+              "children": []
+            },
+            {
+              "offset": 5997,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N17",
+              "properties": {
+                "Action": "AAddToLib"
+              },
+              "children": []
+            },
+            {
+              "offset": 6031,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N36",
+              "properties": {
+                "Caption": "-"
+              },
+              "children": []
+            },
+            {
+              "offset": 6058,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N35",
+              "properties": {
+                "Action": "AProjConfig"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "offset": 6095,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N27",
+          "properties": {
+            "Caption": "Моделирование",
+            "HelpContext": 204
+          },
+          "children": [
+            {
+              "offset": 6148,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N19",
+              "properties": {
+                "Action": "AStep"
+              },
+              "children": []
+            },
+            {
+              "offset": 6178,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N28",
+              "properties": {
+                "Action": "AWorkThrough"
+              },
+              "children": []
+            },
+            {
+              "offset": 6215,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N22",
+              "properties": {
+                "Action": "AWorkTo"
+              },
+              "children": []
+            },
+            {
+              "offset": 6247,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N31",
+              "properties": {
+                "Action": "AGenerator"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "offset": 6283,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "ViewMenu",
+          "properties": {
+            "Caption": "Инструменты",
+            "HelpContext": 205
+          },
+          "children": [
+            {
+              "offset": 6339,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "ALibEdit1",
+              "properties": {
+                "Action": "ALibEdit",
+                "ShortCut": 32844
+              },
+              "children": []
+            },
+            {
+              "offset": 6392,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N15",
+              "properties": {
+                "Action": "AConfig"
+              },
+              "children": []
+            },
+            {
+              "offset": 6424,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N12",
+              "properties": {
+                "Caption": "-"
+              },
+              "children": []
+            },
+            {
+              "offset": 6451,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N33",
+              "properties": {
+                "Action": "ADiagram"
+              },
+              "children": []
+            },
+            {
+              "offset": 6484,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N34",
+              "properties": {
+                "Action": "ATable"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "offset": 6516,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "WindowMenu",
+          "properties": {
+            "Caption": "Окно",
+            "HelpContext": 206
+          },
+          "children": [
+            {
+              "offset": 6567,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N9",
+              "properties": {
+                "Action": "ACascade"
+              },
+              "children": []
+            },
+            {
+              "offset": 6599,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N10",
+              "properties": {
+                "Action": "ATileHor"
+              },
+              "children": []
+            },
+            {
+              "offset": 6632,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N13",
+              "properties": {
+                "Action": "ATileVert"
+              },
+              "children": []
+            },
+            {
+              "offset": 6666,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "AZoomIn1",
+              "properties": {
+                "Action": "AZoomIn"
+              },
+              "children": []
+            },
+            {
+              "offset": 6703,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "AZoomOut1",
+              "properties": {
+                "Action": "AZoomOut"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "offset": 6743,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "HelpMenu",
+          "properties": {
+            "Caption": "?",
+            "HelpContext": 207
+          },
+          "children": [
+            {
+              "offset": 6789,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N20",
+              "properties": {
+                "Action": "AAbout"
+              },
+              "children": []
+            },
+            {
+              "offset": 6820,
+              "flags": 0,
+              "type": "TMenuItem",
+              "name": "N11",
+              "properties": {
+                "Action": "AHelp"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 6852,
+      "flags": 0,
+      "type": "TActionList",
+      "name": "ActionList1",
+      "properties": {
+        "Images": "StandartImages",
+        "OnUpdate": "ActionList1Update",
+        "Left": 88,
+        "Top": 168
+      },
+      "children": [
+        {
+          "offset": 6942,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ANew",
+          "properties": {
+            "Caption": "Создать...",
+            "ImageIndex": 6,
+            "ShortCut": 16462,
+            "OnExecute": "ANewExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 7025,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AOpen",
+          "properties": {
+            "Caption": "Открыть...",
+            "ImageIndex": 7,
+            "ShortCut": 16463,
+            "OnExecute": "AOpenExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 7110,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ASave",
+          "properties": {
+            "Caption": "Сохранить",
+            "ImageIndex": 8,
+            "ShortCut": 16467,
+            "OnExecute": "ASaveExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 7194,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ASaveAS",
+          "properties": {
+            "Caption": "Сохранить как...",
+            "ImageIndex": 55,
+            "ShortCut": 16449,
+            "OnExecute": "ASaveASExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 7289,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AClose",
+          "properties": {
+            "Caption": "Закрыть",
+            "ImageIndex": 58,
+            "ShortCut": 16499,
+            "OnExecute": "ACloseExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 7373,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AExit",
+          "properties": {
+            "Caption": "Выход",
+            "ImageIndex": 25,
+            "ShortCut": 32883,
+            "OnExecute": "AExitExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 7455,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AHelp",
+          "properties": {
+            "Caption": "Помощь...",
+            "ImageIndex": 47,
+            "OnExecute": "AHelpExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 7527,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ACopy",
+          "properties": {
+            "Caption": "Копировать",
+            "ImageIndex": 1,
+            "ShortCut": 16451,
+            "OnExecute": "ACopyExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 7612,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ACut",
+          "properties": {
+            "Caption": "Вырезать",
+            "ImageIndex": 0,
+            "ShortCut": 16472,
+            "OnExecute": "ACutExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 7693,
+          "flags": 0,
+          "type": "TAction",
+          "name": "APaste",
+          "properties": {
+            "Caption": "Вставить",
+            "ImageIndex": 2,
+            "ShortCut": 16470,
+            "OnExecute": "APasteExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 7778,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AAddToLib",
+          "properties": {
+            "Caption": "Добавить в библиотеку...",
+            "ImageIndex": 32,
+            "OnExecute": "AAddToLibExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 7873,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ALibEdit",
+          "properties": {
+            "Caption": "Редактор библиотек",
+            "ImageIndex": 44,
+            "OnExecute": "ALibEditExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 7960,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AUndo",
+          "properties": {
+            "Caption": "Undo",
+            "ImageIndex": 3,
+            "ShortCut": 16474
+          },
+          "children": []
+        },
+        {
+          "offset": 8015,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ARedo",
+          "properties": {
+            "Caption": "Redo",
+            "ImageIndex": 4,
+            "ShortCut": 24666
+          },
+          "children": []
+        },
+        {
+          "offset": 8070,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ACorpusEdit",
+          "properties": {
+            "Caption": "Редактор корпуса...",
+            "ImageIndex": 45,
+            "OnExecute": "ACorpusEditExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 8164,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AModel",
+          "properties": {
+            "Caption": "Модель",
+            "ImageIndex": 49,
+            "ShortCut": 120,
+            "OnExecute": "AModelExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 8246,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AAbout",
+          "properties": {
+            "Caption": "О программе...",
+            "OnExecute": "AAboutExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 8312,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ASynchro",
+          "properties": {
+            "Caption": "Авто",
+            "ImageIndex": 70,
+            "OnExecute": "ASynchroExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 8385,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AStep100",
+          "properties": {
+            "Caption": "100",
+            "Hint": "100 тактов",
+            "ImageIndex": 61,
+            "OnExecute": "AStep100Execute"
+          },
+          "children": []
+        },
+        {
+          "offset": 8474,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AStep10",
+          "properties": {
+            "Caption": "10",
+            "Hint": "10 тактов",
+            "ImageIndex": 61,
+            "OnExecute": "AStep10Execute"
+          },
+          "children": []
+        },
+        {
+          "offset": 8559,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AStep1",
+          "properties": {
+            "Caption": "1",
+            "Hint": "1 такт",
+            "ImageIndex": 61,
+            "OnExecute": "AStep1Execute"
+          },
+          "children": []
+        },
+        {
+          "offset": 8638,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AStep",
+          "properties": {
+            "Caption": "Шаг",
+            "Hint": "Шаг",
+            "ImageIndex": 61,
+            "ShortCut": 83,
+            "OnExecute": "AStepExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 8725,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AVarEdit",
+          "properties": {
+            "Caption": "Редактор переменных...",
+            "OnExecute": "AVarEditExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 8803,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ASaveConfig",
+          "properties": {
+            "Caption": "Сохранить",
+            "OnExecute": "ASaveConfigExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 8874,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AConfig",
+          "properties": {
+            "Caption": "Настройки...",
+            "ImageIndex": 60,
+            "OnExecute": "AConfigExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 8953,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ATileVert",
+          "properties": {
+            "Caption": "Разделить по вертикали",
+            "ImageIndex": 17,
+            "OnExecute": "ATileVertExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 9046,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ATileHor",
+          "properties": {
+            "Caption": "Разделить по горизонтали",
+            "ImageIndex": 16,
+            "OnExecute": "ATileHorExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 9139,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ACascade",
+          "properties": {
+            "Caption": "Каскадом",
+            "ImageIndex": 18,
+            "OnExecute": "ACascadeExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 9216,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AZoomIn",
+          "properties": {
+            "Caption": "Увеличить",
+            "ImageIndex": 23,
+            "OnExecute": "AZoomInExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 9292,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AZoomOut",
+          "properties": {
+            "Caption": "Уменьшить",
+            "ImageIndex": 22,
+            "OnExecute": "AZoomOutExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 9370,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AZoomCenter",
+          "properties": {
+            "Caption": "AZoomCenter",
+            "ImageIndex": 41
+          },
+          "children": []
+        },
+        {
+          "offset": 9426,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ADel",
+          "properties": {
+            "Caption": "Удалить",
+            "ImageIndex": 5,
+            "ShortCut": 46,
+            "OnExecute": "ADelExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 9505,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AVid",
+          "properties": {
+            "Caption": "Вид",
+            "ImageIndex": 35,
+            "OnExecute": "AVidExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 9569,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ALine",
+          "properties": {
+            "Caption": "Линия",
+            "ImageIndex": 36,
+            "OnExecute": "ALineExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 9637,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AElement",
+          "properties": {
+            "Caption": "Элемент",
+            "Hint": "Элемент",
+            "ImageIndex": 37,
+            "OnExecute": "AElementExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 9727,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ATrack",
+          "properties": {
+            "Caption": "Автоперетаскивание",
+            "ImageIndex": 34,
+            "OnExecute": "ATrackExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 9810,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AName",
+          "properties": {
+            "Caption": "Именованый узел",
+            "ImageIndex": 38,
+            "OnExecute": "ANameExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 9888,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ACorpus",
+          "properties": {
+            "Caption": "Корпус микросхемы",
+            "ImageIndex": 64,
+            "OnExecute": "ACorpusExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 9972,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AGenerator",
+          "properties": {
+            "Caption": "Генератор",
+            "ShortCut": 71,
+            "OnExecute": "AGeneratorExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 10052,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ATable",
+          "properties": {
+            "Caption": "Таблица",
+            "ImageIndex": 68,
+            "ShortCut": 32852,
+            "OnExecute": "ATableExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 10138,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ADiagram",
+          "properties": {
+            "Caption": "Диаграмма",
+            "ImageIndex": 65,
+            "ShortCut": 32836,
+            "OnExecute": "ADiagramExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 10230,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AProjConfig",
+          "properties": {
+            "Caption": "Настройка...",
+            "ImageIndex": 59,
+            "OnExecute": "AProjConfigExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 10317,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AWorkThrough",
+          "properties": {
+            "Caption": "Отработать интервал...",
+            "ImageIndex": 69,
+            "OnExecute": "AWorkThroughExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 10416,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AWorkTo",
+          "properties": {
+            "Caption": "Отработать до ...",
+            "OnExecute": "AWorkToExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 10487,
+          "flags": 0,
+          "type": "TAction",
+          "name": "ACompile",
+          "properties": {
+            "Caption": "Компиляция",
+            "ImageIndex": 48,
+            "ShortCut": 32835,
+            "OnExecute": "ACompileExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 10580,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AParameters",
+          "properties": {
+            "Caption": "Параметры...",
+            "ImageIndex": 43,
+            "OnExecute": "AParametersExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 10667,
+          "flags": 0,
+          "type": "TAction",
+          "name": "APastePopUp",
+          "properties": {
+            "Caption": "Вставить",
+            "ImageIndex": 2,
+            "OnExecute": "APastePopUpExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 10750,
+          "flags": 0,
+          "type": "TAction",
+          "name": "AEdit",
+          "properties": {
+            "Caption": "Редактор",
+            "ImageIndex": 74,
+            "OnExecute": "AEditExecute"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "offset": 10822,
+      "flags": 0,
+      "type": "TOpenDialog",
+      "name": "OpenDialog1",
+      "properties": {
+        "DefaultExt": "*.AFP",
+        "Filter": "Проекты|*.AFP|Все файлы|*.*",
+        "Options": [
+          "ofHideReadOnly",
+          "ofAllowMultiSelect",
+          "ofFileMustExist",
+          "ofEnableSizing"
+        ],
+        "Left": 136,
+        "Top": 168
+      },
+      "children": []
+    },
+    {
+      "offset": 10992,
+      "flags": 0,
+      "type": "TSaveDialog",
+      "name": "SaveDialog1",
+      "properties": {
+        "DefaultExt": "*.AFP",
+        "Filter": "Проекты|*.AFP|Все файлы|*.*",
+        "Options": [
+          "ofOverwritePrompt",
+          "ofHideReadOnly",
+          "ofAllowMultiSelect",
+          "ofEnableSizing"
+        ],
+        "Left": 160,
+        "Top": 168
+      },
+      "children": []
+    },
+    {
+      "offset": 11164,
+      "flags": 0,
+      "type": "TImageList",
+      "name": "ComponentImages",
+      "properties": {
+        "Height": 32,
+        "Masked": false,
+        "Width": 32,
+        "Left": 40,
+        "Top": 168,
+        "Bitmap": {
+          "dfm_offset": 11242,
+          "length": 26278,
+          "sha256": "8b697ebcc425ca0e5a9f0156a125dc227e05ed062f5b03c86b9ec3d05dd7f075"
+        }
+      },
+      "children": []
+    },
+    {
+      "offset": 37522,
+      "flags": 0,
+      "type": "TImageList",
+      "name": "StandartImages",
+      "properties": {
+        "Left": 64,
+        "Top": 168,
+        "Bitmap": {
+          "dfm_offset": 37574,
+          "length": 43686,
+          "sha256": "f2cee925f2c724bd74a6d505282e936ad3395f9f21d4ceff958e9362107083d9"
+        }
+      },
+      "children": []
+    },
+    {
+      "offset": 81262,
+      "flags": 0,
+      "type": "TDdeServerConv",
+      "name": "AFDKDDE",
+      "properties": {
+        "OnOpen": "AFDKDDEOpen",
+        "OnClose": "AFDKDDEClose",
+        "OnExecuteMacro": "AFDKDDEExecuteMacro",
+        "Left": 472,
+        "Top": 104
+      },
+      "children": []
+    }
+  ]
+}

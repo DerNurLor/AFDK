@@ -1,0 +1,173 @@
+{
+  "offset": 4,
+  "flags": 0,
+  "type": "TVarEditForm",
+  "name": "VarEditForm",
+  "properties": {
+    "Left": 60,
+    "Top": 121,
+    "BorderIcons": [
+      "biSystemMenu",
+      "biHelp"
+    ],
+    "BorderStyle": "bsDialog",
+    "Caption": "Редактор переменных",
+    "ClientHeight": 287,
+    "ClientWidth": 530,
+    "Color": "clBtnFace",
+    "Font.Charset": "DEFAULT_CHARSET",
+    "Font.Color": "clWindowText",
+    "Font.Height": -11,
+    "Font.Name": "MS Sans Serif",
+    "Font.Style": [],
+    "OldCreateOrder": false,
+    "OnCreate": "FormCreate",
+    "OnDestroy": "FormDestroy",
+    "OnShow": "FormShow",
+    "PixelsPerInch": 96,
+    "TextHeight": 13
+  },
+  "children": [
+    {
+      "offset": 389,
+      "flags": 0,
+      "type": "TButton",
+      "name": "Button1",
+      "properties": {
+        "Left": 304,
+        "Top": 256,
+        "Width": 75,
+        "Height": 25,
+        "Caption": "OK",
+        "Default": true,
+        "ModalResult": 1,
+        "TabOrder": 0,
+        "OnClick": "Button1Click"
+      },
+      "children": []
+    },
+    {
+      "offset": 507,
+      "flags": 0,
+      "type": "TButton",
+      "name": "Button2",
+      "properties": {
+        "Left": 416,
+        "Top": 256,
+        "Width": 75,
+        "Height": 25,
+        "Caption": "Отмена",
+        "ModalResult": 2,
+        "TabOrder": 1
+      },
+      "children": []
+    },
+    {
+      "offset": 598,
+      "flags": 0,
+      "type": "TStringGrid",
+      "name": "SVar",
+      "properties": {
+        "Left": 8,
+        "Top": 8,
+        "Width": 209,
+        "Height": 233,
+        "ColCount": 4,
+        "DefaultColWidth": 32,
+        "DefaultRowHeight": 15,
+        "FixedCols": 0,
+        "RowCount": 2,
+        "Options": [
+          "goFixedVertLine",
+          "goFixedHorzLine",
+          "goVertLine",
+          "goHorzLine",
+          "goRangeSelect",
+          "goEditing"
+        ],
+        "TabOrder": 2,
+        "OnGetEditText": "SVarGetEditText",
+        "OnMouseDown": "SVarMouseDown",
+        "ColWidths": [
+          47,
+          59,
+          54,
+          32
+        ]
+      },
+      "children": []
+    },
+    {
+      "offset": 897,
+      "flags": 244,
+      "type": "TFrpaint",
+      "name": "PCorpus",
+      "properties": {
+        "Left": 224,
+        "Top": 8,
+        "Width": 297,
+        "Height": 233,
+        "ParentFont": false,
+        "TabOrder": 3
+      },
+      "children": [
+        {
+          "offset": 972,
+          "flags": 241,
+          "type": "TSpeedButton",
+          "name": "K_Center",
+          "properties": {
+            "Left": 282,
+            "Top": 216
+          },
+          "children": []
+        },
+        {
+          "offset": 1012,
+          "flags": 241,
+          "type": "TScrollBar",
+          "name": "SB_H",
+          "properties": {
+            "Top": 216,
+            "Width": 280
+          },
+          "children": []
+        },
+        {
+          "offset": 1047,
+          "flags": 241,
+          "type": "TScrollBar",
+          "name": "SB_V",
+          "properties": {
+            "Left": 279,
+            "Height": 217
+          },
+          "children": []
+        },
+        {
+          "offset": 1084,
+          "flags": 241,
+          "type": "TPanel",
+          "name": "Panel1",
+          "properties": {
+            "Width": 280,
+            "Height": 216
+          },
+          "children": [
+            {
+              "offset": 1119,
+              "flags": 241,
+              "type": "TPaintBox",
+              "name": "Ris",
+              "properties": {
+                "Width": 276,
+                "Height": 212
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

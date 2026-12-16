@@ -1,0 +1,298 @@
+{
+  "offset": 4,
+  "flags": 0,
+  "type": "TProjectConfig",
+  "name": "ProjectConfig",
+  "properties": {
+    "Left": 110,
+    "Top": 119,
+    "HelpContext": 221,
+    "BorderIcons": [
+      "biSystemMenu"
+    ],
+    "BorderStyle": "bsDialog",
+    "Caption": "Настройки проекта",
+    "ClientHeight": 298,
+    "ClientWidth": 420,
+    "Color": "clBtnFace",
+    "Font.Charset": "DEFAULT_CHARSET",
+    "Font.Color": "clWindowText",
+    "Font.Height": -11,
+    "Font.Name": "MS Sans Serif",
+    "Font.Style": [],
+    "OldCreateOrder": false,
+    "OnShow": "FormShow",
+    "PixelsPerInch": 96,
+    "TextHeight": 13
+  },
+  "children": [
+    {
+      "offset": 355,
+      "flags": 0,
+      "type": "TPageControl",
+      "name": "PageControl1",
+      "properties": {
+        "Left": 8,
+        "Top": 8,
+        "Width": 404,
+        "Height": 247,
+        "ActivePage": "TabSheet2",
+        "Anchors": [
+          "akLeft",
+          "akTop",
+          "akRight",
+          "akBottom"
+        ],
+        "TabOrder": 0
+      },
+      "children": [
+        {
+          "offset": 487,
+          "flags": 0,
+          "type": "TTabSheet",
+          "name": "TabSheet2",
+          "properties": {
+            "Caption": "Переменные",
+            "ImageIndex": 1
+          },
+          "children": [
+            {
+              "offset": 541,
+              "flags": 0,
+              "type": "TGroupBox",
+              "name": "GroupBox2",
+              "properties": {
+                "Left": 8,
+                "Top": 8,
+                "Width": 378,
+                "Height": 201,
+                "Anchors": [
+                  "akLeft",
+                  "akTop",
+                  "akRight",
+                  "akBottom"
+                ],
+                "TabOrder": 0
+              },
+              "children": [
+                {
+                  "offset": 645,
+                  "flags": 0,
+                  "type": "TLabel",
+                  "name": "Label3",
+                  "properties": {
+                    "Left": 8,
+                    "Top": 16,
+                    "Width": 59,
+                    "Height": 13,
+                    "Caption": "Внутренние"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 711,
+                  "flags": 0,
+                  "type": "TLabel",
+                  "name": "Label4",
+                  "properties": {
+                    "Left": 240,
+                    "Top": 16,
+                    "Width": 45,
+                    "Height": 13,
+                    "Caption": "Внешние"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 775,
+                  "flags": 0,
+                  "type": "TButton",
+                  "name": "Button3",
+                  "properties": {
+                    "Left": 168,
+                    "Top": 56,
+                    "Width": 33,
+                    "Height": 25,
+                    "Caption": ">",
+                    "TabOrder": 0,
+                    "OnClick": "Button3Click"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 868,
+                  "flags": 0,
+                  "type": "TButton",
+                  "name": "Button4",
+                  "properties": {
+                    "Left": 168,
+                    "Top": 88,
+                    "Width": 33,
+                    "Height": 25,
+                    "Caption": "<",
+                    "TabOrder": 1,
+                    "OnClick": "Button4Click"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 961,
+                  "flags": 0,
+                  "type": "TListView",
+                  "name": "IntList",
+                  "properties": {
+                    "Left": 8,
+                    "Top": 32,
+                    "Width": 129,
+                    "Height": 161,
+                    "Columns": [
+                      {
+                        "AutoSize": true
+                      }
+                    ],
+                    "DragMode": "dmAutomatic",
+                    "FullDrag": true,
+                    "MultiSelect": true,
+                    "RowSelect": true,
+                    "ShowColumnHeaders": false,
+                    "ShowWorkAreas": true,
+                    "SmallImages": "MainForm.StandartImages",
+                    "TabOrder": 2,
+                    "ViewStyle": "vsReport",
+                    "OnDragDrop": "IntListDragDrop",
+                    "OnDragOver": "IntListDragOver",
+                    "OnStartDrag": "IntListStartDrag"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 1279,
+                  "flags": 0,
+                  "type": "TListView",
+                  "name": "ExtList",
+                  "properties": {
+                    "Left": 240,
+                    "Top": 32,
+                    "Width": 129,
+                    "Height": 161,
+                    "Columns": [
+                      {
+                        "AutoSize": true
+                      }
+                    ],
+                    "ColumnClick": false,
+                    "DragMode": "dmAutomatic",
+                    "MultiSelect": true,
+                    "RowSelect": true,
+                    "ShowColumnHeaders": false,
+                    "SmallImages": "MainForm.StandartImages",
+                    "TabOrder": 3,
+                    "ViewStyle": "vsReport",
+                    "OnDragDrop": "ExtListDragDrop",
+                    "OnDragOver": "ExtListDragOver",
+                    "OnStartDrag": "ExtListStartDrag"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 1586,
+                  "flags": 0,
+                  "type": "TButton",
+                  "name": "Button5",
+                  "properties": {
+                    "Left": 168,
+                    "Top": 120,
+                    "Width": 33,
+                    "Height": 25,
+                    "Caption": ">>",
+                    "TabOrder": 4,
+                    "OnClick": "Button5Click"
+                  },
+                  "children": []
+                },
+                {
+                  "offset": 1680,
+                  "flags": 0,
+                  "type": "TButton",
+                  "name": "Button6",
+                  "properties": {
+                    "Left": 168,
+                    "Top": 152,
+                    "Width": 33,
+                    "Height": 25,
+                    "Caption": "<<",
+                    "TabOrder": 5,
+                    "OnClick": "Button6Click"
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 1778,
+      "flags": 0,
+      "type": "TButton",
+      "name": "Button1",
+      "properties": {
+        "Left": 150,
+        "Top": 265,
+        "Width": 75,
+        "Height": 25,
+        "Anchors": [
+          "akRight",
+          "akBottom"
+        ],
+        "Caption": "OK",
+        "Default": true,
+        "ModalResult": 1,
+        "TabOrder": 1,
+        "OnClick": "Button1Click"
+      },
+      "children": []
+    },
+    {
+      "offset": 1923,
+      "flags": 0,
+      "type": "TButton",
+      "name": "Button2",
+      "properties": {
+        "Left": 246,
+        "Top": 265,
+        "Width": 75,
+        "Height": 25,
+        "Anchors": [
+          "akRight",
+          "akBottom"
+        ],
+        "Caption": "Cancel",
+        "ModalResult": 2,
+        "TabOrder": 2
+      },
+      "children": []
+    },
+    {
+      "offset": 2041,
+      "flags": 0,
+      "type": "TButton",
+      "name": "Button7",
+      "properties": {
+        "Left": 336,
+        "Top": 264,
+        "Width": 75,
+        "Height": 25,
+        "Anchors": [
+          "akRight",
+          "akBottom"
+        ],
+        "Caption": "Help",
+        "TabOrder": 3,
+        "OnClick": "Button7Click"
+      },
+      "children": []
+    }
+  ]
+}

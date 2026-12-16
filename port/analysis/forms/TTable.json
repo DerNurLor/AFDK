@@ -1,0 +1,258 @@
+{
+  "offset": 4,
+  "flags": 0,
+  "type": "TTable",
+  "name": "Table",
+  "properties": {
+    "Left": 2,
+    "Top": 92,
+    "Width": 182,
+    "Height": 342,
+    "HelpContext": 162,
+    "BorderIcons": [
+      "biSystemMenu"
+    ],
+    "BorderStyle": "bsSizeToolWin",
+    "Caption": "Таблица",
+    "Color": "clBtnFace",
+    "Constraints.MinHeight": 90,
+    "Constraints.MinWidth": 92,
+    "Font.Charset": "DEFAULT_CHARSET",
+    "Font.Color": "clWindowText",
+    "Font.Height": -11,
+    "Font.Name": "MS Sans Serif",
+    "Font.Style": [],
+    "FormStyle": "fsStayOnTop",
+    "OldCreateOrder": false,
+    "OnCreate": "FormCreate",
+    "OnDestroy": "FormDestroy",
+    "PixelsPerInch": 96,
+    "TextHeight": 13
+  },
+  "children": [
+    {
+      "offset": 419,
+      "flags": 0,
+      "type": "TToolBar",
+      "name": "ToolBar1",
+      "properties": {
+        "Left": 0,
+        "Top": 0,
+        "Width": 174,
+        "AutoSize": true,
+        "ButtonHeight": 30,
+        "ButtonWidth": 59,
+        "Caption": "ToolBar1",
+        "Color": "clBtnFace",
+        "Flat": true,
+        "Images": "ImageList1",
+        "List": true,
+        "ParentColor": false,
+        "ShowCaptions": true,
+        "TabOrder": 0
+      },
+      "children": [
+        {
+          "offset": 603,
+          "flags": 0,
+          "type": "TToolButton",
+          "name": "ToolButton2",
+          "properties": {
+            "Left": 0,
+            "Top": 0,
+            "Hint": "Добавить строки",
+            "AutoSize": true,
+            "ImageIndex": 0,
+            "ParentShowHint": false,
+            "ShowHint": true,
+            "OnClick": "ToolButton2Click"
+          },
+          "children": []
+        },
+        {
+          "offset": 739,
+          "flags": 0,
+          "type": "TToolButton",
+          "name": "ToolButton3",
+          "properties": {
+            "Left": 42,
+            "Top": 0,
+            "Hint": "Удалить строки",
+            "AutoSize": true,
+            "ImageIndex": 1,
+            "ParentShowHint": false,
+            "ShowHint": true,
+            "OnClick": "ToolButton3Click"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "offset": 875,
+      "flags": 0,
+      "type": "TPanel",
+      "name": "Panel1",
+      "properties": {
+        "Left": 0,
+        "Top": 32,
+        "Width": 174,
+        "Height": 283,
+        "Align": "alClient",
+        "BevelOuter": "bvNone",
+        "Color": "clWindow",
+        "TabOrder": 1
+      },
+      "children": [
+        {
+          "offset": 984,
+          "flags": 0,
+          "type": "TStringGrid",
+          "name": "SG",
+          "properties": {
+            "Left": 0,
+            "Top": 0,
+            "Width": 174,
+            "Height": 283,
+            "Align": "alClient",
+            "ColCount": 2,
+            "DefaultRowHeight": 20,
+            "FixedCols": 0,
+            "RowCount": 6,
+            "FixedRows": 2,
+            "Options": [
+              "goFixedVertLine",
+              "goFixedHorzLine",
+              "goVertLine",
+              "goHorzLine",
+              "goThumbTracking"
+            ],
+            "TabOrder": 0,
+            "Visible": false,
+            "OnDblClick": "SGDblClick",
+            "OnDrawCell": "SGDrawCell",
+            "OnKeyPress": "SGKeyPress",
+            "OnMouseDown": "SGMouseDown",
+            "OnMouseMove": "SGMouseMove",
+            "OnMouseUp": "SGMouseUp",
+            "OnSelectCell": "SGSelectCell"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "offset": 1382,
+      "flags": 0,
+      "type": "TImageList",
+      "name": "ImageList1",
+      "properties": {
+        "Height": 24,
+        "Width": 24,
+        "Left": 8,
+        "Top": 184,
+        "Bitmap": {
+          "dfm_offset": 1447,
+          "length": 5062,
+          "sha256": "b7326a7392986a18d938d25deec27eb8844ff303e0df4792eccc2c2650ba1435"
+        }
+      },
+      "children": []
+    },
+    {
+      "offset": 6511,
+      "flags": 0,
+      "type": "TActionList",
+      "name": "ActionList1",
+      "properties": {
+        "Images": "ImageList1",
+        "Left": 8,
+        "Top": 232
+      },
+      "children": [
+        {
+          "offset": 6569,
+          "flags": 0,
+          "type": "TAction",
+          "name": "A_Add",
+          "properties": {
+            "Caption": "Добавить",
+            "ImageIndex": 0,
+            "ShortCut": 45,
+            "OnExecute": "A_AddExecute"
+          },
+          "children": []
+        },
+        {
+          "offset": 6651,
+          "flags": 0,
+          "type": "TAction",
+          "name": "A_Del",
+          "properties": {
+            "Caption": "A_Del",
+            "ShortCut": 46,
+            "OnExecute": "A_DelExecute"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "offset": 6718,
+      "flags": 0,
+      "type": "TPopupMenu",
+      "name": "PopupMenu1",
+      "properties": {
+        "Left": 48,
+        "Top": 208
+      },
+      "children": [
+        {
+          "offset": 6755,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "Hex1",
+          "properties": {
+            "Caption": "Hex",
+            "OnClick": "Hex1Click"
+          },
+          "children": []
+        },
+        {
+          "offset": 6804,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "Bin1",
+          "properties": {
+            "Caption": "Bin",
+            "OnClick": "Bin1Click"
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "offset": 6854,
+      "flags": 0,
+      "type": "TPopupMenu",
+      "name": "PopupMenu2",
+      "properties": {
+        "Left": 8,
+        "Top": 208
+      },
+      "children": [
+        {
+          "offset": 6891,
+          "flags": 0,
+          "type": "TMenuItem",
+          "name": "N1",
+          "properties": {
+            "Caption": "Выбор переменных",
+            "OnClick": "N1Click"
+          },
+          "children": []
+        }
+      ]
+    }
+  ]
+}

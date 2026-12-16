@@ -1,0 +1,278 @@
+vmt	class	size	parent_va	parent	unit	rtti
+00401114	TObject	4	00000000			00000000
+00401204	TInterfacedObject	12	00401114	TObject		00000000
+00407cd4	Exception	12	00401114	TObject		00000000
+00407d3c	EAbort	12	00407cd4	Exception		00000000
+00407d90	EHeapException	16	00407cd4	Exception		00000000
+00407dec	EOutOfMemory	16	00407d90	EHeapException		00000000
+00407e48	EInOutError	16	00407cd4	Exception		00000000
+00407ea0	EExternal	16	00407cd4	Exception		00000000
+00407ef8	EExternalException	16	00407ea0	EExternal		00000000
+00407f58	EIntError	16	00407ea0	EExternal		00000000
+00407fb0	EDivByZero	16	00407f58	EIntError		00000000
+00408008	ERangeError	16	00407f58	EIntError		00000000
+00408060	EIntOverflow	16	00407f58	EIntError		00000000
+004080bc	EMathError	16	00407ea0	EExternal		00000000
+00408114	EInvalidOp	16	004080bc	EMathError		00000000
+0040816c	EZeroDivide	16	004080bc	EMathError		00000000
+004081c4	EOverflow	16	004080bc	EMathError		00000000
+0040821c	EUnderflow	16	004080bc	EMathError		00000000
+00408274	EInvalidPointer	16	00407d90	EHeapException		00000000
+004082d0	EInvalidCast	12	00407cd4	Exception		00000000
+0040832c	EConvertError	12	00407cd4	Exception		00000000
+00408388	EAccessViolation	16	00407ea0	EExternal		00000000
+004083e8	EPrivilege	16	00407ea0	EExternal		00000000
+00408440	EStackOverflow	16	00407ea0	EExternal		00000000
+0040849c	EControlC	16	00407ea0	EExternal		00000000
+004084f4	EVariantError	12	00407cd4	Exception		00000000
+00408550	EAssertionFailed	12	00407cd4	Exception		00000000
+004085b0	EAbstractError	12	00407cd4	Exception		00000000
+0040860c	EIntfCastError	12	00407cd4	Exception		00000000
+00408668	EWin32Error	16	00407cd4	Exception		00000000
+004086c0	ESafecallException	12	00407cd4	Exception		00000000
+00408750	TMultiReadExclusiveWriteSynchronizer	56	00401114	TObject		00000000
+0040ea7c	EStreamError	12	00407cd4	Exception		00000000
+0040ead8	EFCreateError	12	0040ea7c	EStreamError		00000000
+0040eb34	EFOpenError	12	0040ea7c	EStreamError		00000000
+0040eb8c	EFilerError	12	0040ea7c	EStreamError		00000000
+0040ebe4	EReadError	12	0040eb8c	EFilerError		00000000
+0040ec3c	EWriteError	12	0040eb8c	EFilerError		00000000
+0040ec94	EClassNotFound	12	0040eb8c	EFilerError		00000000
+0040ecf0	EResNotFound	12	00407cd4	Exception		00000000
+0040ed4c	EListError	12	00407cd4	Exception		00000000
+0040eda4	EBitsError	12	00407cd4	Exception		00000000
+0040edfc	EStringListError	12	00407cd4	Exception		00000000
+0040ee5c	EComponentError	12	00407cd4	Exception		00000000
+0040eeb8	EOutOfResources	16	00407dec	EOutOfMemory		00000000
+0040ef14	EInvalidOperation	12	00407cd4	Exception		00000000
+0040ef74	TList	16	00401114	TObject		00000000
+0040efd8	TThreadList	36	00401114	TObject		00000000
+0040f030	TBits	12	00401114	TObject		00000000
+0040f084	TPersistent	4	00401114	TObject	Classes	0040f0b0
+0040f120	TCollectionItem	12	0040f084	TPersistent	Classes	0040f160
+0040f1d4	TCollection	24	0040f084	TPersistent	Classes	0040f22c
+0040f29c	TOwnedCollection	28	0040f1d4	TCollection	Classes	0040f2d8
+0040f380	TStrings	12	0040f084	TPersistent	Classes	0040f410
+0040f4a0	TStringList	48	0040f380	TStrings	Classes	0040f534
+0040f5a4	TStream	4	00401114	TObject		00000000
+0040f608	THandleStream	8	0040f5a4	TStream		00000000
+0040f674	TFileStream	8	0040f608	THandleStream		00000000
+0040f6dc	TCustomMemoryStream	16	0040f5a4	TStream		00000000
+0040f74c	TMemoryStream	20	0040f6dc	TCustomMemoryStream		00000000
+0040f7bc	TResourceStream	24	0040f6dc	TCustomMemoryStream		00000000
+0040f93c	TStreamAdapter	24	00401204	TInterfacedObject		00000000
+0040f9c4	TFiler	40	00401114	TObject		00000000
+0040fa28	TReader	120	0040f9c4	TFiler		00000000
+0040fab8	TWriter	72	0040f9c4	TFiler		00000000
+0040fb7c	TComponent	36	0040f084	TPersistent	Classes	0040fc2c
+0040fcd8	TBasicActionLink	20	00401114	TObject		00000000
+0040fd58	TBasicAction	68	0040fb7c	TComponent	Classes	0040fdbc
+004102ac	TIntConst	16	00401114	TObject		00000000
+004134d8	TPropFixup	24	00401114	TObject		00000000
+00418650	EInvalidGraphic	12	00407cd4	Exception		00000000
+004186ac	EInvalidGraphicOperation	12	00407cd4	Exception		00000000
+00418964	TGraphicsObject	24	0040f084	TPersistent	Graphics	0041898c
+00418a38	TFont	36	00418964	TGraphicsObject	Graphics	00418a68
+00418bb4	TPen	28	00418964	TGraphicsObject	Graphics	00418bcc
+00418cb4	TBrush	24	00418964	TGraphicsObject	Graphics	00418ccc
+00418d78	TCanvas	88	0040f084	TPersistent	Graphics	00418d9c
+00418f00	TGraphic	28	0040f084	TPersistent	Graphics	00418f78
+00418fe4	TPicture	32	0040f084	TPersistent	Graphics	00419020
+0041908c	TSharedImage	8	00401114	TObject		00000000
+004190ec	TMetafileImage	36	0041908c	TSharedImage		00000000
+0041914c	TMetafile	40	00418f00	TGraphic	Graphics	004191bc
+00419228	TBitmapImage	116	0041908c	TSharedImage		00000000
+00419288	TBitmap	52	00418f00	TGraphic	Graphics	00419300
+0041936c	TIconImage	24	0041908c	TSharedImage		00000000
+004193c8	TIcon	44	00418f00	TGraphic	Graphics	00419434
+004194b0	TResourceManager	36	00401114	TObject		00000000
+0041cc24	TFileFormatsList	16	0040ef74	TList		00000000
+0041cf84	TClipboardFormats	12	00401114	TObject		00000000
+0041e470	TBitmapCanvas	100	00418d78	TCanvas	Graphics	0041e49c
+00421288	TPatternManager	32	00401114	TObject		00000000
+00421794	TOrderedList	8	00401114	TObject		00000000
+004217fc	TStack	8	00421794	TOrderedList		00000000
+00422af0	EPrinter	12	00407cd4	Exception		00000000
+00422b48	TPrinter	48	00401114	TObject		00000000
+00422c20	TPrinterDevice	16	00401114	TObject		00000000
+00422d84	TPrinterCanvas	92	00418d78	TCanvas	Printers	00422e00
+00423d64	TCustomGroupBox	504	0042e1ec	TCustomControl	StdCtrls	00423e4c
+00423ec0	TGroupBox	504	00423d64	TCustomGroupBox	StdCtrls	00423f88
+004245f0	TCustomLabel	308	0042e0d4	TGraphicControl	StdCtrls	004246b4
+00424724	TLabel	312	004245f0	TCustomLabel	StdCtrls	004247c0
+00424dac	TCustomEdit	520	0042dcd0	TWinControl	StdCtrls	00424ebc
+00424f4c	TEdit	520	00424dac	TCustomEdit	StdCtrls	0042502c
+004257e4	TCustomMemo	532	00424dac	TCustomEdit	StdCtrls	004258e8
+00425a74	TCustomComboBox	592	0042dcd0	TWinControl	StdCtrls	00425bb4
+00425c48	TComboBox	592	00425a74	TCustomComboBox	StdCtrls	00425d20
+0042641c	TButtonActionLink	44	0042da34	TWinControlActionLink		00000000
+004264e0	TButtonControl	500	0042dcd0	TWinControl	StdCtrls	004265c0
+00426634	TButton	512	004264e0	TButtonControl	StdCtrls	0042672c
+00426d08	TCustomCheckBox	508	004264e0	TButtonControl	StdCtrls	00426e04
+00426e98	TCheckBox	512	00426d08	TCustomCheckBox	StdCtrls	00426f68
+004275b4	TRadioButton	508	004264e0	TButtonControl	StdCtrls	0042769c
+00427d18	TScrollBar	544	0042dcd0	TWinControl	StdCtrls	00427e04
+004283d0	TMemoStrings	16	0040f380	TStrings	StdCtrls	00428454
+004284c4	TComboBoxStrings	16	0040f380	TStrings	StdCtrls	0042854c
+0042c314	TClipboard	16	0040f084	TPersistent	Clipbrd	0042c330
+0042c910	THintAction	128	0043c614	TCustomAction	StdActns	0042c968
+0042cacc	TDragObject	52	00401114	TObject		00000000
+0042cb44	TBaseDragControlObject	60	0042cacc	TDragObject		00000000
+0042cbd0	TDragControlObject	64	0042cb44	TBaseDragControlObject		00000000
+0042cc58	TDragDockObject	112	0042cb44	TBaseDragControlObject		00000000
+0042ccec	TControlCanvas	100	00418d78	TCanvas	Controls	0042cd18
+0042cd8c	TControlActionLink	28	0043c944	TActionLink		00000000
+0042cf48	TSizeConstraints	32	0040f084	TPersistent	Controls	0042cf78
+0042d6c8	TControl	288	0040fb7c	TComponent	Controls	0042d908
+0042da34	TWinControlActionLink	36	0042cd8c	TControlActionLink		00000000
+0042dcd0	TWinControl	492	0042d6c8	TControl	Controls	0042e040
+0042e0d4	TGraphicControl	292	0042d6c8	TControl	Controls	0042e178
+0042e1ec	TCustomControl	500	0042dcd0	TWinControl	Controls	0042e2c0
+0042e334	THintWindow	508	0042e1ec	TCustomControl	Controls	0042e420
+0042e490	TDragImageList	116	0043d570	TCustomImageList	Controls	0042e4e0
+0042e554	TImageList	120	0042e490	TDragImageList	Controls	0042e5a0
+0042e76c	TDockZone	36	00401114	TObject		00000000
+0042e8b8	TDockTree	120	00401204	TInterfacedObject		00000000
+0042e93c	TMouse	40	00401114	TObject		00000000
+0042ed50	TSiteList	16	0040ef74	TList		00000000
+0043c268	TContainedAction	80	0040fd58	TBasicAction	ActnList	0043c2f4
+0043c3c8	TCustomActionList	72	0040fb7c	TComponent	ActnList	0043c42c
+0043c4a0	TActionList	72	0043c3c8	TCustomActionList	ActnList	0043c4e4
+0043c614	TCustomAction	128	0043c268	TContainedAction	ActnList	0043c698
+0043c708	TAction	128	0043c614	TCustomAction	ActnList	0043c75c
+0043c944	TActionLink	24	0040fcd8	TBasicActionLink		00000000
+0043d47c	TChangeLink	16	00401114	TObject		00000000
+0043d570	TCustomImageList	96	0040fb7c	TComponent	ImgList	0043d5cc
+0043edb4	EMenuError	12	00407cd4	Exception		00000000
+0043f018	TMenuActionLink	28	0043c944	TActionLink		00000000
+0043f0d4	TMenuItem	160	0040fb7c	TComponent	Menus	0043f16c
+0043f4d0	TMenu	72	0040fb7c	TComponent	Menus	0043f53c
+0043f5c4	TMainMenu	80	0043f4d0	TMenu	Menus	0043f610
+0043f89c	TPopupMenu	104	0043f4d0	TMenu	Menus	0043f8f0
+0043fb40	TPopupList	20	0040ef74	TList		00000000
+0043fbac	TMenuItemStack	8	004217fc	TStack		00000000
+00445024	TControlScrollBar	72	0040f084	TPersistent	Forms	00445048
+004452b8	TScrollingWinControl	516	0042dcd0	TWinControl	Forms	004453b8
+00445500	TScrollBox	524	004452b8	TScrollingWinControl	Forms	004455e0
+00445d4c	TCustomFrame	520	004452b8	TScrollingWinControl	Forms	00445e28
+00445e94	TFrame	520	00445d4c	TCustomFrame	Forms	00445f60
+00446994	TCustomForm	720	004452b8	TScrollingWinControl	Forms	00446c0c
+00446c78	TForm	720	00446994	TCustomForm	Forms	00446d64
+00447910	TCustomDockForm	720	00446994	TCustomForm	Forms	00447a3c
+00447ad4	TMonitor	12	00401114	TObject		00000000
+00447b2c	TScreen	152	0040fb7c	TComponent	Forms	00447b7c
+00447c04	TApplication	272	0040fb7c	TComponent	Forms	00447c78
+00453710	TPaintBox	304	0042e0d4	TGraphicControl	ExtCtrls	004537a8
+00453c08	TImage	320	0042e0d4	TGraphicControl	ExtCtrls	00453cac
+0045415c	TTimer	60	0040fb7c	TComponent	ExtCtrls	004541a0
+00454270	TCustomPanel	520	0042e1ec	TCustomControl	ExtCtrls	00454368
+004543d8	TPanel	520	00454270	TCustomPanel	ExtCtrls	0045449c
+00454cb4	TCustomRadioGroup	524	00423d64	TCustomGroupBox	ExtCtrls	00454da8
+00454e1c	TRadioGroup	528	00454cb4	TCustomRadioGroup	ExtCtrls	00454ee8
+004554d8	TSplitter	392	0042e0d4	TGraphicControl	ExtCtrls	00455598
+00455938	TCustomControlBar	584	0042e1ec	TCustomControl	ExtCtrls	00455a64
+00455ad8	TControlBar	584	00455938	TCustomControlBar	ExtCtrls	00455bb8
+00457334	TGroupButton	516	004275b4	TRadioButton	ExtCtrls	00457418
+0045aaf0	TCommonDialog	80	0040fb7c	TComponent	Dialogs	0045ab64
+0045ae18	TOpenDialog	168	0045aaf0	TCommonDialog	Dialogs	0045aec0
+0045b0ec	TSaveDialog	168	0045ae18	TOpenDialog	Dialogs	0045b150
+0045b248	TColorDialog	92	0045aaf0	TCommonDialog	Dialogs	0045b29c
+0045c354	TMessageForm	720	00446c78	TForm	Dialogs	0045c448
+0045d1b8	TToolWindow	500	0042dcd0	TWinControl	ToolWin	0045d298
+0045d308	TToolDockForm	740	00447910	TCustomDockForm	ToolWin	0045d420
+0045ddd4	TCustomTabControl	576	0042dcd0	TWinControl	ComCtrls	0045def0
+0045df64	TTabSheet	528	0042dcd0	TWinControl	ComCtrls	0045e040
+0045e51c	TPageControl	592	0045ddd4	TCustomTabControl	ComCtrls	0045e648
+0045ee44	TStatusPanel	28	0040f120	TCollectionItem	ComCtrls	0045ee84
+0045efe4	TStatusPanels	28	0040f1d4	TCollection	ComCtrls	0045f01c
+0045f0dc	TStatusBar	528	0042dcd0	TWinControl	ComCtrls	0045f20c
+0045f820	TTreeNode	40	0040f084	TPersistent	ComCtrls	0045f850
+0045f8bc	TTreeNodes	20	0040f084	TPersistent	ComCtrls	0045f8d8
+0045f980	ETreeViewError	12	00407cd4	Exception		00000000
+0045fe1c	TCustomTreeView	740	0042dcd0	TWinControl	ComCtrls	0045ff84
+0045fff8	TTreeView	744	0045fe1c	TCustomTreeView	ComCtrls	004600d0
+00460b9c	TTextAttributes	12	0040f084	TPersistent	ComCtrls	00460bbc
+00460c30	TParaAttributes	8	0040f084	TPersistent	ComCtrls	00460c50
+00460dd0	TConversion	4	00401114	TObject		00000000
+00460e58	TCustomRichEdit	624	004257e4	TCustomMemo	ComCtrls	00460f8c
+00461000	TRichEdit	624	00460e58	TCustomRichEdit	ComCtrls	004610f0
+00461b28	TCustomUpDown	552	0042dcd0	TWinControl	ComCtrls	00461c1c
+00461c8c	TUpDown	552	00461b28	TCustomUpDown	ComCtrls	00461d4c
+004621d4	TListColumn	48	0040f120	TCollectionItem	ComCtrls	00462214
+00462394	TListColumns	28	0040f1d4	TCollection	ComCtrls	004623cc
+0046243c	TListItem	44	0040f084	TPersistent	ComCtrls	00462468
+004624d4	TListItems	16	0040f084	TPersistent	ComCtrls	004624f0
+00462560	TWorkArea	36	0040f120	TCollectionItem	ComCtrls	0046259c
+00462608	TWorkAreas	28	0040f29c	TOwnedCollection	ComCtrls	00462634
+004626d4	TIconOptions	12	0040f084	TPersistent	ComCtrls	004626f4
+00463160	TCustomListView	840	0042dcd0	TWinControl	ComCtrls	004632e8
+0046335c	TListView	840	00463160	TCustomListView	ComCtrls	00463448
+0046423c	TToolButtonActionLink	36	0042cd8c	TControlActionLink		00000000
+00464304	TToolButton	328	0042e0d4	TGraphicControl	ComCtrls	004643f8
+00464b00	TToolBar	636	0045d1b8	TToolWindow	ComCtrls	00464ca0
+0046572c	TTabStrings	16	0040f380	TStrings	ComCtrls	004657ac
+0046caec	TRichEditStrings	24	0040f380	TStrings	ComCtrls	0046cb74
+0046f57c	TSubItems	56	0040f4a0	TStringList	ComCtrls	0046f610
+00479140	ERegistryException	12	00407cd4	Exception		00000000
+004791a0	TRegistry	28	00401114	TObject		00000000
+00479208	TRegIniFile	32	004791a0	TRegistry		00000000
+0047a280	TSpeedButton	324	0042e0d4	TGraphicControl	Buttons	0047a378
+0047a834	TBitBtn	536	00426634	TButton	Buttons	0047a934
+0047adc0	TGlyphList	128	0042e554	TImageList	Buttons	0047ae0c
+0047ae78	TGlyphCache	8	00401114	TObject		00000000
+0047aed0	TButtonGlyph	48	00401114	TObject		00000000
+0047d424	TFrpaint	628	00445e94	TFrame	PaintBox	0047d5f4
+0047f510	TDdeClientConv	184	0040fb7c	TComponent	DdeMan	0047f584
+0047f6f8	TDdeServerConv	64	0040fb7c	TComponent	DdeMan	0047f74c
+0047f828	TDdeServerItem	68	0040fb7c	TComponent	DdeMan	0047f874
+0047f990	TDdeMgr	64	0040fb7c	TComponent	DdeMan	0047f9e0
+0047fa48	EDdeError	12	00407cd4	Exception		00000000
+0047faa0	TDdeSrvrItem	52	0040fb7c	TComponent	DdeMan	0047faf4
+0047fb64	TDdeSrvrConv	60	0040fb7c	TComponent	DdeMan	0047fbb8
+0047fc28	TDdeCliItem	20	0040f084	TPersistent	DdeMan	0047fc58
+00482048	TMacrosParamForm	748	00446c78	TForm	MacrosParamUI	004821e4
+00484f98	TAddForm	744	00446c78	TForm	AddUI	00485144
+00485328	TLibForm	1128	00446c78	TForm	LibUI	00485e30
+00488aa8	TProjectForm	792	00446c78	TForm	ProjectUI	00488e8c
+0048b688	TJPEGData	24	0041908c	TSharedImage		00000000
+0048b6e4	TJPEGImage	64	00418f00	TGraphic	jpeg	0048b754
+0048b864	EJPEG	12	00418650	EInvalidGraphic		00000000
+0049eec8	TAboutForm	796	00446c78	TForm	AboutUI	0049f138
+0049f4a4	TProjectConfig	792	00446c78	TForm	ConfigProjectUI	0049f78c
+0049fff8	EDBEditError	12	00407cd4	Exception		00000000
+004a0054	TCustomMaskEdit	552	00424dac	TCustomEdit	Mask	004a01b4
+004a2a0c	EInvalidGridOperation	12	00407cd4	Exception		00000000
+004a2a70	TInplaceEdit	560	004a0054	TCustomMaskEdit	Grids	004a2bb0
+004a2dd8	TCustomGrid	636	0042e1ec	TCustomControl	Grids	004a2fe0
+004a3158	TDrawGrid	704	004a2dd8	TCustomGrid	Grids	004a3260
+004a3bc8	TStringGridStrings	20	0040f380	TStrings	Grids	004a3c50
+004a3cc4	TStringGrid	724	004a3158	TDrawGrid	Grids	004a3dc4
+004aa458	TSparsePointerArray	32	00401114	TObject		00000000
+004aa4b8	TSparseList	16	00401114	TObject		00000000
+004aa510	TStringSparseList	24	0040f380	TStrings	Grids	004aa598
+004ab99c	TPrimEditForm	768	00446c78	TForm	PrimEditUI	004abb9c
+004abe7c	TPrimParamForm	756	00446c78	TForm	PrimParamUI	004ac030
+004acee0	TFEditCorp	1120	00446c78	TForm	CorpEditUI	004ad62c
+004b2914	TVarCountForm	772	00446c78	TForm	AutoMapEditUI	004b2b00
+004b2cc8	TAutoEditForm	888	00446c78	TForm	AutoGSAEditUI	004b3230
+004b506c	TAutoParamForm	756	00446c78	TForm	AutoParamUI	004b5220
+004be594	TRegEditForm	784	00446c78	TForm	RegEditUI	004be79c
+004bea74	TRegParamForm	772	00446c78	TForm	RegParamUI	004bec60
+004c0eec	TGenerEditForm	752	00446c78	TForm	GenerEditUI	004c1094
+004c11bc	TGenerParamForm	740	00446c78	TForm	GenerParamUI	004c1344
+004c20bc	TMemEditForm	772	00446c78	TForm	MemEditUI	004c22b4
+004c2534	TStoreEditForm	744	00446c78	TForm	StoreEditUI	004c2698
+004c2b60	TMemParamForm	784	00446c78	TForm	MemParamUI	004c2d74
+004c45b0	TPlmEditForm	760	00446c78	TForm	PlmEditUI	004c4754
+004c49e8	TPlmParamForm	800	00446c78	TForm	PlmParamUI	004c4cdc
+004c5c0c	TBits	12	0040f084	TPersistent	FPLM	004c5c24
+004c5c88	TBinDepends	12	0040f084	TPersistent	FPLM	004c5ca4
+004c5d10	TPlmTable	24	0040f084	TPersistent	FPLM	004c5d2c
+004c7458	TVarSelectForm	820	00446c78	TForm	VarSelectUI	004c77a8
+004c8110	TTable	804	00446c78	TForm	TableUI	004c8458
+004cb530	TDiagram	832	00446c78	TForm	DiagramUI	004cb99c
+004d83e0	TMainForm	1236	00446c78	TForm	MainUI	004d91c4
+004db248	TConfigForm	956	00446c78	TForm	ConfigUI	004db828
+004ddd78	EModelException	12	00407cd4	Exception		00000000
+004dddd4	ESynchroException	12	00407cd4	Exception		00000000
+004e20d4	TSplashForm	732	00446c78	TForm	SplashUI	004e2214
